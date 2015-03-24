@@ -1,5 +1,5 @@
-[[Home | Digital\ framework\ for\ managing\ research\ data\ in\ skeletal\ collections]]
+[[Home | Home]]
 
 [[Ontology | Ontology-Documentation]]
- * [[Basics | Ontology\ \-\ Basic\ Concepts]]
+ * [[Basics | Ontology-Basics]]
    * [[Anatomical Model | Anatomical-Model]]
