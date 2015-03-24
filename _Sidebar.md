@@ -1,5 +1,4 @@
-[[Home | Home]]
+[[Home | Framework-for-managing-research-data-in-skeletal-collections]]
 
 [[Ontology | Ontology-Documentation]]
- * [[Basics | Ontology-Basics]]
-   * [[Anatomical Model | Anatomical-Model]]
+ * [[Basic Concepts | Basic-concepts-of our-ontology]]
