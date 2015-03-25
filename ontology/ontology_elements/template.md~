@@ -1,0 +1,22 @@
+# Name of element
+
+$[ontology prefix | page name]:uri$
+
+# Synonyms
+$Other names for the same concept.$
+
+# Subclass of
+
+$[ontology prefix | page name]:uri$
+
+# Equivalent classes
+
+$[ontology prefix | page name]:uri$
+
+# Usage note
+$Explain what exactly is described by the class.$
+
+# Examples
+$Give examples for entities that would be assigned to the class.$
+
+
