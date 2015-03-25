@@ -1,1 +1,15 @@
-This section provides documentation on the ontology underlying our software.
+Our ontology covers data related to research on skeletal collections:
+
+  * skeletal anatomy
+  * bio-anthropological methodology
+  * areas of research in physical anthropology
+  * provenance of material (geographical, acquisition)
+  * dating of material
+  * archival information
+  * information on research projects and researchers and institutions involved in them
+
+This documentation of our ontology is composed of the following parts:
+
+  1. We discuss [[basic concepts|Basic-concepts-of-our-ontology]] in the construction of the ontology. This sections provides an overview and serves as an introduction.
+  3. A [[list of the prefixes and namespaces|Other-ontologies.md]] of other ontologies from which we incorporate elements into our own.
+  2. Individual records of the [[elements in our ontology|Elements-of-our-ontology.md]]. This information may be helpful for formulating queries or mapping our classes onto other ontologies.
