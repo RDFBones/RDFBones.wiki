@@ -12,4 +12,6 @@ You can find a more detailed description on the [project website](http://www.uni
 
 ## Wiki categories
 
-| [[/images/application.svg]] | [[/images/ontology.svg]] |
+| [[/images/application.png]] | [[/images/ontology.png]] |
+|:---------------------------:|:------------------------:|
+| web application   | [[ontology|Ontology documentation]]|
