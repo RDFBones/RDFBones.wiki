@@ -16,6 +16,10 @@ We use a subset of the FMA that was translated into the OWL and is provided thro
 
 fma
 
+### Version
+
+2.0
+
 ## Documentation
 
 ### Online Browser
