@@ -21,7 +21,9 @@ fma
 ### Online Browser
 
 [Foundational Model Explorer (FME)](http://fme.biostr.washington.edu/FME/index.html)
+
 [FMA at the Ontology Lookup Service](http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=FMA)
+
 These browsers are based on the original data base version of the FMA, not on the OWL translation provided by the OBO Foundry (cf. above).
 
 ### Online documentation
@@ -29,4 +31,5 @@ These browsers are based on the original data base version of the FMA, not on th
 The ontology is not documented in detail. There is only introductory material available.
 
 [Introduction on the FMA website](http://sig.biostr.washington.edu/projects/fm/AboutFM.html)
+
 Provides information on the aims and the making of the FMA but does not touch upon the data structure itself.

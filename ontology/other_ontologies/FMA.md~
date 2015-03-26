@@ -6,25 +6,25 @@ We use a subset of the FMA that was translated into the OWL and is provided thro
 
 [FMA subset at the OBO Foundry](http://obofoundry.org/cgi-bin/detail.cgi?id=fma_lite)
 
-# Namespace
+## Namespace
 
-## URI
+### URI
 
 [http://purl.obolibrary.org/obo/fma.owl](http://purl.obolibrary.org/obo/fma.owl)
 
-## Prefix
+### Prefix
 
 fma
 
-# Documentation
+## Documentation
 
-## Online Browser
+### Online Browser
 
 [Foundational Model Explorer (FME)](http://fme.biostr.washington.edu/FME/index.html)
 [FMA at the Ontology Lookup Service](http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=FMA)
 These browsers are based on the original data base version of the FMA, not on the OWL translation provided by the OBO Foundry (cf. above).
 
-## Online documentation
+### Online documentation
 
 The ontology is not documented in detail. There is only introductory material available.
 
