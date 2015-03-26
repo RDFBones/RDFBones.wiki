@@ -26,5 +26,7 @@ These browsers are based on the original data base version of the FMA, not on th
 
 ## Online documentation
 
+The ontology is not documented in detail. There is only introductory material available.
+
 [Introduction on the FMA website](http://sig.biostr.washington.edu/projects/fm/AboutFM.html)
 Provides information on the aims and the making of the FMA but does not touch upon the data structure itself.
