@@ -1,31 +1,45 @@
-# Name of element
+## $Class Name$
 
 $[ontology prefix | page name]:uri$
 
-# Synonyms
-$Other names for the same concept.$
+<!---
+This part is a comment and will not be visible until relations are researched.
 
-# Relations
+## Relations
 
-## Subclass of
-
-$[ontology prefix | page name]:uri$
-
-## Equivalent classes
+### Subclass of
 
 $[ontology prefix | page name]:uri$
 
-## Is domain of
+### Equivalent classes
+
+$[ontology prefix | page name]:uri$
+
+### Is domain of
+
 $List properties that have the element as their domain.$
 
-## Is range of
+### Is range of
+
 $List properties that have the element as their range.$
 
-# Usage note
+-->
+
+## Usage note
+
 $Explain what exactly is described by the class.$
 $Cite usage notes from other ontologies and name the source.$
 
-# Examples
+### Synonyms
+
+$Other names for the same concept.$
+
+### Examples
+
 $Give examples for entities that would be assigned to the class.$
+
+### Related pages
+
+[Anatomical model | Anatomical-model]
 
 
