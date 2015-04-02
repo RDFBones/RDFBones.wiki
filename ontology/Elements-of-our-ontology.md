@@ -3,3 +3,6 @@ We are documenting each element in our ontology, whether it has been incorporate
 If you are looking for a particular class or property, please find the respective entry in the page index of this wiki. Also, the pages explaining [[basic concepts | Basic-concepts-of-our-ontology]] provide several access points to the documentation of individual classes and properties by citing relevant elements.
 
 
+<!---
+This is a comment that should not appear in the wiki.
+-->
