@@ -1,24 +1,33 @@
-$Full name of ontology, if not covered by filename.$
+Ontology for Biomedical Investigations
+
+For development, an OWL files was downloaded on 7 April 2015 from the following address:
+
+[http://svn.code.sf.net/p/obi/code/releases/2015-03-17/obi.owl](http://svn.code.sf.net/p/obi/code/releases/2015-03-17/obi.owl)
 
 ## Namespace
 
 ### URI
 
-$Inster as link.$
+[http://purl.obolibrary.org/obo/obi.owl](http://purl.obolibrary.org/obo/obi.owl)
 
 ### Prefix
 
-$Give the prefix used in this documentation. Preferably, this should be the prefix recommended by the ontology authors.$
+obi
 
 ### Version
 
+2015-03-17
+
 ## Documentation
-$Only include items that WE think are useful. People can get the full references from the ontology sites.$
 
 ### Online
 
-$Links to online documentation pages$
+[Documentation of the core ontology](http://obi-ontology.org/page/Core) in the [OBI Wiki](http://obi-ontology.org).
+
+<!---
 
 ### References
 
 $Cite in AJPA style.$
+
+-->
