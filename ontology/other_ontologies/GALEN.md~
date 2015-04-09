@@ -10,6 +10,10 @@ The ontology is not published online but can be downloaded from the [OpenGalen w
 
 galen
 
+### Version
+
+1.0
+
 ## Documentation
 
 ### Online Documentation

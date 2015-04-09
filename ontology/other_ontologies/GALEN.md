@@ -16,8 +16,8 @@ galen
 
 ## Documentation
 
-### Online Documentation
-
 The ontology is not documented in detail. There is only introductory material available.
+
+### Online Documentation
 
 [GALEN Common Reference Model Tutorial](http://opengalen.org/tutorials/crm/tutorial1.html)
