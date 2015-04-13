@@ -1,0 +1,21 @@
+## Scope
+
+This is the most complex module of the [[core ontology | Core-ontology]], modelling the following kinds of information:
+
+* Skeletal collections and the objects curated within them  
+These can be either skeletal elements or other materials like casts, models or documents
+* Curational information on objects in skeletal collections
+* Materials that are necessary to understand skeletal collections  
+These can be object documentations, objects of comparison documents from former collectors' estates.
+* Institutions holding skeletal collections or being involved in research on material from such collections
+* People involved in the curation of skeletal collections or in research on material from such collections
+* Research and other kinds of projects involving material from skeletal collections
+* Methods and research designs employed for investigations as parts of research projects
+* Research materials  
+These can be all sorts of images, measurements, software outputs etc.
+* Research output  
+This can be reports or publications resulting from research projects.
+
+The research data model unites information from collection management with data from osteological and historical research. It aims at creating a concise record of research conducted on the material from skeletal collections, both in a historical dimension and by documenting current activity. Two objectives are served by this: to create a collection histories and to provide well-documented results for re-use in future studies.
+
+## General structure
