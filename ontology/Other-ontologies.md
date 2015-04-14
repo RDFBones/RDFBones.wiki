@@ -7,3 +7,5 @@ This documentation contains references to the following external ontologies from
   [[GALEN Common Reference Model (GALEN) | GALEN]]
 
   [[Ontology for Biomedical Investigations (OBI) | OBI]]
+
+  [[Organization Ontology (ORG) | ORG ]]
