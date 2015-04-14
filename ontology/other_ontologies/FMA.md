@@ -1,4 +1,4 @@
-Foundational Model of Anatomy
+## Foundational Model of Anatomy
 
 [Official FMA website](http://sig.biostr.washington.edu/projects/fm/index.html)
 
