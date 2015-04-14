@@ -10,6 +10,8 @@ For development, an OWL file was downloaded on 7 April 2015 from the following a
 
 [http://www.europeana.eu/schemas/edm/](http://www.europeana.eu/schemas/edm/)
 
+This URL leads to the EDM documentation page. Individual entities do not resolve as web addresses.
+
 ### Prefix
 
 edm
