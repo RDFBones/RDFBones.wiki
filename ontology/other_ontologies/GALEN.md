@@ -1,4 +1,4 @@
-GALEN Common Reference Model
+## GALEN Common Reference Model
 
 [OpenGALEN website](http://opengalen.org)
 

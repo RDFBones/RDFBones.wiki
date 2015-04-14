@@ -1,4 +1,4 @@
-Ontology for Biomedical Investigations
+## Ontology for Biomedical Investigations
 
 For development, an OWL files was downloaded on 7 April 2015 from the following address:
 

@@ -24,6 +24,8 @@ obi
 
 [Documentation of the core ontology](http://obi-ontology.org/page/Core) in the [OBI Wiki](http://obi-ontology.org).
 
+OBI in the online ontology browser [Ontobee](http://www.ontobee.org/browser/index.php?o=OBI).
+
 <!---
 
 ### References
