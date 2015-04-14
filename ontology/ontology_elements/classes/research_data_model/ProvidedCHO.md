@@ -2,10 +2,6 @@
 
 [[edm | EDM]]:ProvidedCHO
 
-### URI
-
-[http://www.europeana.eu/schemas/edm/ProvidedCHO](http://www.europeana.eu/schemas/edm/ProvidedCHO)
-
 <!---
 This part is a comment and will not be visible until relations are researched.
 

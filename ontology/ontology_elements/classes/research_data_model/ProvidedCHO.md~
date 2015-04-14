@@ -33,6 +33,8 @@ $List properties that have the element as their range.$
 
 This class describes objects or sets of objects that are listed under one signature in a collection's inventory. What constitutes a ProvidedCHO is exclusively defined by the collection's inventory, i.e. by collection management - not by the nature of the object. A ProvidedCHO may comprise several skeletal individuals. At the same time, one individual skeleton may comprise several ProvidedCHOs. Similarly, a ProvidedCHO may comprise several documents while a series of reports may be constituted by several documents that are each one ProvidedCHO.
 
+Do not be misled by the term 'cultural heritage object'. Class membership makes no assertion about the cultural value of an entity, nor about whether it is relevant to cultural or natural heritage.
+
 The rationale for mapping this concept onto the edm:ProvidedCHO is that if institutions curating skeletal collections would like to present their material in Europeana, they most likely would have this presentation to reflect the structure of their inventory.
 
 Inline definition provided by the [[EDM | EDM]]:
