@@ -2,10 +2,6 @@
 
 [[edm | EDM]]:NonInformationResource
 
-### URI
-
-[http://www.europeana.eu/schemas/edm/NonInformationResource](http://www.europeana.eu/schemas/edm/NonInformationResource)
-
 <!---
 This part is a comment and will not be visible until relations are researched.
 

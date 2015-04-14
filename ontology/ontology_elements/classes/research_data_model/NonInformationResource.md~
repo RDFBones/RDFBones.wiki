@@ -31,19 +31,35 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-$Explain what exactly is described by the class.$
-$Cite usage notes from other ontologies and name the source.$
+This class comprises all things from the real (i.e. non-virtual) world that cannot be provided as a resource through a network application or service. Note that this includes non-physical entities like events, notions of time and concepts.
+
+Inline definition provided by the [[EDM | EDM]]:
+
+> All resources that are not information resources.
+
+Comment from the [[EDM | EDM]] definition:
+
+> This class serves as an extension point for contextualization classes, which
+are all sub-classes of edm:NonInformationResource.
+
+<!---
 
 ### Synonyms
 
 $Other names for the same concept.$
 
+-->
+
 ### Examples
 
-$Give examples for entities that would be assigned to the class.$
+* a skeleton in a collection
+* a person curating a skeletal collection
+* the archaeological site where a certain specimen was discovered
+
+Inline examples provided by the [[EDM | EDM]]:
+
+>  People, places, physical things are all non-information resources
 
 ### Related pages
 
-$Give links to related pages in 'ontology_basics'.$
-
-
+[[Addressing objects in collections and other related contexts | Physical-objects]]
