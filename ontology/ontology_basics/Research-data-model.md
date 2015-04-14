@@ -28,4 +28,4 @@ Information on biological research, on the other hand, is intended to comply wit
 
 The following sections provide specific information on how to model certain kinds of information within the research data model.
 
-[[Objects from skeletal collections and other, related, objects | Physical-objects.md]]
+[[Physical objects | Physical-objects]]
