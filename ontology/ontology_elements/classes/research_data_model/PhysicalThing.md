@@ -58,4 +58,4 @@ Examples provided by the inline documentation of the [[EDM | EDM]]:
 
 ### Related pages
 
-[[Research data model | Research-data-model]]
+[[Addressing objects in collections and other related contexts | Physical-objects]]
