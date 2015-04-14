@@ -2,10 +2,6 @@
 
 [[edm | EDM]]:PhysicalThing
 
-### URI
-
-[http://www.europeana.eu/schemas/edm/PhysicalThing](http://www.europeana.eu/schemas/edm/PhysicalThing)
-
 ## Relations
 
 ### Subclass of
