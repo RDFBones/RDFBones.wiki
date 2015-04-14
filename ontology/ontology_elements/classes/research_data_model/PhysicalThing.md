@@ -10,7 +10,7 @@
 
 ### Subclass of
 
-[[edm | EDM]]:[NonInformationResource | NonInformationResource]]
+[[edm | EDM]]:[[NonInformationResource | NonInformationResource]]
 
 <!---
 

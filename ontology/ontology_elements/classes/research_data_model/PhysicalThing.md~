@@ -6,14 +6,13 @@
 
 [http://www.europeana.eu/schemas/edm/PhysicalThing](http://www.europeana.eu/schemas/edm/PhysicalThing)
 
-<!---
-This part is a comment and will not be visible until relations are researched.
-
 ## Relations
 
 ### Subclass of
 
-$[ontology prefix | page name]:uri$
+[[edm | EDM]]:[NonInformationResource | NonInformationResource]]
+
+<!---
 
 ### Equivalent classes
 
