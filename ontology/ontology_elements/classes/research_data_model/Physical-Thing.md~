@@ -1,6 +1,6 @@
-## $Class Name$
+## Physical Thing
 
-$[ontology prefix | page name]:uri$
+[[edm | EDM]]:Physical Thing
 
 <!---
 This part is a comment and will not be visible until relations are researched.
@@ -27,19 +27,28 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-$Explain what exactly is described by the class.$
-$Cite usage notes from other ontologies and name the source.$
+Inline definition provided by the [[EDM | EDM]]:
+
+> A persistent physical item such as a painting, a building, a book or a stone. Persons are not items. This class represents cultural heritage objects known to Europeana to be physical things (such as Mona Lisa) as well as all physical things Europeana refers to in the descriptions of cultural heritage objects (such as the Rosetta Stone).
+
+Physical things addressed by this class can be made up of and/or be part of other physical things. That this is also the case in the understanding of the [[EDM | EDM]] becomes clear from the examples they provide (see below).
 
 ### Synonyms
 
-$Other names for the same concept.$
+physical object
 
 ### Examples
 
-$Give examples for entities that would be assigned to the class.$
+* a human skull in a skeletal collection
+* a human skeleton in a skeletal collection
+* a letter from a collector's estate
+
+Examples provided by the inline documentation of the [[EDM | EDM]]:
+
+> * the Venus by Praxiteles
+> * any non-digital cultural heritage object
+> * the House of Parliament
 
 ### Related pages
 
-$Give links to related pages in 'ontology_basics'.$
-
-
+[[Research data model | Research-data-model]]

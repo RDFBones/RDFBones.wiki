@@ -1,6 +1,10 @@
 ## Physical Thing
 
-[[edm | EDM]]:Physical Thing
+[[edm | EDM]]:PhysicalThing
+
+### URI
+
+[http://www.europeana.eu/schemas/edm/PhysicalThing](http://www.europeana.eu/schemas/edm/PhysicalThing)
 
 <!---
 This part is a comment and will not be visible until relations are researched.
@@ -27,6 +31,8 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
+Use this class to describe any physical inanimate object.
+
 Inline definition provided by the [[EDM | EDM]]:
 
 > A persistent physical item such as a painting, a building, a book or a stone. Persons are not items. This class represents cultural heritage objects known to Europeana to be physical things (such as Mona Lisa) as well as all physical things Europeana refers to in the descriptions of cultural heritage objects (such as the Rosetta Stone).
@@ -41,6 +47,7 @@ physical object
 
 * a human skull in a skeletal collection
 * a human skeleton in a skeletal collection
+* a human bone displaying lesions that can be compared to similar traces on a collection object
 * a letter from a collector's estate
 
 Examples provided by the inline documentation of the [[EDM | EDM]]:
