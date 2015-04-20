@@ -9,3 +9,5 @@ This documentation contains references to the following external ontologies from
   [[Ontology for Biomedical Investigations (OBI) | OBI]]
 
   [[Organization Ontology (ORG) | ORG ]]
+
+  [[VIVO Ontology (VIVO) | VIVO]]
