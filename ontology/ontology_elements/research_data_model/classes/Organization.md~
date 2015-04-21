@@ -2,18 +2,17 @@
 
 [[foaf | FOAF]]:Organization
 
-<!---
-This part is a comment and will not be visible until relations are researched.
-
 ## Relations
 
 ### Subclass of
 
-$[ontology prefix | page name]:uri$
+[[foaf | FOAF]]:Agent
 
 ### Equivalent classes
 
-$[ontology prefix | page name]:uri$
+[[org | ORG]]:Organization
+
+<!---
 
 ### Is domain of
 
@@ -27,16 +26,36 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-$Explain what exactly is described by the class.$
-$Cite usage notes from other ontologies and name the source.$
+Organisation, here, is used in a very broad sense. No distinction is being made between organisations and institutions. Organisations can be part of other organisations (cf. the specifications for the [[Organization Ontology | ORG]]).
+
+Inline definition from [[FOAF | FOAF]]:
+
+> A kind of Agent corresponding to social instititutions such as companies, societies etc.
+
+Inline definition from the [[VIVO Ontology | VIVO]]:
+
+> A generic class encompassing several types of organizations.
+
+Inline scope note from the [[VIVO Ontology | VIVO]]:
+
+> Only use if no specific subclasses of foaf:organization describe the organization.
+
+Usage note from the [[Organization Ontology | ORG]] specifications:
+
+> It is recommended that SKOS lexical labels should be used to label the Organization. In particular skos:prefLabel for the primary (e.g. legally recognized name), skos:altLabel for alternative names (trading names, colloquial names) and skos:notation to denote codes from a code list. Alternative names: Collective, Body, Group.
 
 ### Synonyms
 
-$Other names for the same concept.$
+Synonyms provided by the [[Organization Ontology | ORG]] specifications:
+
+> * Collective
+> * Body
 
 ### Examples
 
-$Give examples for entities that would be assigned to the class.$
+* Freiburg University
+* the Freiburg University Archive
+* the German Research Foundation
 
 ### Related pages
 

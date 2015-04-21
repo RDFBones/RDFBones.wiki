@@ -1,4 +1,4 @@
-## Organization
+## Organisation
 
 [[foaf | FOAF]]:Organization
 
@@ -57,8 +57,10 @@ Synonyms provided by the [[Organization Ontology | ORG]] specifications:
 * the Freiburg University Archive
 * the German Research Foundation
 
+<!---
+
 ### Related pages
 
 $Give links to related pages in 'ontology_basics'.$
 
-
+-->
