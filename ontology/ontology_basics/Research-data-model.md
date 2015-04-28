@@ -31,3 +31,5 @@ The following sections provide specific information on how to model certain kind
 [[Addressing objects in collections and other related contexts | Physical-objects]]
 
 [[Describing organisational structures | Organisational-structures]]
+
+[[Addressing people in various contexts | People]]
