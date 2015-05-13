@@ -29,11 +29,11 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The shoulder girdles consists of the scapula bone and the clavicle bone. Use this class for all bones that are known to be part of the shoulder girdles, but which could not be identifield exactly. 
+The shoulder girdles consist of the left and right scapula bone and left and the right clavicle bone. Use this class for all bones that are known to be part of the shoulder girdles, but which could not be identified exactly. 
 
 ### Synonyms
 
-pectoral girdle 
+pectoral girdles 
 
 ### Examples
 
@@ -43,6 +43,6 @@ The scapula bone and the clavicle bone.
 
 ### Related pages
 
-$Give links to related pages in 'ontology_basics'.$
+[[Anatomical model | Anatomical-model]]
 
 
