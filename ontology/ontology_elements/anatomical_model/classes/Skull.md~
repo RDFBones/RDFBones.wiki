@@ -1,6 +1,6 @@
 ## Skull
 
-[[fma | FMA]]:Skull
+[[fma | FMA]]:FMA:46565
 
 [[galen | GALEN]]:Skull
 

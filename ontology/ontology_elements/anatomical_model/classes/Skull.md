@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-All cranial bones, including the hyoid bone. Use this class for all bones that are known to be part of the skull, but which could not be identifield exactly. 
+All cranial bones, including the hyoid bone. Use this class for all bones that are known to be part of the skull, but which could not be identified exactly. 
 
 ### Synonyms
 
