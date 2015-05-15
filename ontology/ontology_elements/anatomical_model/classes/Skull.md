@@ -44,5 +44,4 @@ All cranial bones.
 ### Related pages
 
 [[Anatomical model | Anatomical-model]]
-
-
+[[Skeletal region: skull | Skeletal-region:-skull]]
