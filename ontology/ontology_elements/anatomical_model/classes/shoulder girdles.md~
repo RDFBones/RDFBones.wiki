@@ -44,4 +44,5 @@ The scapula bone and the clavicle bone.
 ### Related pages
 
 [[Anatomical model | Anatomical-model]]
+
 [[Skeletal region: shoulder girdle | Skeletal-region:-shoulder-girdle]]
