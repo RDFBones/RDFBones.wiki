@@ -13,3 +13,5 @@ The effect of some classes are explained here.
 * [[ApplicationSetup|ApplicationSetup-Class]]
 * [[ConfigurationModelsSetup|ConfigurationModelsSetup-Class]]
 * [[ContentModelSetup|ContentModelSetup-Class]]
+
+* [[Setting and accessing the Content Models|Set-Access-Content-Models]]
