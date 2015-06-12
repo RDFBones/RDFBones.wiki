@@ -3,7 +3,7 @@ This class defines the path to the config file :
 private static final String APPLICATION_SETUP_PATH = "config/applicationSetup.n3";
 
 This string is used to read in the classes.
-```java
+```
 private void loadApplicationConfigFile() {
 		try (InputStream in = Files.newInputStream(this.configFile)) {
 			Model m = ModelFactory.createDefaultModel();
