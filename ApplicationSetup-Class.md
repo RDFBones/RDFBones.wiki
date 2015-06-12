@@ -57,3 +57,15 @@ app.setServletContext(this.ctx);
 app.setHomeDirectory(this.vitroHomeDir);
 ApplicationUtils.setInstance(app);
 ```
+
+This ```ApplicationUtils ``` class will be really important at the program. It will act like an interface between the webapp and imprtant resources. I provide some example to show how it is used:
+
+```java
+SearchQuery q = ApplicationUtils.instance().getSearchEngine().createQuery();
+...
+TBoxReasonerStatus status = ApplicationUtils.instance().getTBoxReasonerModule().getStatus();
+...
+FileStorage fileStorage = ApplicationUtils.instance().getFileStorage();
+...
+SearchIndexer indexer = ApplicationUtils.instance();
+```
