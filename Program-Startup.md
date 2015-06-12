@@ -12,3 +12,4 @@ edu.cornell.mannlib.vitro.webapp.utils.developer.DeveloperSettings$Setup
 The effect of some classes are explained here. 
 * [[ApplicationSetup|ApplicationSetup-Class]]
 * [[ConfigurationModelsSetup|ConfigurationModelsSetup-Class]]
+* [[ContentModelSetup|ContentModelSetup-Class]]
