@@ -1,4 +1,4 @@
-[[Back|Program-Startup]]
+[[Back to Program Startup|Program-Startup]]
 
 This class defines the path to the config file :
 
