@@ -40,3 +40,5 @@ private void setupModel(ServletContext ctx, String modelUri,
 	}
 ```
 Based on the ```ServletContentext``` instance and the above mentioned ```modelUri```  we get the ```OntModel``` instance. Afterwards this instance is added to the loadFirstTimeFiles which loads the RDF files into Model.
+
+An important file is the [[menu.n3|Menu-N3]]
