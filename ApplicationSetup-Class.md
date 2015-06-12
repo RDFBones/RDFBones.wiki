@@ -1,6 +1,9 @@
 This class defines the path to the config file :
 
+```java
 private static final String APPLICATION_SETUP_PATH = "config/applicationSetup.n3";
+```
+Here is the file [[applicationSetup.n3|ApplicationSetup-N3]]
 
 Since the input file is in .n3 format, firstly it is loaded into Model object.
 
