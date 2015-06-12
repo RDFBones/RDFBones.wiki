@@ -17,4 +17,5 @@ private void loadApplicationConfigFile() {
 	}
 ```
 
-The the local configModel ```java this.configModel ``` is created.
+The the local configModel ```java 
+this.configModel ``` is created.
