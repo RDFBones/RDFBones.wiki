@@ -3,9 +3,8 @@ This class defines the path to the config file :
 ```java
 private static final String APPLICATION_SETUP_PATH = "config/applicationSetup.n3";
 ```
-Here is the file [[applicationSetup.n3|ApplicationSetup-N3]]
-
-Since the input file is in .n3 format, firstly it is loaded into Model object.
+Here is the file [[applicationSetup.n3|ApplicationSetup-N3]], where the classes are defined in a small ontology.
+Important that aince the input file is in .n3 format, firstly it is loaded into Model object, by the following method.
 
 ```java
 private void loadApplicationConfigFile() {
@@ -51,3 +50,10 @@ private void instantiateTheApplication() {
 	}
 ```
 
+Above ```Set<ApplicationImpl> apps``` is initialized and its value(s) added to the local ```this.app``` variable, which is used in the next lines :  
+
+```java
+app.setServletContext(this.ctx);
+app.setHomeDirectory(this.vitroHomeDir);
+ApplicationUtils.setInstance(app);
+```
