@@ -1,0 +1,1 @@
+This capital describes what happens in the application
