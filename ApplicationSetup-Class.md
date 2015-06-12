@@ -4,7 +4,8 @@ private static final String APPLICATION_SETUP_PATH = "config/applicationSetup.n3
 
 This string is used to read in the classes.
 
-```private void loadApplicationConfigFile() {
+private void loadApplicationConfigFile() {
+
 		try (InputStream in = Files.newInputStream(this.configFile)) {
 			Model m = ModelFactory.createDefaultModel();
 			m.read(in, null, "N3");
@@ -14,4 +15,3 @@ This string is used to read in the classes.
 					+ "'", e);
 		}
 	}
-```
