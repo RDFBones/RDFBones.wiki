@@ -10,3 +10,4 @@ private static final String dataGetterQuery =
         "}";      
 
 ```
+If we check the n3 files from the 
