@@ -38,13 +38,6 @@ Let see what the class itself does.
 ```java
 
 protected void configure(VitroRequest vreq, Model displayModel, String dataGetterURI) {
-    	if( vreq == null ) 
-    		throw new IllegalArgumentException("VitroRequest  may not be null.");
-        if( displayModel == null ) 
-            throw new IllegalArgumentException("Display Model may not be null.");
-        if( dataGetterURI == null )
-            throw new IllegalArgumentException("PageUri may not be null.");
-                
         this.vreq = vreq;
         this.context = vreq.getSession().getServletContext();
         this.dataGetterURI = dataGetterURI;        
