@@ -98,3 +98,17 @@ this ```display:academicDeptsDataGetter``` is only a name. In the next line the 
 ```display:academicDeptsDataGetter
     a <java:edu.cornell.mannlib.vitro.webapp.utils.dataGetter.SparqlQueryDataGetter> ```
 
+After comes a ```display:query``` predicat
+
+```
+display:query """
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX vivo: <http://vivoweb.org/ontology/core#>
+
+    SELECT DISTINCT ?theURI (str(?label) as ?name)
+    WHERE
+    {
+          ?theURI a vivo:AcademicDepartment .
+          ?theURI rdfs:label ?label 
+    }
+ ```
