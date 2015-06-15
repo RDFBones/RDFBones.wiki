@@ -81,3 +81,10 @@ private static void readOntologyFileIntoModel(Path p, Model model) {
 		}
 	}
 ```
+
+The probably interesting files that are loaded to the models :
+display/everytime/
+* [[homePageDataGetters.n3| homePageDatagetters-n3]]
+* [[localSelectionGUI.n3| localSelectionGUI-n3]]
+* [[vivoConceptDataGetters.n3| vivoConceptDataGetters-n3]]
+* [[vivoOrganizationDataGetters.n3| vivoOrganisationDataGetter-n3]]
