@@ -56,7 +56,7 @@ The first the ```List<String> dgUri are set from the following query and the dis
 ```java
 String query = prefixes + 
              "SELECT ?dataGetter WHERE { ?associatedURI display:hasDataGetter ?dataGetter }";
-
+```
 And based on the URI-s the DataGetter classes are instantiated.
 
 
