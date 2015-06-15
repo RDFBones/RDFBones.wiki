@@ -1,3 +1,5 @@
+[[Back to the models|N3-files-into-models]]
+
 The most important is the following query string :
 
 ```java
@@ -10,4 +12,4 @@ private static final String dataGetterQuery =
         "}";      
 
 ```
-If we check the n3 files from the 
+If we check the n3 files from the previous page, the three query was the savetoVar, queryModel, query.
