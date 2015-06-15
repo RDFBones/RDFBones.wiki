@@ -5,3 +5,6 @@ This pages aims to describe the parts of the VIVO web application, which are pre
 
 * [[Program Startup|Program-Startup]]
 * [[Ajax Request|AJAX-Request]]
+
+
+[[Page Structure|Page-Structure]]
