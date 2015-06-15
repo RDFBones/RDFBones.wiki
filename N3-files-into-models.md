@@ -1,5 +1,5 @@
-Let see what happens in this n3 file. 
 In the homePageDataGetter.n3 at the beginnig for the lib-home-page.ftl a dataGetter is defined. 
+
 ```<freemarker:lib-home-page.ftl> display:hasDataGetter display:academicDeptsDataGetter .```
 
 this ```display:academicDeptsDataGetter``` is only a name. In the next line the corresponding class is defined.
