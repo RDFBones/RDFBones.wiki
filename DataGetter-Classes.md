@@ -92,3 +92,5 @@ The VClasses are cached at the startup, practically we just select one from it b
           return data;
     }
 ```
+
+And the bodyTemplate is set ```page-classgroup.ftl```.
