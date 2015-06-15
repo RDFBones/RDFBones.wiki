@@ -6,7 +6,7 @@ This class defines the path to the config file :
 private static final String APPLICATION_SETUP_PATH = "config/applicationSetup.n3";
 ```
 Here is the file [[applicationSetup.n3|ApplicationSetup-N3]], where the classes are defined in a small ontology.
-Important that aince the input file is in .n3 format, firstly it is loaded into Model object, by the following method.
+Important that aince the input file is in .n3 format, firstly it is loaded into Model object, by the following method. ```this.configFile``` is set based on the path previously.
 
 ```java
 private void loadApplicationConfigFile() {
@@ -28,7 +28,7 @@ private void createConfigurationBeanLoader() {
 		this.loader = new ConfigurationBeanLoader(configModel);
 	}
 ```
-Then based on the configModel a ConfigurationBeanLoader is instantiated.
+Then based on the ```configModel``` object a ```ConfigurationBeanLoader``` is instantiated.
 The next function instantiate the classes which were defined in the ```application.n3``` file.
 ```java
 private void instantiateTheApplication() {
