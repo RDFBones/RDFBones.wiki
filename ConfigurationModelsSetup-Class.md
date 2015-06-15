@@ -26,7 +26,7 @@ public void contextInitialized(ServletContextEvent sce) {
 
 ```
 * rdf/displayDisplay/everyTime/[[displayDisplay.n3|display-Display-N3]]
-* rdf/displayTbox/everyTime/[[displayDisplay.n3|display-Display-N3]]
+* rdf/displayTbox/everyTime/[[displayTBOX.n3|display-TBOX-N3]]
 * rdf/auth/everyTime/[[permission_config.n3|permission-config-N3]]
 
 
