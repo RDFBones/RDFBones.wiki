@@ -12,11 +12,4 @@ private static final String dataGetterQuery =
         "}";      
 
 ```
-If we check the n3 files from the previous page, the three query was the savetoVar, queryModel, query.
 
-
-This is the list of all values with ```saveToVar``` predicates.
-
-homePageDataGetters.n3  - ```display:academicDeptsDataGetter display:saveToVar "academicDeptDG" ```
-vivoConceptDataGetters.n3 - ```display:getDepartmentDataGetter display:saveToVar "departmentsResults"```
-vivoConceptDataGetters.n3 - ```display:getVocabServiceDataGetter display:saveToVar "vocabularyService"```
