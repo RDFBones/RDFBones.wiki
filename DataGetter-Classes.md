@@ -31,4 +31,4 @@ display:homeDataGetter
 
 ```
 
-??? It is questionary which query get thi
+If we remember in the previous page the predicate in the SPARQL query ask for the predicate : ```display:hasDataGetter``` which is connected with the above listed subjects.
