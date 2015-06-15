@@ -14,3 +14,7 @@ The effect of some classes are explained here.
 * [[ConfigurationModelsSetup|ConfigurationModelsSetup-Class]]
 * [[ContentModelSetup|ContentModelSetup-Class]]
 * [[Setting and accessing the Content Models|Set-Access-Content-Models]]
+
+
+If the application is opened in the browser, the ```HomePageController.java``` class is called.
+[[HomePageController.class|HomePageController-class]]
