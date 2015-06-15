@@ -4,10 +4,9 @@ In the homePageDataGetter.n3 at the beginnig for the lib-home-page.ftl a dataGet
 
 this ```display:academicDeptsDataGetter``` is only a name. In the next line the corresponding class is defined.
 
-```display:academicDeptsDataGetter
-    a <java:edu.cornell.mannlib.vitro.webapp.utils.dataGetter.SparqlQueryDataGetter> ```
+```display:academicDeptsDataGetter a <java:edu.cornell.mannlib.vitro.webapp.utils.dataGetter.SparqlQueryDataGetter> ```
 
-After comes a ```display:query``` predicat
+After comes a ```display:query``` predicate
 
 ```
 display:query """
