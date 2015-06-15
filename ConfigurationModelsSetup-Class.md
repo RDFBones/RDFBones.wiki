@@ -89,4 +89,4 @@ display/everytime/
 * [[vivoConceptDataGetters.n3| vivoConceptDataGetters-n3]]
 * [[vivoOrganizationDataGetters.n3| vivoOrganisationDataGetter-n3]]
 
-Description for what they do :[[N3 files into models||N3-files-into-models]] 
+Description for what they do : [[N3 files into models|N3-files-into-models]] 
