@@ -6,6 +6,8 @@ this ```display:academicDeptsDataGetter``` is only a name. In the next line the 
 
 ```display:academicDeptsDataGetter a <java:edu.cornell.mannlib.vitro.webapp.utils.dataGetter.SparqlQueryDataGetter> ```
 
+Let see what is in the [[SparqlQueryDataGetter.class|SparqlQueryDataGetter]]
+
 After comes a ```display:query``` predicate
 
 ```
