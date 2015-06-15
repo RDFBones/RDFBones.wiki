@@ -1,3 +1,5 @@
+[[Back|ConfigurationModelsSetup-Class]]
+
 In the homePageDataGetter.n3 at the beginnig for the lib-home-page.ftl a dataGetter is defined. 
 
 ```<freemarker:lib-home-page.ftl> display:hasDataGetter display:academicDeptsDataGetter .```
