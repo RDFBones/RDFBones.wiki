@@ -28,7 +28,7 @@ public OntModel getDisplayModel(){
     	return ModelAccess.on(this).getOntModel(DISPLAY);
     }
 ``` 
-Which model was already set in 
+Which model was already set in [[ConfigurationModelsSetup-Class|ConfigurationModelsSetup-Class]]
 
 The ```DataGetterUtils``` class is responsible for the instantiation of the different dataGetterClasses.
 
