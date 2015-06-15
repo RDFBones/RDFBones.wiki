@@ -50,4 +50,9 @@ public static List<DataGetter> getDataGettersForPage(VitroRequest vreq, Model di
 ```
 The VitroRequest has a parameter ```"data_getters_for_page"``` which is read or set by this function. Of course it set only once by the application startup.
 
+The first the ```List<String> dgUri are set from the following query and the displaymodel :
+```java
+String query = prefixes + 
+             "SELECT ?dataGetter WHERE { ?associatedURI display:hasDataGetter ?dataGetter }";
 
+And based on the URI-s the DataGetter classes are instantiated.
