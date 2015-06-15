@@ -25,6 +25,11 @@ public void contextInitialized(ServletContextEvent sce) {
 	}
 
 ```
+* rdf/displayDisplay/everyTime/[[displayDisplay.n3|display-Display-N3]]
+* rdf/displayTbox/everyTime/[[displayDisplay.n3|display-Display-N3]]
+* rdf/auth/everyTime/[[permission_config.n3|permission-config-N3]]
+
+
 
 Let see what the ```setupModel(..)``` method does
 
@@ -41,6 +46,37 @@ private void setupModel(ServletContext ctx, String modelUri,
 		}
 	}
 ```
+The ```modelUri``` will be uri mention at the beginning.
 Based on the ```ServletContentext``` instance and the above mentioned ```modelUri```  we get the ```OntModel``` instance. Afterwards this instance is added to the loadFirstTimeFiles which loads the RDF files into Model.
 
+```java
+
+public static void loadEveryTimeFiles(String modelPath, OntModel model) {
+		OntModel everytimeModel = ModelFactory
+				.createOntologyModel(OntModelSpec.OWL_MEM);
+		String home = locateHomeDirectory();
+		Set<Path> paths = getPaths(home, RDF, modelPath, EVERY_TIME);
+		for (Path p : paths) {
+			log.info("Loading " + relativePath(p, home));
+			readOntologyFileIntoModel(p, everytimeModel);
+		}
+		model.addSubModel(everytimeModel);
+	}
+```
+
+The ```OntModelSpec.OWL_MEM``` variable is defined in Jena.
 An important file is the [[menu.n3|Menu-N3]]. This defines the menu elements on the page, and the corresponding data getter classes. 
+
+```java
+private static void readOntologyFileIntoModel(Path p, Model model) {
+		String format = getRdfFormat(p);
+		log.debug("Loading " + p);
+		try (InputStream stream = new FileInputStream(p.toFile())) {
+			model.read(stream, null, format);
+			log.debug("...successful");
+		} catch (Exception e) {
+			log.warn("Could not load file '" + p + "' as " + format
+					+ ". Check that it contains valid data.", e);
+		}
+	}
+```
