@@ -4,3 +4,8 @@ The frame of the page is the ```page-home.ftl```. This file encompasses the othe
 <#import "lib-home-page.ftl" as lh>
 ```
 [[lib-home-page.ftl|lib-home-page.ftl]]
+
+
+***
+<body class="${bodyClasses!}">
+***
