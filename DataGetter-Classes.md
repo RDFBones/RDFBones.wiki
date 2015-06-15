@@ -52,9 +52,10 @@ Where the getClassGroupForDataGetter executes the following query :
           ?dataGetterURI display:forClassGroup ?classGroupUri .
         } 
 ```
+Which return the classes from the VIVO ontology if they are exist in the displaymodel. This is the way how do we define in the n3 files different behaviour for the ClassGroupPageData class.
 
 
-Its most important method is the getData:
+Its most important method is the getData, which is dependent on the ```classGroupUri``` field.
 
 ```java
 @Override
@@ -71,36 +72,14 @@ Its most important method is the getData:
                   break;
               }
           }
-          if( classGroupUri != null && !classGroupUri.isEmpty() && group == null ){ 
-              /*This could be for two reasons: one is that the classgroup doesn't exist
-               * The other is that there are no individuals in any of the classgroup's classes */
-              group = vreq.getWebappDaoFactory().getVClassGroupDao().getGroupByURI(classGroupUri);
-              if( group != null ){
-                  List<VClassGroup> vcgFullList = vreq.getWebappDaoFactory().getVClassGroupDao()
-                      .getPublicGroupsWithVClasses(false, true, false);
-                  for( VClassGroup vcg : vcgFullList ){
-                      if( classGroupUri.equals(vcg.getURI()) ){
-                          group = vcg;
-                          break;
-                      }                                
-                  }
-                  
-                  setAllClassCountsToZero(group);
+...  
+```
+The VClasses are cached at the startup, practically we just select one from it based on the ```classGroupUri``` from the ```DataGetterUtils```.
 
-                  log.debug("Retrieved class group " + group.getURI()
-                        + " and returning to template");
-                  if (log.isDebugEnabled()) {
-                      List<VClass> groupClasses = group.getVitroClassList();
-                      for (VClass v : groupClasses) {
-                        log.debug("Class " + v.getName() + " - " + v.getURI()
-                                + " has " + v.getEntityCount() + " entities");
-                      }
-                  }               
-              }else{
-                  throw new RuntimeException("classgroup " + classGroupUri + " does not exist in the system");
-              }              
-          }          
-         
+```java
+...
+         /* There is a part of the code which is not so important */          
+  
           data.put("vClassGroup", group);  //may put null
           
           //This page level data getters tries to set its own template,
@@ -113,4 +92,3 @@ Its most important method is the getData:
           return data;
     }
 ```
-
