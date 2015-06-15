@@ -1,12 +1,5 @@
 The most important method :
 
-??? The displayModel is in the VitroRequest. Where did we define it.
-```java
-public OntModel getDisplayModel(){
-    	return ModelAccess.on(this).getOntModel(DISPLAY);
-    }
-(public static final String DISPLAY = "http://vitro.mannlib.cornell.edu/default/vitro-kb-displayMetadata";)
-```
 
 ```java
 protected ResponseValues processRequest(VitroRequest vreq) throws InstantiationException, IllegalAccessException, ClassNotFoundException, NoSuchMethodException, InvocationTargetException { 
@@ -28,6 +21,14 @@ protected ResponseValues processRequest(VitroRequest vreq) throws InstantiationE
         return new TemplateResponseValues(BODY_TEMPLATE, body);
     }
 ```
+
+Small reminder :
+```java
+public OntModel getDisplayModel(){
+    	return ModelAccess.on(this).getOntModel(DISPLAY);
+    }
+``` 
+Which model was already set in 
 
 The ```DataGetterUtils``` class is responsible for the instantiation of the different dataGetterClasses.
 
