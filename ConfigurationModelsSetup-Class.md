@@ -63,6 +63,7 @@ public static void loadEveryTimeFiles(String modelPath, OntModel model) {
 		model.addSubModel(everytimeModel);
 	}
 ```
+It is a bit tricky. To the ```model```, which is got from the ```modelUri``` through the ```ModelAccess``` class, the ```everytimeModel``` is only added as SubModel.
 
 The ```OntModelSpec.OWL_MEM``` variable is defined in Jena.
 An important file is the [[menu.n3|Menu-N3]]. This defines the menu elements on the page, and the corresponding data getter classes. 
