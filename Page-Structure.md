@@ -7,5 +7,5 @@ The frame of the page is the ```page-home.ftl```. This file encompasses the othe
 
 
 ***
-<body class="${bodyClasses!}">
+`<body class="${bodyClasses!}">`
 ***
