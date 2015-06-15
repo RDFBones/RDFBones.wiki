@@ -58,3 +58,7 @@ String query = prefixes +
              "SELECT ?dataGetter WHERE { ?associatedURI display:hasDataGetter ?dataGetter }";
 
 And based on the URI-s the DataGetter classes are instantiated.
+
+
+Let us see the the dataGetter classes and the variables defined by them.
+[[DataGetter Classes|DataGetter-Classes]]
