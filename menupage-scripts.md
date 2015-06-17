@@ -1,4 +1,4 @@
-`
+```
 <#-- $This file is distributed under the terms of the license in /doc/license.txt$ -->
 
 <#-- Template to setup and call scripts for menupages -->
@@ -48,4 +48,4 @@
 <#-- Script to enable browsing individuals within a class -->
 ${scripts.add('<script type="text/javascript" src="${urls.base}/js/jquery_plugins/jquery.scrollTo-min.js"></script>',
               '<script type="text/javascript" src="${urls.base}/js/menupage/browseByVClass.js"></script>')}
-`
+```
