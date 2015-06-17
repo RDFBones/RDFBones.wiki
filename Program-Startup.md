@@ -18,3 +18,5 @@ The effect of some classes are explained here.
 
 If the application is opened in the browser, the ```HomePageController.java``` class is called.
 [[HomePageController.class|HomePageController-class]]
+
+[Description of the FTL files](FTL-files)
