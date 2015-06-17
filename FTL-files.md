@@ -71,4 +71,5 @@ The FreemarkerHttpServlet class extends the VitroHttpServlet and thus the HttpSe
 
         ....
         }
-}```
+}
+```
