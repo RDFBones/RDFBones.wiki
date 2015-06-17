@@ -53,18 +53,14 @@ The FreemarkerHttpServlet class extends the VitroHttpServlet and thus the HttpSe
         throws IOException, ServletException {
         
         super.doGet(request,response);   
-        
         VitroRequest vreq = new VitroRequest(request);
         ResponseValues responseValues = null;
-        
     	try {
-
             // This method does a redirect if the required authorizations are not met, so just return. 
             if (!isAuthorizedToDisplayPage(request, response, requiredActions(vreq))) {
                 return;
             }
-            
-			responseValues = processRequest(vreq);			
+	        responseValues = processRequest(vreq);			
 	        doResponse(vreq, response, responseValues);	 
 	        
     	} catch (Throwable e) {
