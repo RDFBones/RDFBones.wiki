@@ -43,3 +43,5 @@ The whole file  : [identify.ftl](identify-ftl-variable)
 * user.hasSiteAdminAccess
 * urls.myAccount
 
+Apart of the defined .ftl files, there is one important variable, the ```${body}``` in the middle of the file.
+This body String is defined in the [FreemarkerHttpServlet class](FreemarkerHttpServlet-class).
