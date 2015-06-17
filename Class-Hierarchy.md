@@ -51,4 +51,10 @@ then based on the above mentioned constants, the ```UserAccountsMyAccountPage```
 
 	private static final String PROPERTY_PROFILE_TYPES = "proxy.eligibleTypeList";
 ```
-Based on this constants it creates the ResponseValues object. 
+The the object returned by this class:
+
+```java
+return new TemplateResponseValues(TEMPLATE_NAME, body);
+```
+
+So it is really important that, the ```TemplateResponseValues``` class constructor gets as first parameter the name of the .ftl files
