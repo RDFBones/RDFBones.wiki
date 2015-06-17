@@ -3,7 +3,7 @@
 
 Let start with the ```package edu.cornell.mannlib.vitro.webapp.controller.accounts.user```. 
 
-This package has only one class, which is in the ```web.xml```. This class is the ```UserAccountsUserController```, which extends the ```FreemarkerHttpServlet``` and has the ```protected ResponseValues processRequest(VitroRequest vreq) { ... }``` method. What else is to recognise that this is the only one class, whose name ends with 'Controller'. It uses other classes to build the response.
+This package has only one class, which is in the ```web.xml``` with the ```/accounts/*``` url-pattern. This class is the ```UserAccountsUserController```, which extends the ```FreemarkerHttpServlet``` and has the ```protected ResponseValues processRequest(VitroRequest vreq) { ... }``` method. What else is to recognise that this is the only one class, whose name ends with 'Controller'. It uses other classes to build the response.
 
 It has different to constants, which are compared with the ```vreq.getPathInfo()``` in order to perform the appropriate response.
 
@@ -17,9 +17,9 @@ private static final String ACTION_CREATE_PASSWORD = "/createPassword";
  For example it user the ```UserAccountsMyAccountPage``` class, if the ```/vivo/accounts/myAccount``` arrives.
 In the  the variable names and the corresponding .ftl file is defined. This variable called in the .ftl files as ```urls.myAccount```.
 
-In the ```FreemarkerHttpServlet``` class it is defined in the buildRequestUrls(..) method :
+In the ```FreemarkerHttpServlet``` class it is defined in the following was:
 
-```requestUrls.put("myAccount", UrlBuilder.getUrl("/accounts/myAccount"));```
+```map.put("urls", buildRequestUrls(vreq));```
 
 ```
 private Map<String, Object> buildRequestUrls(VitroRequest vreq) {
@@ -30,6 +30,9 @@ private Map<String, Object> buildRequestUrls(VitroRequest vreq) {
         return requestUrls;
     }
 ```
+
+Let's go back to the ```UserAccountUserController``` class. So if ```/vivo/accounts/myAccount``` request arrives
+then based on the above mentioned constants, the ```UserAccountsMyAccountPage``` class is called, where the ftl file and its variables are defined.
 
 ```java
 	private static final String PARAMETER_SUBMIT = "submitMyAccount";
