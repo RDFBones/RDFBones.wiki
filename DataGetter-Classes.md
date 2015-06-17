@@ -52,7 +52,7 @@ Where the getClassGroupForDataGetter executes the following query :
           ?dataGetterURI display:forClassGroup ?classGroupUri .
         } 
 ```
-Which return the classes from the VIVO ontology if they are exist in the displaymodel. This is the way how do we define in the n3 files different behaviour for the ClassGroupPageData class.
+Which return the class from the VIVO ontology if they are exist in the displaymodel. This is the way how do we define in the n3 files different behaviour for the ClassGroupPageData class.
 
 
 Its most important method is the getData, which is dependent on the ```classGroupUri``` field.
