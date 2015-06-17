@@ -20,3 +20,5 @@ If the application is opened in the browser, the ```HomePageController.java``` c
 [[HomePageController.class|HomePageController-class]]
 
 [Description of the FTL files](FTL-files)
+
+[Class Hierarchy](Class-Hierarchy)
