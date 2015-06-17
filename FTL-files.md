@@ -1,8 +1,36 @@
 [Back](Program-Startup)
 
-Let us start with the identify .ftl
+The page-home.ftl calls includes : ```<#include "page.ftl">```
 
-The variables of the file  : [identify.ftl variables](identify-ftl-variable)
+It is important to see what is in the page.ftl :
+```
+<#import "lib-list.ftl" as l>
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <#include "head.ftl">
+    </head>
+    
+    <body class="${bodyClasses!}" onload="${bodyOnload!}">
+        <#include "identity.ftl">
+        <#include "search.ftl" >
+        <#include "menu.ftl">
+
+		<#-- VIVO OpenSocial Extension by UCSF -->
+		<#if openSocial??>
+			<#if openSocial.visible>
+            	<div id="gadgets-tools" class="gadgets-gadget-parent"></div>
+            </#if>	
+		</#if>	
+        
+        ${body}
+        
+        <#include "footer.ftl">
+    </body>
+</html>
+```
+The whole file  : [identify.ftl variables](identify-ftl-variable)
 
 * urls.home
 * urls.index
@@ -14,3 +42,4 @@ The variables of the file  : [identify.ftl variables](identify-ftl-variable)
 * user.loggedIn
 * user.hasSiteAdminAccess
 * urls.myAccount
+
