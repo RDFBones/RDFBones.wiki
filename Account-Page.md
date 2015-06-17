@@ -1,7 +1,5 @@
 [Back](FTL-files)
 
-[[Back to the Web Aplication|Web-application]]
-
 
 Let start with the ```package edu.cornell.mannlib.vitro.webapp.controller.accounts.user```. 
 
