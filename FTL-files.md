@@ -45,3 +45,30 @@ The whole file  : [identify.ftl](identify-ftl-variable)
 
 Apart of the defined .ftl files, there is one important variable, the ```${body}``` in the middle of the file.
 This body String is defined in the [FreemarkerHttpServlet class](FreemarkerHttpServlet-class).
+
+The FreemarkerHttpServlet class extends the VitroHttpServlet and thus the HttpServlet. Let see the ```dogGet``` method:
+```java
+@Override
+	public void doGet( HttpServletRequest request, HttpServletResponse response )
+        throws IOException, ServletException {
+        
+        super.doGet(request,response);   
+        
+        VitroRequest vreq = new VitroRequest(request);
+        ResponseValues responseValues = null;
+        
+    	try {
+
+            // This method does a redirect if the required authorizations are not met, so just return. 
+            if (!isAuthorizedToDisplayPage(request, response, requiredActions(vreq))) {
+                return;
+            }
+            
+			responseValues = processRequest(vreq);			
+	        doResponse(vreq, response, responseValues);	 
+	        
+    	} catch (Throwable e) {
+
+        ....
+        }
+}```
