@@ -30,7 +30,7 @@ It is important to see what is in the page.ftl :
     </body>
 </html>
 ```
-The whole file  : [identify.ftl variables](identify-ftl-variable)
+The whole file  : [identify.ftl](identify-ftl-variable)
 
 * urls.home
 * urls.index
