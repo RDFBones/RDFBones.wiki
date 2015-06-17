@@ -18,16 +18,16 @@ In the  the variable names and the corresponding .ftl file is defined. This vari
 
 In the ```FreemarkerHttpServlet``` class it is defined in the buildRequestUrls(..) method :
 
-`requestUrls.put("myAccount", UrlBuilder.getUrl("/accounts/myAccount"));`
+```requestUrls.put("myAccount", UrlBuilder.getUrl("/accounts/myAccount"));```
 
-`private Map<String, Object> buildRequestUrls(VitroRequest vreq) {
+```private Map<String, Object> buildRequestUrls(VitroRequest vreq) {
         Map<String, Object> requestUrls = new HashMap<String, Object>();
         ...
         requestUrls.put("myAccount", UrlBuilder.getUrl("/accounts/myAccount"));
         ...
         return requestUrls;
     }
-`
+```
 
 ```java
 	private static final String PARAMETER_SUBMIT = "submitMyAccount";
