@@ -17,7 +17,17 @@ private static final String ACTION_CREATE_PASSWORD = "/createPassword";
 In the  the variable names and the corresponding .ftl file is defined. This variable called in the .ftl files as ```urls.myAccount```.
 
 In the ```FreemarkerHttpServlet``` class it is defined in the buildRequestUrls(..) method :
+
 `requestUrls.put("myAccount", UrlBuilder.getUrl("/accounts/myAccount"));`
+
+`private Map<String, Object> buildRequestUrls(VitroRequest vreq) {
+        Map<String, Object> requestUrls = new HashMap<String, Object>();
+        ...
+        requestUrls.put("myAccount", UrlBuilder.getUrl("/accounts/myAccount"));
+        ...
+        return requestUrls;
+    }
+`
 
 ```java
 	private static final String PARAMETER_SUBMIT = "submitMyAccount";
