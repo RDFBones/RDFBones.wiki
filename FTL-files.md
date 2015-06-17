@@ -2,5 +2,5 @@
 
 Let us start with the identify .ftl
 
-Here you can see the file : [identify.ftl](identify-ftl)
+The variables of the file  : [identify.ftl variables](identify-ftl-variable)
 
