@@ -73,4 +73,4 @@ The FreemarkerHttpServlet class extends the VitroHttpServlet and thus the HttpSe
 This method is responsible for the answer to the pages. The ```processRequest``` is the important method, which is written in the by subclasses. They provide the maps, where the variables in the .ftl files become values. 
 However the FreemarkerHttServlet class does not appear in the ```web.xml``` file, but its subclasses do. 
 
-For example the ListPropertyGroupsController extends the FreemarkerHttServlet has only the ```processRequest(VitroRequest vreq)``` defined. 
+
