@@ -32,7 +32,7 @@ public OntModel getDisplayModel(){
 ``` 
 Which model was already set in [[ConfigurationModelsSetup-Class|ConfigurationModelsSetup-Class]]
 
-The ```DataGetterUtils``` class is responsible for the instantiation of the different dataGetterClasses.
+The ```DataGetterUtils``` class is responsible for the instantiation of the different dataGetterClasses, which are defined in the .n3 files.
 
 ```java
 public final static String DATA_GETTERS_FOR_PAGE = "data_getters_for_page";
