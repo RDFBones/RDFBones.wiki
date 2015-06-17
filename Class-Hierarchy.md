@@ -57,4 +57,44 @@ The the object returned by this class:
 return new TemplateResponseValues(TEMPLATE_NAME, body);
 ```
 
-So it is really important that, the ```TemplateResponseValues``` class constructor gets as first parameter the name of the .ftl files
+Where `body` is 
+`Map<String, Object> body = new HashMap<String, Object>();`
+
+which is filled with the above mentioned parameters. And it is really important that, the ```TemplateResponseValues``` class constructor gets as first parameter the name of the .ftl files
+
+Afterwards this ```TemplateResponseValues``` object is passed to the ```FreemarkerHttpServlet``` class, which runs the following method :
+
+```java
+protected void doTemplate(VitroRequest vreq, HttpServletResponse response, 
+            ResponseValues values) throws TemplateProcessingException {
+     
+        Map<String, Object> templateDataModel = new HashMap<String, Object>();        
+        templateDataModel.putAll(getPageTemplateValues(vreq));
+
+        // Add the values that we got from the subcontroller processRequest() method, and merge to the template.
+        // Subcontroller values (for example, for page title) will override what's already been set at the page
+        // level.
+        templateDataModel.putAll(values.getMap());
+        
+        // If a body template is specified, merge it with the template data model.
+        String bodyString;
+        String bodyTemplate = values.getTemplateName();        
+        if (bodyTemplate != null) {
+            // Tell the template and any directives it uses that we're processing a body template.
+            templateDataModel.put("templateType", BODY_TEMPLATE_TYPE);
+            bodyString = processTemplateToString(bodyTemplate, templateDataModel, vreq); 
+        } else {
+            // The subcontroller has not defined a body template. All markup for the page 
+            // is specified in the main page template.
+            bodyString = "";
+        }
+        templateDataModel.put("body", bodyString);
+        
+        // Tell the template and any directives it uses that we're processing a page template.
+        templateDataModel.put("templateType", PAGE_TEMPLATE_TYPE);  
+        
+        writePage(templateDataModel, vreq, response, values.getStatusCode(), values);       
+    }
+```
+
+Which content is not specially important for us, but good to see, how the Template is sent.
