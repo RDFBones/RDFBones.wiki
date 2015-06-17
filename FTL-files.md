@@ -1,5 +1,8 @@
 [[Back to the Web Aplication|Web-application]]
 
+
+A bit more detailed description of the [Account Page](Account-Page)
+
 The page-home.ftl calls includes : ```<#include "page.ftl">```
 
 It is important to see what is in the page.ftl :
