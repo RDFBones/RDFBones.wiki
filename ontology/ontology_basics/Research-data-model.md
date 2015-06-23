@@ -34,4 +34,6 @@ The following sections provide specific information on how to model certain kind
 
 [[Describing organisational structures | Organisational-structures]]
 
+[[Describing organisation, funding and personnel related to research | Research-Projects]]
+
 [[Addressing people in various contexts | People]]
