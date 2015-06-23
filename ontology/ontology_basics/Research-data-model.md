@@ -20,7 +20,9 @@ The research data model unites information from collection management with data 
 
 ## General structure
 
-As far as practicable, collection management information is addressed by reusing classes and properties from the [[Europeana Data Model (EDM) | EDM]]. This strategy intends to help institutions curating skeletal collections to contribute information on their material to the [Europeana network](http://www.europeana.eu).
+Our ontology extends the [[VIVO ontology | VIVO]] to include specific information on research in physical anthropology. In doing this, it confirms to general mechanisms established in the VIVO ontology. 
+
+In addition, collection management information is intended to be also expressed according to the [[Europeana Data Model (EDM) | EDM]]. This strategy intends to help institutions curating skeletal collections to contribute information on their material to the [Europeana network](http://www.europeana.eu).
 
 Information on biological research, on the other hand, is intended to comply with the [[Ontology for Biomedical Investigations (OBI) | OBI]]. This facilitates data uploads to specialist data platforms and maximises compatibility with other [Open Biological and Biomedical Ontologies (OBO)](http://obofoundry.org/).
 
