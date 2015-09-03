@@ -6,7 +6,7 @@ This documentation covers an RDF ontology for data from research on skeletal col
   * It can be extended to incorporate additional research protocols and methods.
   * It supports data flow between repositories.
   * It provides a basis for quality assessment when pooling data from various sources for large-scale studies.
-  * Our ontology can be implemented in newly developed software.#
+  * Our ontology can be implemented in newly developed software.
 
 You can find a more detailed description on the [project website](http://www.uniklinik-freiburg.de/anthropology/research/osteologic-database-project.html).
 
