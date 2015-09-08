@@ -12,6 +12,6 @@ You can find a more detailed description on the [project website](http://www.uni
 
 ## Wiki categories
 
-| [[/images/application.png]] | [[/images/ontology.png]] |
+| [[/images/doc1.tiff]] | [[/images/ontology.png]] |
 |:---------------------------:|:------------------------:|
 | [[Web application|Web-application]] | [[Ontology|Ontology]] |
