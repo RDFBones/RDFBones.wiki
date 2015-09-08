@@ -1,1 +1,1 @@
-![namost](https://drive.google.com/drive/u/0/folders/0B_UgyL0RdqzTcTQ4clZjNW1EX00)
+[[images/fileStore1.tiff]]
