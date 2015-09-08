@@ -1,1 +1,1 @@
-![View](https://drive.google.com/drive/u/0/fo![Namost](https://drive.google.com/drive/u/0/folders/0B_UgyL0RdqzTcTQ4clZjNW1EX00)lders/0B_UgyL0RdqzTcTQ4clZjNW1EX00)
+![namost](https://drive.google.com/drive/u/0/folders/0B_UgyL0RdqzTcTQ4clZjNW1EX00)
