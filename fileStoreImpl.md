@@ -1,1 +1,1 @@
-![na](images/fileStore1.tiff)
+[images/fileStore1.tiff]
