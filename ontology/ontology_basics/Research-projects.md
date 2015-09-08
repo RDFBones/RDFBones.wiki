@@ -1,0 +1,1 @@
+In general, all undertakings involving some kind of investigation can be described as projects. If this is done to foster scientific research, the project falls into the class [[Research Project | ResearchProject]].
