@@ -1,1 +1,1 @@
-[[images/ontology.png]]
+[[images/doc1.tiff]]
