@@ -8,3 +8,4 @@ This pages aims to describe the parts of the VIVO web application, which are pre
 * [Class Hierarchy](Class-Hierarchy)
 * [[Ajax Request|AJAX-Request]]
 * [FileStore Implementation](File Store Implementation)
+[Fileupload predicate](Fileupload predicate)
