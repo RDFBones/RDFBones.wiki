@@ -1,1 +1,1 @@
-[[images/doc1.tiff]]
+[[images/customEntryForm.png]]
