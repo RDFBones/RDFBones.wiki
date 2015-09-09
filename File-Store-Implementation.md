@@ -51,11 +51,9 @@ An example for the publication :
 
 [[images/customView.png]]
 
-To achieve this by the hasImage predicate, we need to assign a configuration xml file to the predicate by loading the following triple to the triple store.
-The following triple is store in the rdf/display/everytime folder in the third tier :
+To achieve this by the _hasImage_ predicate, we need to assign a configuration xml file to the predicate, by loading the following triple to the triple store (stored in the rdf/display/everytime folder in the third tier) :
 
 ```
-(prefixes)
 file:hasImage display:listViewConfigFile "listViewConfig-hasImage.xml" .
 ```
 
