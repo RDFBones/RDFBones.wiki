@@ -42,16 +42,6 @@ fileIndividual		ourOntology:fileDescription		description.
 
 By the way it is almost the same, as triples created at the profile image upload process. The difference that in this case we do not have thumbnail image and predicate is _hasImage_ or _hasDocument_, instead _vitro-public:profileImage_.
 
-Let us jump to the planing level from the implementation level of the file store!
-
-We can consider the above mention 6 triples as a unit, that contains information about file, and its access point is the fileIndividual instance. In my opinion the task is define the predicates, that connect this fileIndividual with instances of the class, to which we want to upload any file.
-
-So the data would like that :
-
-[[images/fileStore.png]]
-
-So as specification I would expect to define the class of the individual instances (depicted with black rectangle) and the predicates (black arrows). 
-
 ## The display of the files
 
 To this we need to see how the profile page of an individual is generated. 
