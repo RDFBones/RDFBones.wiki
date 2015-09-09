@@ -16,4 +16,6 @@ This means, if we send request, that we want to see the entry form of the hasIma
 The next step is to define the class, which is responsible for the saving of the uploaded document in the filestore and corresponding data in the triple store. This class is the FileUploadController. I believe, for now it does not really matter how do I define it. Relevant is, that this class performs all the operations that is related to the file saving. Important to know, that apart the files uploaded by the user, the individual uri of the person - whose page are we in – is sent as well to the server.
 Let us see the triples, during the saving process
 
+`individualUri		file:hasImage/hasDocument (dependind on the form)									fileIndividual.
 
+`
