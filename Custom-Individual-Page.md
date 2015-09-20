@@ -5,6 +5,29 @@ The problem is that we can choose only from the VClasses, whose instances will b
 
 The next, which is more related to the file store, that it needs to be figured out, what are the possibilitie to show a predicate in the profile page.
 
+There should be a branching in the uploadFileItem.ftl, according to where it is called. If it is called, from the DocumentIndividualPage, then it has to allow upload only one file. In case it is called from any other type of individual, to which we want to add more images for example to the user.
+
+The ClassGroups are the solution for us. It would be great to define automatically the classgroup, with sparql queries. Right now we can add the classes only to one classgroup. This is just an interface issue.
+Task for later. Convenient interface for adding multiple classes to a class group at the same time. This requires an interface that shows all classes in the system.
+
+
+
+Every modification on the interface, which influence the data model, should be dowloaded. The reason, is to be able to transfer the knowledge between insititutes.
+
+
+If we want to add individuals to system, we can only do it directly only for VClasses. So the extension from VClasses to any class is important here as well. This task is important for Page management as well. 
+Then if it is there, we should be able to create custom upload forms as well. This are really poor right now. For each class they are the same, except the foaf:Person and its subclasses, where first-, middle- and lastname field appears. 
+
+So the problem is that there is no property group to Video. Thus its profile is quite poor.
+
+These custom view form would similar to the custom entry form, with the difference that they would be connected to classes in the display ontology.
+
+
+Do it with the fileUploader class simply. 
+Then the dataGetters are coming, which helps to find the uploaded files and show it.
+
+Then figure out how 
+Second : Then use the /edit/process 
 
 
 
