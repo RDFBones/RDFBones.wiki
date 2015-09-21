@@ -8,7 +8,9 @@ The first step is to assign an ftl file to the class :
 bibo:Document	vitro:customDisplayViewAnnot "documentProfilePage.ftl"^^xsd:string .
 ```
 
-This custom ftl file aims to display information related to the instance of _bibo:Document_ classes. Therefore we have to define.
+This custom ftl file aims to display information related to the instance of _bibo:Document_ classes. Let assume we have the following triples in the triplestore.
+
+
 
 
 So if we want to display specific information on our custom profile page, then we need to assing a dataGetter to the class, whose instances have to be displayed in a new way. This dataGetter is responsible for querying the data for the new template files.
