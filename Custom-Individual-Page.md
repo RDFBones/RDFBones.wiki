@@ -18,9 +18,10 @@ And we want show on the the profile page of _docmumentInstance_ the values of _p
 [[images/biboDG.png]]
 
 
-Then these data will be stored for the Freemarker templates, and can be used with the _documentInfo_ variable in the following way : 
+Then these data will be stored for the Freemarker templates, and can be used with the _documentInfo_ variable in the  _documentProfilePage.ftl_ (defined at the beginning) : 
 
 ```
+#documentProfilePage.ftl
 <div> ${documentInfo.xyzVar} </div>
 <div> ${documentInfo.abcVar} </div>
 ```
