@@ -23,10 +23,9 @@ Then these data will be stored for the Freemarker templates, and can be used wit
 ```
 <div> ${documentInfo.xyzVar} </div>
 <div> ${documentInfo.abcVar} </div>
-
 ```
 
-So the 
+
 
 
 
