@@ -1,4 +1,20 @@
-So if we want to display specific information on our custom profile page, then we need to assing a dataGetter to the class, whose instances have to be displayed with the profile page. This dataGetter is responsible for querying the data for the new template files.
+The source of the customisation of the profile page : 
+
+https://wiki.duraspace.org/display/VIVO/Class-specific+templates+for+profile+pages
+
+The first step is to assign an ftl file to the class : 
+ 
+```
+bibo:Document	vitro:customDisplayViewAnnot "documentProfilePage.ftl"^^xsd:string .
+```
+
+This custom ftl file aims to display information related to the instance of _bibo:Document_ classes. Therefore we have to define.
+
+
+So if we want to display specific information on our custom profile page, then we need to assing a dataGetter to the class, whose instances have to be displayed in a new way. This dataGetter is responsible for querying the data for the new template files.
+
+
+
 
 
 The problem is that we can choose only from the VClasses, whose instances will be displayed on the page. I think it only dependent on the interface. I mean if it were achieved, that each class is sent to the list, from where choose for the new page, then I believe the problem could be solved.
@@ -28,8 +44,5 @@ Then the dataGetters are coming, which helps to find the uploaded files and show
 
 Then figure out how 
 Second : Then use the /edit/process 
-
-
-
 
 
