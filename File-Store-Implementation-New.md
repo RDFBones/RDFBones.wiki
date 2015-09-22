@@ -19,11 +19,13 @@ So each individual that added to this the classes of the _Files_ class group wil
 The next step was to create individual profile pages for the _Document_ instances. This is described here :
 * [Custom Individual Page](Custom Individual Page)
 
-But there is a little extension to it. Namely I differentiate the images from the other documents, since the images can be displayed nicely on the page. Let me explain through the next image :
+But there is a little extension to it. Namely I differentiate the images from the other documents, since the images can be displayed nicely on the page. This is done by defining different custom views to the image and document classes :
 
 [[images/customClassView.png]]
 
 We can see the to the _bibo:Document_ and to the _bibo:Image_  classes were assigned to different ftl template files. This means the Images (or its subclasses) are displayed in a way, and all other subclasses of the _bibo:Document_ are displayed in an other way. So the _img21_ instance will be display with the _imageProfilePage.ftl_ and the _book643_ and the _video432_ with the _documentProfilePage_. 
+The two triples are defined on the _documentCustomDipsplay.ttl_ and the imageCustomDisplay.ttl files (they are on the fileStore branch).
+
 
 Before uploading a File to the document item it looks like this :
 
