@@ -1,14 +1,17 @@
 I started the implementation with creating a new class group, the _Files_. Then I added the _bibo:Document_ and
-three other subclasses to it. So on the administrator page the following can be seen.
+three other subclasses to it. The _Site Admin_ page : 
+
 
 [[images/fileStore1.png]]
 
 
-Then I added a new page in the following way.
+Then I added a new page on the _Page Management_ site of the administrator interface.
 
 [[images/fileStore12.png]]
 
-So each individual that added to this the classes of the _Files_ class group will be displayed on the Filestore page. Like this :
+
+So each individual that added to this the classes of the _Files_ class group will be displayed on the Filestore page. 
+
 
 [[images/fileStore2.png]]
 
@@ -19,20 +22,22 @@ But there is a little extension to it. Namely I differentiate the images from th
 
 [[images/customClassView.png]]
 
-We can see the to the _bibo:Document_ and to the _bibo:Image_ were an customDisplayViewAnnotation ftl assigned. Then I realised that only the Images (or its subclasses) are displayed on a different way, and all other subclasses of the _bibo:Document_ are displayed in same way. Later we will see images who they look.
+We can see the to the _bibo:Document_ and to the _bibo:Image_ were an customDisplayViewAnnotation ftl assigned. Then I realised that only the Images (or its subclasses) are displayed on a different way, and all other subclasses of the _bibo:Document_ are displayed in same way. Later we will see images who they look. So the _img21_ instance will be display with the _imageProfilePage.ftl_ and the _book643_ and the _video432_ with the _documentProfilePage_. 
 
 Before uploading a File to the document item it looks like this :
 
 [[images/noFileYet.png]]
 
-To upload a new file we need to click on the add file button. This button is configured as any button for the predicates in the propertygroups. So I could assign to them a custom entry form. 
+To upload a new file we need to click on the add file button. This button is configured as any button for the predicates in the property groups. So I could assign to them a custom entry form, which lead to my file upload form.
+
+Now comes the interesting part. We need to define what kind of data stucture has to be created during the file upload process. At this time I do not go into details how it is stored, later I will write a nice documentation about. But let us now see the triples that are created. This structure were adopted from the profile image upload implementation.
 
 [[images/fileUploadTriples.png]]
 
 The blue nodes denote the instances, the reds the classes and the green the literals. The point is that theoretically we are on the profile page of the documentInstance and we want to achieve the data structure in the 
-grey box. At this time I do not go into details how it is stored, later I will write a nice documentation about.
+grey box. 
 
-So if store the data, then we need somehow retrieve it. As it was explained here [Custom Individual Page](Custom Individual Page) , dataGetters has to be defined to the _bibo:Document_ class to be able display the stored information. Of course the SPARQL query is completely corresponds to the above depicted data model. We should not that in this case there is no differentiation between document and image. This dataGetter relates to all document instance. 
+So if store the data, then we need somehow retrieve it. As it was explained here [Custom Individual Page](Custom Individual Page) , dataGetters has to be defined to the _bibo:Document_ class to be able display the stored information. Of course the SPARQL query is completely corresponds to the above depicted data model. We should not that in this case there is no differentiation between document and image. This dataGetter relates to all document instances. 
 
 ```
 @prefix display: <http://vitro.mannlib.cornell.edu/ontologies/display/1.1#> .
