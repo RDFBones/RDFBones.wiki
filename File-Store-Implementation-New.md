@@ -23,15 +23,15 @@ But there is a little extension to it. Namely I differentiate the images from th
 
 [[images/customClassView.png]]
 
-We can see the to the _bibo:Document_ and to the _bibo:Image_ were an customDisplayViewAnnotation ftl assigned. Then I realised that only the Images (or its subclasses) are displayed on a different way, and all other subclasses of the _bibo:Document_ are displayed in same way. Later we will see images who they look. So the _img21_ instance will be display with the _imageProfilePage.ftl_ and the _book643_ and the _video432_ with the _documentProfilePage_. 
+We can see the to the _bibo:Document_ and to the _bibo:Image_  classes were assigned to different ftl template files. This means the Images (or its subclasses) are displayed on a different way, and all other subclasses of the _bibo:Document_ are displayed in an other way. So the _img21_ instance will be display with the _imageProfilePage.ftl_ and the _book643_ and the _video432_ with the _documentProfilePage_. 
 
 Before uploading a File to the document item it looks like this :
 
 [[images/noFileYet.png]]
 
-To upload a new file we need to click on the add file button. This button is configured as any button for the predicates in the property groups. So I could assign to them a custom entry form, which lead to my file upload form.
+To upload a new file we need to click on the add file button. This button is configured as any button for the predicates in the property group tabs. So I could assign to them a custom entry form, which lead to my file upload form.
 
-Now comes the interesting part. We need to define what kind of data stucture has to be created during the file upload process. At this time I do not go into details how it is stored, later I will write a nice documentation about. But let us now see the triples that are created. This structure were adopted from the profile image upload implementation.
+Now comes the interesting part. We need to define what kind of data structure has to be created during the file upload process. At this time I do not go into details how it is stored, later I will write a nice documentation about. But let us now see the triples that are created. This structure were adopted from the profile image upload implementation.
 
 [[images/fileUploadTriples.png]]
 
