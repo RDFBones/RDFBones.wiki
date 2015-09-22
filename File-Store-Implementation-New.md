@@ -18,6 +18,7 @@ So each individual that added to this the classes of the _Files_ class group wil
 
 The next step was to create individual profile pages for the _Document_ instances. This is described here :
 * [Custom Individual Page](Custom Individual Page)
+
 But there is a little extension to it. Namely I differentiate the images from the other documents, since the images can be displayed nicely on the page. Let me explain through the next image :
 
 [[images/customClassView.png]]
