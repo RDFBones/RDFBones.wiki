@@ -25,10 +25,42 @@ Before uploading a File to the document item it looks like this :
 
 [[images/noFileYet.png]]
 
-To upload a new file we need to click on the add file button. This button is configured as any button for the predicates in the propertygroups. So I could assign to them a custom entry form, which has now much larger importance than before. With this class we can define, what should happen on the data level during the upload process. Let us see how our data structure looks. This was adopted from the profile page upload process.
+To upload a new file we need to click on the add file button. This button is configured as any button for the predicates in the propertygroups. So I could assign to them a custom entry form. 
 
 [[images/fileUploadTriples.png]]
 
+The blue nodes denote the instances, the reds the classes and the green the literals. The point is that theoretically we are on the profile page of the documentInstance and we want to achieve the data structure in the 
+grey box. At this time I do not go into details how it is stored, later I will write a nice documentation about.
+
+So if store the data, then we need somehow retrieve it. As it was explained here [Custom Individual Page](Custom Individual Page) , dataGetters has to be defined to the _bibo:Document_ class to be able display the stored information. Of course the SPARQL query is completely corresponds to the above depicted data model. We should not that in this case there is no differentiation between document and image. This dataGetter relates to all document instance. 
+
+```
+@prefix display: <http://vitro.mannlib.cornell.edu/ontologies/display/1.1#> .
+@prefix bibo:    <http://purl.org/ontology/bibo/> .
 
 
+bibo:Document display:hasDataGetter display:documentsDataGetter.
+display:documentsDataGetter a <java:edu.cornell.mannlib.vitro.webapp.utils.dataGetter.SparqlQueryDataGetter>;                       
+    display:saveToVar "dg" ;
+    display:query """
+    PREFIX display: <http://vitro.mannlib.cornell.edu/ontologies/display/1.1#> 
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX vitro-public: <http://vitro.mannlib.cornell.edu/ns/vitro/public#> 
+    SELECT (str(?downloadLoc) AS ?downloadLocation) ?mimeType ?filename
+    WHERE { 
+        
+        ?individualURI <http://vivo.mydomain.edu/individual/hasFile>  ?fileIndividual .
+        ?fileIndividual vitro-public:filename ?filename .
+        ?fileIndividual vitro-public:mimeType ?mimeType .
+        ?fileIndividual vitro-public:downloadLocation ?byteStreamIndividual .
+        ?byteStreamIndividual vitro-public:directDownloadUrl ?downloadLoc . 
+     }        
+     
+     """ .
 
+```
+
+Let us see how our instances are display if file is uploaded to them. 
+Image : 
+
+[[images/imageUploaded.png]]
