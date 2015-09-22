@@ -27,13 +27,13 @@ We can see the to the _bibo:Document_ and to the _bibo:Image_  classes were assi
 The two triples are defined on the _documentCustomDipsplay.ttl_ and the _imageCustomDisplay.ttl_ files (they are on the fileStore branch).
 
 
-Before uploading a File to the document item it looks like this :
+Before uploading a File to the document item looks like this :
 
 [[images/noFileYet.png]]
 
 To upload a new file we need to click on the add file button. This button is configured as any button for the predicates in the property group tabs. So I could assign to them a custom entry form, which lead to my file upload form.
 
-The next, that we need to define what kind of data structure has to be created during the file upload process. At this time I do not go into details how it is stored, later I will write a nice documentation about it. But let us now see the triples that are created. This structure were adopted from the profile image upload implementation.
+The next, that we need to define what kind of data structure has to be created during the file upload process. At this time I do not go into details how it is implemented, later I will write a nice documentation about it. But let us now see the triples that are created. This structure were adopted from the profile image upload implementation.
 
 [[images/fileUploadTriples.png]]
 
@@ -68,7 +68,7 @@ display:documentsDataGetter a <java:edu.cornell.mannlib.vitro.webapp.utils.dataG
 
 ```
 
-Let us see how our instances are display if file is uploaded to them. 
+Let us see how our instances are displayed if a file is uploaded to them. 
 
 Image : 
 
