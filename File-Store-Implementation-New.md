@@ -61,6 +61,12 @@ display:documentsDataGetter a <java:edu.cornell.mannlib.vitro.webapp.utils.dataG
 ```
 
 Let us see how our instances are display if file is uploaded to them. 
+
 Image : 
 
 [[images/imageUploaded.png]]
+
+
+The document is just link for downloading : 
+
+[[images/download.png]]
