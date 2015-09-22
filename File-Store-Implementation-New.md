@@ -24,7 +24,7 @@ But there is a little extension to it. Namely I differentiate the images from th
 [[images/customClassView.png]]
 
 We can see the to the _bibo:Document_ and to the _bibo:Image_  classes were assigned to different ftl template files. This means the Images (or its subclasses) are displayed in a way, and all other subclasses of the _bibo:Document_ are displayed in an other way. So the _img21_ instance will be display with the _imageProfilePage.ftl_ and the _book643_ and the _video432_ with the _documentProfilePage_. 
-The two triples are defined on the _documentCustomDipsplay.ttl_ and the imageCustomDisplay.ttl files (they are on the fileStore branch).
+The two triples are defined on the _documentCustomDipsplay.ttl_ and the _imageCustomDisplay.ttl_ files (they are on the fileStore branch).
 
 
 Before uploading a File to the document item it looks like this :
