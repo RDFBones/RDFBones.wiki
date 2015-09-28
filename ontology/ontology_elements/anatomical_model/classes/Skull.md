@@ -1,6 +1,6 @@
-## skull
+## Skull
 
-[[fma | FMA]]:FMA:46565
+[[fma | FMA]]:FMA_46565
 
 [[galen | GALEN]]:Skull
 
@@ -33,7 +33,7 @@ All cranial bones, including the hyoid bone. Use this class for all bones that a
 
 ### Synonyms
 
-cranium, cranial bones
+latin: cranium
 
 ### Examples
 
@@ -45,4 +45,4 @@ All cranial bones.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: skull | Skeletal-region:-skull]]
+[[Skeletal region: Skull | Skeletal-region:-Skull]]

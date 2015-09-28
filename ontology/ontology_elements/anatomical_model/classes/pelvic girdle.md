@@ -1,6 +1,6 @@
-## pelvic girdle
+## Pelvic girdle
 
-[[fma | FMA]]:FMA:16581
+[[fma | FMA]]:FMA_16581
 
 [[galen | GALEN]]:Pelvic girdle
 
@@ -33,7 +33,7 @@ The pelvic girdles consist of the left and right coxal bones, the sacrum and the
 
 ### Synonyms
 
-hip bone
+latin: Cingulum membri inferioris (Cingulum pelvicum).
 
 ### Examples
 
