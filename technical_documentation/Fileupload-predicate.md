@@ -1,1 +1,1 @@
-[[images/hasDocument.png]]
+[[/images/hasDocument.png]]
