@@ -1,4 +1,3 @@
-[[Back to the Web Aplication|Web-application]]
 
 When the VIVO software is at the first time called a list of Classes are instantiated. The process are substantial for the further operation.
 Just a small cut from the [[startup-listeners.txt|Startup-Listeners.txt]] file :
