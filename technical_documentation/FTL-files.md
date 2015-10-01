@@ -1,3 +1,4 @@
+[[Back|Technical documentation]]
 
 
 The page-home.ftl calls includes : ```<#include "page.ftl">```
