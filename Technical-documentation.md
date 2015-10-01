@@ -8,3 +8,4 @@ This pages aims to describe the parts of the VIVO web application, which are pre
 * [FileStore Implementation](File Store Implementation)
 * [FileStore Implementation New](File Store Implementation New)
 * [Fileupload predicate](Fileupload predicate)
+* [Add existing instance to an individual](Add existing instance to an individual)
