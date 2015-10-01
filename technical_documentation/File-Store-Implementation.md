@@ -4,16 +4,16 @@
 Due to the lack of data structure related specifaction of the FileStore issue I started the implementation by creating two predicates, the _hasImage_ and the _hasDocument_. These two predicates are in the newly created _File_ ontology. By the way this does not matter a lot now.
 In order to see these predicates on the profile pages of the person, we need to define the range class of the predicates to _foaf:Person_, and assign them to a property group, called _File_. If everything is done then we see the following image at profile page.
 
-[[images/newPredicates.png]]
+[[/images/newPredicates.png]]
 
 If we do not define any custom entry form for the _hasImage_ or _hasDocument_ predicates, and we click on the add button, then the default entry form appears. This is not so desirable for us, because we want to upload file, which needs a certain form. To solve this problem, the custom entry form class has to be defined on the object property page. A cut from the object property edit page :
 
-[[images/customEFDef.png]]
+[[/images/customEFDef.png]]
 
 The name of the class has to be written into field. In our case, this is the _FileUploadFormGenerator_ class. 
 This means, if we send request, that we want to see the entry form of the _hasImage_ or _hasDocument_ predicate, then this _FileUploadFormGenerator_ class will prepare us the response. We only need to define inside, that template file is _fileUpload.ftl_ instead of the default one. So if I click on the add button next to _hasDocument_ predicate, the following entry form is shown.
 
-[[images/customEntryForm.png]]
+[[/images/customEntryForm.png]]
 
 
 The next step is to define the class, which is responsible for saving of the uploaded document in the file store and corresponding data in the triple store. This class is the _FileUploadController_. I believe, for now it does not really matter how do I define it. Relevant is, that this class performs all the operations that is related to the file saving. Important to know, that apart the files uploaded by the user, the individual uri of the person - whose page are we in – is sent as well to the server.
@@ -49,7 +49,7 @@ At first get the type of the individual (to which class does it belong to).
 Then we check all superclasses of the found class.  Then we check all the predicates, whose domain class is at least among these classes. Then show the property groups, that contains at least one such predicate. Now comes the interesting part.  By default VIVO show only a link of the individual, which points to its profile page. But there is possibility to define so called custom view forms, which enables us to display data on the profile page, related to other individuals.
 An example for the publication :
 
-[[images/customView.png]]
+[[/images/customView.png]]
 
 To achieve this by the _hasImage_ predicate, we need to assign a configuration xml file to the predicate, by loading the following triple to the triple store (stored in the rdf/display/everytime folder in the third tier) :
 
