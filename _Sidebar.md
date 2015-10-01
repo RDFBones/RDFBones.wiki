@@ -1,6 +1,8 @@
 [[Home | Home]]
 
-[[Web application | Web-application]] 
+[[User guide | User-documentation]]
+
+[[Technical documentation | Technical-documentation]] 
 * [[Program Structure | Program-Structure]]
 * [[Program Startup|Program-Startup]]
 * [Page Structure and FTL files](FTL-files)
