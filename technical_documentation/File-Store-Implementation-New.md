@@ -1,3 +1,6 @@
+[[Back|Technical documentation]]
+
+
 I started the implementation with creating a new class group, the _Files_. Then I added the _bibo:Document_ and
 three other subclasses to it. The _Site Admin_ page : 
 
