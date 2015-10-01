@@ -1,4 +1,4 @@
-[[Back to the Web Aplication|Web-application]]
+[[Back|Technical documentation]]
 
 
 Let start with the ```package edu.cornell.mannlib.vitro.webapp.controller.accounts.user```. 
