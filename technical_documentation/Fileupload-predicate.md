@@ -14,3 +14,5 @@ Imagine, that we have an _inverseObjectProperty1_ which has conversely the domai
 
 [[/images/assignInstance2.png]]
 
+
+Because we cannot a new _Class1_ instance to i2. 
