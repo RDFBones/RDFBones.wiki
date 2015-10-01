@@ -8,4 +8,4 @@ You can find a more detailed description on the [project website](http://www.uni
 
 | [[/images/development.png]] | [[/images/users.png]] |
 |:---------------------------:|:------------------------:|
-| [[Technical documentation|Technical-documentation]] | [[User Guide|User-documentation]] |
+| [[Technical documentation|Technical-documentation]] | [[User guide|User-documentation]] |
