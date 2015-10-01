@@ -1,0 +1,1 @@
+[[/images/hasDocument.png]]

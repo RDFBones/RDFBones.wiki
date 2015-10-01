@@ -1,11 +1,8 @@
 [[Home | Home]]
 
-[[Ontology | Ontology]]
- * [[Basic Concepts | Basic-concepts-of our-ontology]]
- * [[Cited Ontologies | Other-ontologies]]
- * [[Ontology Elements | Elements-of-our-ontology]]
+[[User guide | User-documentation]]
 
-[[Web application | Web-application]] 
+[[Technical documentation | Technical-documentation]] 
 * [[Program Structure | Program-Structure]]
 * [[Program Startup|Program-Startup]]
 * [Page Structure and FTL files](FTL-files)
