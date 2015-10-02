@@ -23,3 +23,29 @@ displayTbox/everytime/displayTBOX.n3
     a owl:Class ;
     rdfs:comment "A data getter for a VClassGroup page" .
 ```
+
+## Definition of a class being in the class groups
+
+productMOds/WEB-INF/ontologies/update16to17/oldAnnotations/initialTBoxAnnotations.n3
+
+```
+obo:ERO_0000071
+      rdfs:label "Software"@en-US ;
+      vitro:inClassGroup <http://vivoweb.org/ontology#vitroClassGrouppublications> .
+```
+
+
+## Definition of a Class Group page
+
+
+rdf/display/firsttime/menu.n3 :
+
+```
+display:People 
+    a display:Page ;    
+    a display:ClassGroupPage;
+    display:forClassGroup vivoweb:vitroClassGrouppeople ;
+    display:title "People" ;
+    display:urlMapping "/people" ;
+   	display:hasDataGetter display:peopleDataGetter .
+```
