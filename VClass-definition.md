@@ -1,3 +1,15 @@
+## Creating VClassgroup
+
+```
+display:eventsDataGetter
+      a <java:edu.cornell.mannlib.vitro.webapp.utils.dataGetter.ClassGroupPageData>;
+      display:forClassGroup
+              vivoweb:vitroClassGroupevents .
+```
+
+
+
+
 rdf/display/everytime/*
 
 ```
