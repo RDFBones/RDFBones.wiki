@@ -1,5 +1,17 @@
 ## Creating VClassgroup
 
+
+rdf/applicationMetadata/firsttime/classgroups.rdf
+
+```
+<rdf:Description rdf:about="http://vivoweb.org/ontology#vitroClassGrouppublications">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="en-US">research</rdfs:label>
+    <vitro:modTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2009-12-27T08:36:28</vitro:modTime>
+    <rdf:type rdf:resource="http://vitro.mannlib.cornell.edu/ns/vitro/0.7#ClassGroup"/>
+    <vitro:displayRank rdf:datatype="http://www.w3.org/2001/XMLSchema#int">8</vitro:displayRank>
+  </rdf:Description>
+```
 ```
 display:eventsDataGetter
       a <java:edu.cornell.mannlib.vitro.webapp.utils.dataGetter.ClassGroupPageData>;
