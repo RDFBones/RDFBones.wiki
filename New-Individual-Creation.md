@@ -14,3 +14,10 @@ The N3 Optional
 ?newInd rdfs:label ?label
 ```
 
+There is a Map<String,String> newResources.
+
+
+My approach is to allowing defining everything through datagetters. So we need a completely new EditConfigurationGenerator, which prepares Java for receiving the data from the form.
+
+
+
