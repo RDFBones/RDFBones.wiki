@@ -10,3 +10,4 @@ This pages aims to describe the parts of the VIVO web application, which are pre
 * [Add existing instance to an individual](Add existing instance to an individual)
 * [VClass definition](VClass definition)
 * [Custom List View Configuration](Custom List View Configuration)
+* [New Individual Creation](New Individual Creation)
