@@ -22,7 +22,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 The following substitutions are applied 
 *  ?type <- URI of the `Information Content Entity` class.
 *  ?subject <- The URI of the individual, whose page we were on 
-*  ?predicate <- The uri of the `feutured in` property.
+*  ?predicate <- The URI of the `featured in` property.
 
 The not exist filter aims to exclude the documents that are already in the connected to the individual with the `featured in` property.
 
