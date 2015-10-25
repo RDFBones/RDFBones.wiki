@@ -16,7 +16,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
                 ?document vitro:mostSpecificType ?mst .
                 ?document rdfs:label ?label .
             FILTER NOT EXISTS { ?subject ?predicate ?document } . 	
-            } ORDER BY ?label";
+            } ORDER BY ?label
 ```
 
 The following substitutions are applied 
