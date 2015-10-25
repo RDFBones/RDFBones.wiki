@@ -4,9 +4,9 @@ Imagine that we have to following triples in our system.
 
 
 Then we go the profile page of _instance1_ and want to add an existing individual with the predicate _objectProperty1_. 
-The task is to find the individuals, which are the types of _Class2_ and offer them in a list. 
+The implementation is done for the case when the _obejctProperty1_ is the _featured_ in property, and the _Class2_ is the _Information Content Entitity_. 
 
-This is solved by using the following initial query : 
+The following initial query loads the existing triples : 
 
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
