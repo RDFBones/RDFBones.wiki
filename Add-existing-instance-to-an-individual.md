@@ -3,7 +3,9 @@ Imagine that we have to following triples in our system.
 [[images/assignInstance.png]]
 
 
-Then we go the profile page of _instance1_ and want to add an existing individual with the predicate _objectProperty1_. 
+Then we go the profile page of _instance1_ and want to add an existing individual with the predicate _objectProperty1_. In the used VIVO release, we could add the exsiting instance, only if we knew the the first 3 character of their labels. The idea is to query the existing instances at the page load, and display in a list to make it the addition a little bit more convenient. Of course the searching functionality is still there.
+
+
 The implementation is done for the case when the _obejctProperty1_ is the _featured_ in property, and the _Class2_ is the _Information Content Entitity_. 
 
 The following initial query loads the existing triples : 
