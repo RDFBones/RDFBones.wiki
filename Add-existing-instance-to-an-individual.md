@@ -44,12 +44,14 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
             ORDER BY ?label
 ```
 
+Now the `?type` in this case will be the URI of the selected class, and the pattern is the string in the filter input text.
 
+It look like this : 
 
+[[images/addInstance/filteredText.png]]
+[[images/addInstance/filteredClass.png]]
 
+And if it is not found : 
 
-The idea is to implement a modules which would list the possible instance to add on custom entry forms. So it would take care for displaying _i2_, _i3_ and _i4_ in a list on the custom entry form of the _objectProperty1_. Additionally it would care about the cardinalities. If we define the cardinality of the _objectProperty1_ is 1 then, we have to care that the user could only add one from _i2_, _i3_ and _i4_.
+[[images/addInstance/filteredNotFound.png]]
 
-Moreover we have to care about the other direction. If the _objectProperty1_ has an inverse property i.e. _inverseObjectProperty1_, with the cardinality 1 as well, and one from _i2_, _i3_ and _i4_ has a connection to any instance of _Class1_ then it should be excluded from the offered files. Like this : 
-
-[[images/assignInstance2.png]]
