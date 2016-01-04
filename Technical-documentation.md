@@ -11,3 +11,4 @@ This pages aims to describe the parts of the VIVO web application, which are pre
 * [Custom List View Configuration](Custom List View Configuration)
 * [New Individual Creation](New Individual Creation)
 * [Custom Entry Forms Role Model](Custom Entry Forms Role Model)
+* [Custom Entry Form Ontology](Custom Entry Form Ontology)
