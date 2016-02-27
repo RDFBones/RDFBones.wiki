@@ -15,4 +15,3 @@ If it is done, then a property viewer appears, that allows selecting the predica
  If we have choose an object property then the object has to be selected from the instances, and in the case of a data property we have to choose a literal.
 
 [[images/csv2rdf/selectLiteral.png]]
-
