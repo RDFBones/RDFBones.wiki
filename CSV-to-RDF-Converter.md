@@ -10,7 +10,7 @@ The next is the definition of the triples, by means of the previously made insta
 
 If it is done, then a property viewer appears, that allows selecting the predicate of the triples. We have basically two possibilities, to choose an object property or choose an data property.
 
-[[images/csv2rdf/propertyViewer]]
+[[images/csv2rdf/propertyViewe.png]]
 
  If we have choose an object property then the object has to be selected from the instances, and in the case of a data property we have to choose a literal.
 
