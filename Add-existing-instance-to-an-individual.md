@@ -3,10 +3,12 @@ Imagine that we have to following triples in our system.
 [[images/assignInstance.png]]
 
 
-Then we go the profile page of _instance1_ and want to add an existing individual with the predicate _objectProperty1_. 
-The task is to find the individuals, which are the types of _Class2_ and offer them in a list. 
+Then we go the profile page of _instance1_ and want to add an existing individual with the predicate _objectProperty1_. In the used VIVO release, we could add the exsiting instance, only if we knew the the first 3 character of their labels. The idea is to query the existing instances at the page load, and display in a list to make it the addition a little bit more convenient. Of course the searching functionality is still there.
 
-This is solved by using the following initial query : 
+
+The implementation is done for the case when the _obejctProperty1_ is the _featured_ in property, and the _Class2_ is the _Information Content Entitity_. 
+
+The following initial query loads the existing triples : 
 
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
@@ -16,13 +18,13 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
                 ?document vitro:mostSpecificType ?mst .
                 ?document rdfs:label ?label .
             FILTER NOT EXISTS { ?subject ?predicate ?document } . 	
-            } ORDER BY ?label";
+            } ORDER BY ?label
 ```
 
 The following substitutions are applied 
 *  ?type <- URI of the `Information Content Entity` class.
 *  ?subject <- The URI of the individual, whose page we were on 
-*  ?predicate <- The uri of the `feutured in` property.
+*  ?predicate <- The URI of the `featured in` property.
 
 The not exist filter aims to exclude the documents that are already in the connected to the individual with the `featured in` property.
 
