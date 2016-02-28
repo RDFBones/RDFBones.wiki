@@ -11,6 +11,8 @@ The 1. and the 3. can be stored by means of literals, because they are just stri
 
 [[images/csv2rdf/ontExplanation.png]]
 
-Additionally it would be useful to store a name and a description, as well the creator and the creatoion date of the scheme. So my proposal for the scheme ontolgy look as follows : 
+
+Besides the scheme information we should be able to assign a name and a description, so that the other users could find, understand and reuse more easily the existing conversion processes. Moreover the person, who created the scheme, and the date of the creation can be useful as well for the same purpose. So the final ontology of the CSV to RDF Converter interface looks as follows:  
 
 [[images/csv2rdf/ontology.png]]
+
