@@ -1,3 +1,4 @@
+[Back](Dynamic List Definition)
 I mean under static definition, that the programmer is needed to change the Java cone and the FTL template file in case new requirements. But the approach I propose, allows to configure the web application based on RDF triples. This practise has several advantage
 
 * The code does not change, so it does not have to be recompiled
