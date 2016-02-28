@@ -1,0 +1,16 @@
+[Back](CSV to RDF Converter)
+
+
+As we want to store information about different CSV to RDF Conversion Schemes, it is reasonable to create the class _CSV2RDFConversion_. If a new scheme is a created, a new instance of this created. The next step is to define the properties of the class. As it was explained in the [interface manual], we have the following three unit to define the conversion : 
+
+1. Literals from the CSV file
+2. New instances
+3. Triples
+
+The 1. and the 3. can be stored by means of literals, because they are just strings. However in the case of the new instances, we have to store the variable name and class uri as well. This means we cannot just connect the variable names and the classes to the CSV2RDFScheme instance, because it would not be clear which variable belongs to which class. Thus it necessary to introduce a class that makes possible the grouping of the information regarding the new instances.
+
+[[images/csv2rdf/ontExplanation.png]]
+
+Additionally it would be useful to store a name and a description, as well the creator and the creatoion date of the scheme. So my proposal for the scheme ontolgy look as follows : 
+
+[[images/csv2rdf/ontology.png]]

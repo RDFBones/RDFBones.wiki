@@ -1,4 +1,7 @@
-As the title indicates, that part of the software allows the user load data from a comma separated file into the RDF store. The data in the CSV file is in textual form, therefore they have to be stored as RDF literals. A literals cannot stay in the triple store on their own, they have to be the object of triples, whose subjects are necessarily instances. So the interface has to offer a possibility to define the type of the new instances to be created for the literals, and of course the predicates, that form the triples to store.
-The conversion, or we can call mapping as well, contains three steps. In the first step the user has to upload the CSV file. The first row of the file should be the title of the columns. After the upload, the program extracts the titles and create button for each. These titles will be used for definition of the triples to store. The next step is define what kind of new instances should be created by each row. The each instance has to belong to a specific class, so the interface opens an class viewer window.
+[Here](CSV to RDF converter Interface) you can read the manual for the usage of the CSV to RDF Converter Process.
 
-[[images/csv
+In the following I would like to discuss how can we use make the created conversion schemes reusable. If we want to reuse anything, then firstly the web application has to be able to save it, and secondly has to makes users possible to find the saved schemes. Both the saving and the recalling process work with an underlying ontology. The next part introduce the designed data structure for this purpose.
+
+
+* [Data model for CSV to RDF Converter](Data model for CSV to RDF Converter)
+
