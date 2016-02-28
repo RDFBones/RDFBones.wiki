@@ -1,0 +1,28 @@
+To understand the idea behind the dynamic list definition it is necessary it understand how can we display a list of a specific dataset statically. I mean under static definition, that the programmer is needed to change the Java cone and the FTL template file in case new requirements. But the approach I propose, allows to configure the web application based on RDF triples. This practise has several advantage
+
+* The code does not change, so it does not have to be recompiled
+* Thus web server does not have to be stopped and restarted
+* The application is programmable through the interface
+* It is not necessary to have any kind of programming knowledge in (Javascript, Java or in FTL)
+* The page configuration triples can be exchanged between institutes
+
+## Static page creation ##
+
+So let us see how can display a list that shows the existing CSV to RDF conversion schemes with name, description, creator name, and creation date.
+
+The process starts with a creation of a controller class. The task of this class is to perform the specified SPARQL query, pass the results with the template file to the template engine and send the result to client.
+Just to remind the ontology we want to query for the list looks like this : 
+
+[[images/csv2rdf/subOntology.png]]
+
+The first step is to write the SPARQL query that accesses the desired data. Important to notice if a SPARQL query is written on an ontology subset, then each node has to get a name, and all triples has to be written down.
+
+[[images/csv2rdf/query.png]]
+
+If the query is executed, then we get a table, which has as many rows as many CSV2RDFScheme instance there are, and as 4 columns, the name, description, creator and data. A such data structure is represented in JAVA by means of 
+
+```JAVA
+List<Map<String, String>> csv2rdfSchemes
+```
+
+``
