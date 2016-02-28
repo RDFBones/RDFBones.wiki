@@ -22,7 +22,24 @@ The first step is to write the SPARQL query that accesses the desired data. Impo
 If the query is executed, then we get a table, which has as many rows as many CSV2RDFScheme instance there are, and as 4 columns, the name, description, creator and data. A such data structure is represented in JAVA by means of 
 
 ```JAVA
-List<<HashMap<String,String>> csv2rdfSchemes
+List<HashMap<String,String>> csv2rdfSchemes
 ```
 
-``
+If this result set is passed to the FTL template engine with the following FTL script: 
+
+```FTL
+<html>
+ ...
+    <#list  csv2rdfSchemes as csv2rdf>
+        <div class="rowContainer">    
+           <div class="dataField"> ${csv2rdf.name} </div>
+           <div class="dataField"> ${csv2rdf.description} </div>
+           <div class="dataField"> ${csv2rdf.creator} </div>
+           <div class="dataField"> ${csv2rdf.date} </div>
+        </div>
+    </#list>
+...
+</html>
+```
+
+then the engine creates the rows for each CSV2RDFScheme instance, and fills it with appropriate data.
