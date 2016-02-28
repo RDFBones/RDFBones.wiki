@@ -1,4 +1,8 @@
-To understand the idea behind the dynamic list definition it is necessary it understand how can we display a list of a specific dataset statically. I mean under static definition, that the programmer is needed to change the Java cone and the FTL template file in case new requirements. But the approach I propose, allows to configure the web application based on RDF triples. This practise has several advantage
+
+To understand the idea behind the dynamic list definition it is necessary it understand how can we display a list of a specific dataset statically.
+
+
+ I mean under static definition, that the programmer is needed to change the Java cone and the FTL template file in case new requirements. But the approach I propose, allows to configure the web application based on RDF triples. This practise has several advantage
 
 * The code does not change, so it does not have to be recompiled
 * Thus web server does not have to be stopped and restarted
@@ -55,4 +59,8 @@ The result of the engine:
            <div class="dataField">  05.02 </div>
       </div>    
 </html>
+
+So the elements of a such controller class in one image: 
+
+[[images/csv2rdf/listController.png]]
 
