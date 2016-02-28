@@ -11,7 +11,6 @@ The 1. and the 3. can be stored by means of literals, because they are just stri
 
 [[images/csv2rdf/ontExplanation.png]]
 
+Additionally it would be useful to store a name and a description, as well the creator and the creatoion date of the scheme. So my proposal for the scheme ontolgy look as follows : 
 
-So the 
-
-
+[[images/csv2rdf/ontology.png]]
