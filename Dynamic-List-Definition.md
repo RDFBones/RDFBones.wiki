@@ -22,7 +22,7 @@ The first step is to write the SPARQL query that accesses the desired data. Impo
 If the query is executed, then we get a table, which has as many rows as many CSV2RDFScheme instance there are, and as 4 columns, the name, description, creator and data. A such data structure is represented in JAVA by means of 
 
 ```JAVA
-List<Map<String, String>> csv2rdfSchemes
+List<<HashMap<String,String>> csv2rdfSchemes
 ```
 
 ``
