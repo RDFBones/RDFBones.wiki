@@ -19,7 +19,7 @@ Just to remind the ontology we want to query for the list looks like this :
 
 [[images/csv2rdf/subOntology.png]]
 
-A SPARQL query written on an ontology subset, is nothing else given a name to each node, choose the ones we want to selects, and just write down the triples in of the graph.
+A SPARQL query written on an ontology subset, is nothing else then giving name to each node, choose the ones we want to select, and just write down the triples of the graph.
 
 [[images/csv2rdf/query.png]]
 
@@ -59,7 +59,7 @@ The result of the engine:
            <div class="dataField">  05.02 </div>
       </div>    
 </html>
-
+```
 So the elements of a such controller class in one image: 
 
 [[images/csv2rdf/listController.png]]
