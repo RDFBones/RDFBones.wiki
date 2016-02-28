@@ -8,26 +8,24 @@ To understand the idea behind the dynamic list definition it is necessary it und
 
 ## Static page creation ##
 
-So let us see how can display a list that shows the existing CSV to RDF conversion schemes with name, description, creator name, and creation date.
+So let us see how can we display a list that shows the existing CSV to RDF conversion schemes with name, description, creator name, and creation date.
 
 The process starts with a creation of a controller class. The task of this class is to perform the specified SPARQL query, pass the results with the template file to the template engine and send the result to client.
 Just to remind the ontology we want to query for the list looks like this : 
 
 [[images/csv2rdf/subOntology.png]]
 
-The first step is to write the SPARQL query that accesses the desired data. Important to notice if a SPARQL query is written on an ontology subset, then each node has to get a name, and all triples has to be written down.
+A SPARQL query written on an ontology subset, is nothing else given a name to each node, choose the ones we want to selects, and just write down the triples in of the graph.
 
 [[images/csv2rdf/query.png]]
 
-If the query is executed, then we get a table, which has as many rows as many CSV2RDFScheme instance there are, and as 4 columns, the name, description, creator and data. A such data structure is represented in JAVA by means of 
+If the query is executed, then we get a table, which has as many rows as many CSV2RDFScheme instance there are, and as 4 columns, the name, description, creator and data. A such data structure is represented in JAVA by means of a list of a map. The map is practically a list of elements, but the element are not accessed by numbers, but by their name. These name are called the keys of the map. In our case the keys are the variables selected by the query. 
+Next I show an example dataset and a FTL template to illustrate what happens in the template engine.
+Data from the query: 
 
-```JAVA
-List<HashMap<String,String>> csv2rdfSchemes
-```
+[[images/csv2rdf/javaVariable.png]]
 
-
-
-If this result set is passed to the FTL template engine with the following FTL script: 
+FTL template file: 
 
 ```FTL
 <html>
@@ -41,9 +39,8 @@ If this result set is passed to the FTL template engine with the following FTL s
     </#list>
 </html>
 ```
-Then we get the following output : 
-
-```
+The result of the engine:
+```HTML
 <html>
       <div class="rowContainer">    
            <div class="dataField"> Sigtur </div>
@@ -58,4 +55,4 @@ Then we get the following output :
            <div class="dataField">  05.02 </div>
       </div>    
 </html>
-then the engine creates the rows for each CSV2RDFScheme instance, and fills it with appropriate data.
+
