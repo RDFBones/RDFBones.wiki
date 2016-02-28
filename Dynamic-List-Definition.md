@@ -25,11 +25,12 @@ If the query is executed, then we get a table, which has as many rows as many CS
 List<HashMap<String,String>> csv2rdfSchemes
 ```
 
+
+
 If this result set is passed to the FTL template engine with the following FTL script: 
 
 ```FTL
 <html>
- ...
     <#list  csv2rdfSchemes as csv2rdf>
         <div class="rowContainer">    
            <div class="dataField"> ${csv2rdf.name} </div>
@@ -38,8 +39,23 @@ If this result set is passed to the FTL template engine with the following FTL s
            <div class="dataField"> ${csv2rdf.date} </div>
         </div>
     </#list>
-...
 </html>
 ```
+Then we get the following output : 
 
+```
+<html>
+      <div class="rowContainer">    
+           <div class="dataField"> Sigtur </div>
+           <div class="dataField"></div>
+           <div class="dataField"> Felix  </div>
+           <div class="dataField">  03.02 </div>
+      </div>
+      <div class="rowContainer">    
+           <div class="dataField"> Vorsigtur </div>
+           <div class="dataField"></div>
+           <div class="dataField"> Stefan </div>
+           <div class="dataField">  05.02 </div>
+      </div>    
+</html>
 then the engine creates the rows for each CSV2RDFScheme instance, and fills it with appropriate data.
