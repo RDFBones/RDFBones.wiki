@@ -13,4 +13,4 @@ I mean under static definition, that the programmer is needed to change the Java
 
 As we have seen on the previous article, the page generation consists of the two main parts. The query that gets the data, and template file that displays the data. In the following article I propose an ontology for the dynamic definition of the a query.
 
-
+[Ontolgy for SPARQL Query](Ontology for SPARQL query)
