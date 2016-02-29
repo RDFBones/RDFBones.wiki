@@ -1,15 +1,11 @@
-The CSV to RDF converter interface is really important for the data input to our VIVO. A CSV file consist of solely textual data, which as itself cannot be just stored. In the RDF world the textual data is a so called Literal. Such element must be connected to instances with the help of triples. So the task is to define a scheme, according to the data entries are stored as triples.
-
+The CSV to RDF converter interface is really important for the data input to our VIVO. A CSV file consist of solely textual data, which as itself cannot be stored on its own. In the RDF world the textual data is a so called Literal and element must be connected to instances through triples. This means if we want to store the data in our CSV file, it necessary to create at least one instance, to which this data can be attached. 
 [[images/csv2rdf/basics.png]]
 
-
-The usage of the interface for such mapping is explained [here](CSV to RDF converter Interface) 
+So the task is to define a scheme, according to the data entries are stored as triples. The usage of the interface for is explained [here](CSV to RDF converter Interface) 
 
 ### Storing the mapping scheme ####
 
-In the following I would like to discuss how can we use make the created conversion schemes reusable. If we want to reuse anything, then firstly the web application has to be able to save it, and secondly has to makes users possible to find the saved schemes. Both the saving and the recalling process work with an underlying ontology. The next part introduce the designed data structure for this purpose.
-
-
+The creation of a mapping scheme can be a tedious process, so it is desirable that the application remembers the created schemes and allow the reuse of them. The following document 
 * [Data model for CSV to RDF Converter](Data model for CSV to RDF Converter)
 
 
