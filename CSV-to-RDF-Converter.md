@@ -5,9 +5,7 @@ So the task is to define a scheme, according to the data entries are stored as t
 
 ### Storing the mapping scheme ####
 
-The creation of a mapping scheme can be a tedious process, so it is desirable that the application remembers the created schemes and allow the reuse of them. The following document 
-* [Data model for CSV to RDF Converter](Data model for CSV to RDF Converter)
-
+The creation of a mapping scheme can be a tedious process, so it is desirable that the application remembers the created schemes and allow the reuse of them. About the underlying data structure, you can read [here](Data model for CSV to RDF Converter)
 
 ### Tracing the created data ###
 
