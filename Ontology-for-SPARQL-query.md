@@ -14,9 +14,7 @@ Of course an initial class, the _SPARQLQuery_ is added, whose instances will be 
 
 ### An example for modelling a query ###
 
-To see this ontology is able to model an arbitrary query, it shown how the following SPARQL query is represented by instances of the query ontology.
-
-
+The example query represented graphically and in SPARQL: 
 
 [[images/softwareOntology/queryTest.png]]
 
