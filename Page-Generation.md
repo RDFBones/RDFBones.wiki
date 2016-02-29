@@ -1,11 +1,5 @@
 [Back](Dynamic List Definition)
 
-* The code does not change, so it does not have to be recompiled
-* Thus web server does not have to be stopped and restarted
-* The application is programmable through the interface
-* It is not necessary to have any kind of programming knowledge in (Javascript, Java or in FTL)
-* The page configuration triples can be exchanged between institutes
-
 ## Static page creation ##
 
 So let us see how can we display a list that shows the existing CSV to RDF conversion schemes with name, description, creator name, and creation date.
