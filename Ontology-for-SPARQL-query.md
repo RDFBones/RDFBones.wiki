@@ -6,7 +6,7 @@ So the ontology design starts again with main class, whose instance is the acces
 
 The following image shows the ontology:
 
-[[images/softwareOntolgy/queryOntology.png]]
+[[images/softwareOntology/queryOntology.png]]
 
 
 To see this ontology is able to model an arbitrary query, it shown how the following SPARQL query is represented by instances of the query ontology.
@@ -15,7 +15,7 @@ To see this ontology is able to model an arbitrary query, it shown how the follo
 
 The representation of the query using RDF triples: 
 
-[[images/softwareOntology.queryDataset.png]]
+[[images/softwareOntology/queryDataset.png]]
 
 
 
