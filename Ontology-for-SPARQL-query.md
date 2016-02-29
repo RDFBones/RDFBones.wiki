@@ -1,15 +1,22 @@
 [Back](Dynamic List Definition)
  
-To design an data structure for storing queries there we have to investigate, what are the elements that query consist of, and what properties these elements have. 
-The most important part of the query is the enumeration of the triples in the where clause. The type of the triple is defined by the type of its predicate. If the predicate is an object property, then the query object has to be a literal, and if the predicate is an object property then the object is an instance. The subject has to be an instance anyway. Furthermore after the select clause the variables are enumerated, that wanted to be selected. 
-So the ontology design starts again with main class, whose instance is the access point to the query. Let us call the class _SPARQLQuery_. To this class the Triple class has to be connected with a predicate. This _Triple_ class has as many instance in the representation as many instance, as many triples are in the query. The next important classes are the QueryInstance and QueryLiteral class. The instances of these classes represent the data nodes in the query, and they will be connected to the _Triple_ instances with QuerySubject and QueryObject predicates. Additionally to all instances of these two classes has to be stored their variable name as a string, and boolean if they are selected or not.
+## Design issue of the Ontology ##
 
-The following image shows the ontology:
+To design an data structure for storing queries there we have to investigate, what are the elements that query consist of, and what properties these elements have. 
+The most important part of the query is the enumeration of the triples in the _WHERE_ clause. These triples have subject, predicate and object. The subject is always an RDF instance. The type of the object varies based on the type of the predicate. If the predicate is an object property, then the query object must be an instance, and if it is a data property, then the object must a RDF Literal. These rules are omitted during the design of the ontology. 
+
 
 [[images/softwareOntology/queryOntology.png]]
 
 
+Of course an initial class, the _SPARQLQuery_ is added, whose instances will be the access points for the saved query structures. By each RDF Node (Literal or Instance) it is necessary to define if they are selected, so we want the exact value, it is just a mediator object that helps us access other nodes on the graph. For this purpose, above the variable name literal, there is a bool fields by the instances and Literals.
+
+## An example for modelling a query '''
+
+
 To see this ontology is able to model an arbitrary query, it shown how the following SPARQL query is represented by instances of the query ontology.
+
+
 
 [[images/softwareOntology/queryTest.png]]
 
