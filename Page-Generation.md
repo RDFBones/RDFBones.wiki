@@ -1,6 +1,7 @@
 [Back](Dynamic List Definition)
 
-So let us see how can we display a list that shows the existing CSV to RDF conversion schemes with name, description, creator name, and creation date.
+In this example the query 
+
 
 The process starts with a creation of a controller class. The task of this class is to perform the specified SPARQL query, pass the results with the template file to the template engine and send the result to client.
 
@@ -55,6 +56,9 @@ The result of the engine:
 ```
 
 ### Summary image ###
+
+So each of these two steps are executed by a controller class. The schematic of the process: 
 [[images/csv2rdf/listController.png]]
 
 
+This means, that query is "hard coded" to the Java class, so that there is any modification in the query the programmer has to modify the a code and rebuild the whole web application. This is the same in the case of any modification in the FTL template file.
