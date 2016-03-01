@@ -1,11 +1,9 @@
 [Back](Dynamic List Definition)
 
-## Static page creation ##
 
-So let us see how can we display a list that shows the existing CSV to RDF conversion schemes with name, description, creator name, and creation date.
+### Query ###
 
-The process starts with a creation of a controller class. The task of this class is to perform the specified SPARQL query, pass the results with the template file to the template engine and send the result to client.
-Just to remind the ontology we want to query for the list looks like this : 
+In this example I discuss the generation of the list of existing CSV to RDF mapping schemes. The task starts with the definition of data structure. The next image shows a part of the RDF to CSV mapper ontology:
 
 [[images/csv2rdf/subOntology.png]]
 
@@ -13,13 +11,30 @@ A SPARQL query written on an ontology subset, is nothing else then giving name t
 
 [[images/csv2rdf/query.png]]
 
-If the query is executed, then we get a table, which has as many rows as many CSV2RDFScheme instance there are, and as 4 columns, the name, description, creator and data. A such data structure is represented in JAVA by means of a list of a map. The map is practically a list of elements, but the element are not accessed by numbers, but by their name. These name are called the keys of the map. In our case the keys are the variables selected by the query. 
+If the query is executed, then we get a table, which has as many rows as many CSV2RDFScheme instance there are, and as 4 columns, the name, description, creator and date. A such data structure is represented in JAVA by means of a list of a map. The map is practically a list of elements, but the elements are not accessed by their numbers in the row, but by their name. These name are called the keys of the map. In our case the keys are the variables selected by the query. 
+
+### Templating ###
+
 Next I show an example dataset and a FTL template to illustrate what happens in the template engine.
 Data from the query: 
 
 [[images/csv2rdf/javaVariable.png]]
 
-FTL template file: 
+
+In the template we access the these with the variables. The template engine gets the variables, and ables to perform different operations on them. If a list is passes then the template engine can iterate over all elements of it and generate output for each.
+```FTL
+<#list variable as var>
+    ${var}
+</#list>
+```
+In the case if the elements of the list are maps, then the different fields can be accessed like this: 
+```FTL
+<#list variable as var>
+    ${var.key1} ... ${var.key2} ...
+</#list>
+```
+
+So the FTL file that generates the list for us about the CSV to RDF Schemes: 
 
 ```FTL
 <html>
@@ -50,6 +65,11 @@ The result of the engine:
       </div>    
 </html>
 ```
-So the elements of a such controller class in one image: 
 
+### Summary image ###
+
+So each of these two steps are executed by a controller class. The schematic of the process: 
 [[images/csv2rdf/listController.png]]
+
+
+This means, that query is "hard coded" to the Java class, so in case of any modification has to be done in the query or the template file, the programmer has to modify the a code and rebuild the whole web application. 
