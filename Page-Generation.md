@@ -1,12 +1,9 @@
 [Back](Dynamic List Definition)
 
-In this example the query 
-
-
-The process starts with a creation of a controller class. The task of this class is to perform the specified SPARQL query, pass the results with the template file to the template engine and send the result to client.
 
 ### Query ###
-Just to remind the ontology we want to query for the list looks like this : 
+
+In this example I discuss the generation of the list of existing CSV to RDF mapping schemes. The task starts with the definition of data structure. The next image shows a part of the RDF to CSV mapper ontology:
 
 [[images/csv2rdf/subOntology.png]]
 
