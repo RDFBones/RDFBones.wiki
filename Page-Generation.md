@@ -72,4 +72,4 @@ So each of these two steps are executed by a controller class. The schematic of 
 [[images/csv2rdf/listController.png]]
 
 
-This means, that query is "hard coded" to the Java class, so that there is any modification in the query the programmer has to modify the a code and rebuild the whole web application. This is the same in the case of any modification in the FTL template file.
+This means, that query is "hard coded" to the Java class, so in case of any modification in the query the programmer has to modify the a code and rebuild the whole web application. This is the same in the case of any modification in the FTL template file.
