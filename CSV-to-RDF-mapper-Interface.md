@@ -18,3 +18,6 @@ If it is done, then a property viewer appears, that allows selecting the predica
 The user could choose either an object property or a data property. By an object property the object has to be selected from the instances, and in the case of a data property, we have to choose a literal.
 
 [[images/csv2rdf/selectLiteral.png]]
+
+
+The we added triples as long as all of the literals from the CSV file appears in the data structure.
