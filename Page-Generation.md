@@ -23,15 +23,14 @@ Data from the query:
 
 In the template we access the these with the variables. The template engine gets the variables, and ables to perform different operations on them. If a list is passes then the template engine can iterate over all elements of it and generate output for each.
 ```FTL
-<#list variable>
-    output
+<#list variable as var>
+    ${var}
 </#list>
 ```
-
-In our case the elements of the list are maps, so the different fields of the map can be accessed.
+In the case if the elements of the list are maps, then the different fields can be accessed like this: 
 ```FTL
 <#list variable as var>
-    var.key1 ... var.key2 ...
+    ${var.key1} ... ${var.key2} ...
 </#list>
 ```
 
