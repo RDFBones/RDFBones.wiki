@@ -19,11 +19,12 @@ The problem is that in this way the number of columns, namely four cannot be dyn
 The idea is to achieve the following FTL file:
 
 ```FTL
+```FTL
 <html>
-    <#list  csv2rdfSchemes as csv2rdf>
+    <#list tableData as data>  <--- This list creates the rows, based on the actual data
         <div class="rowContainer">    
-            <#list tableElements as tableElement>
-               //Here we iterate through a list as well so that the number rows are dynamically adjustable
+            <#list tableElements as tableElement>  <--- This list creates the columns of the table based on the UI configuration data
+               //Content
             </#list>
         </div>
     </#list>
@@ -47,6 +48,8 @@ But it there is an other way as well:
 $mapVariable["key"]
 ````
 
+So to access the data from the data list based on the tableElement list, can be done as follows:
+
 ```FTL
 <html>
     <#list tableData as data>  <--- This list creates the rows, based on the actual data
@@ -59,6 +62,21 @@ $mapVariable["key"]
 </html>
 ```
 
+And if we want to consider the type of the element:
 
+```FTL
+<html>
+    <#list tableData as data>  <--- This list creates the rows, based on the actual data
+        <div class="rowContainer">    
+            <#list tableElements as tableElement>  <--- This list creates the columns of the table based on the UI configuration data
+               <#if tableElement.type == "standardDiv"> 
+                  <div>${data[${tableElement.variableName}]}</div>
+               <#elif tableElement.type == "link">
+                  <a href="" >${data[${tableElement.variableName}]}</div>
+            </#list>
+        </div>
+    </#list>
+</html>
+```
 
 
