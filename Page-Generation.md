@@ -20,7 +20,22 @@ Data from the query:
 
 [[images/csv2rdf/javaVariable.png]]
 
-FTL template file: 
+
+In the template we access the these with the variables. The template engine gets the variables, and ables to perform different operations on them. If a list is passes then the template engine can iterate over all elements of it and generate output for each.
+```FTL
+<#list variable>
+    output
+</#list>
+```
+
+In our case the elements of the list are maps, so the different fields of the map can be accessed.
+```FTL
+<#list variable as var>
+    var.key1 ... var.key2 ...
+</#list>
+```
+
+So the FTL file that generates the list for us about the CSV to RDF Schemes: 
 
 ```FTL
 <html>
