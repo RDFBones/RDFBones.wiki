@@ -60,7 +60,7 @@ So to access the data from the data list based on the tableElement list, can be 
 </html>
 ```
 
-And if we want to consider the type of the element:
+And if we want to consider the type of the element there is possibility to use if-else inside the FTL template.
 
 ```FTL
 <html>
@@ -77,5 +77,5 @@ And if we want to consider the type of the element:
 </html>
 ```
 
-So the
+So this was a simple example how can we achieve dynamic page generation. Now I do not explain a possibly ontology for the UI definition, because it will be much more complex than this example. But the most important is to know that the tableElements list is completely loaded from the database.
 
