@@ -1,10 +1,10 @@
 [Back](Dynamic List Definition)
 
-## Static page creation ##
-
 So let us see how can we display a list that shows the existing CSV to RDF conversion schemes with name, description, creator name, and creation date.
 
 The process starts with a creation of a controller class. The task of this class is to perform the specified SPARQL query, pass the results with the template file to the template engine and send the result to client.
+
+### Data structure ###
 Just to remind the ontology we want to query for the list looks like this : 
 
 [[images/csv2rdf/subOntology.png]]
@@ -14,6 +14,9 @@ A SPARQL query written on an ontology subset, is nothing else then giving name t
 [[images/csv2rdf/query.png]]
 
 If the query is executed, then we get a table, which has as many rows as many CSV2RDFScheme instance there are, and as 4 columns, the name, description, creator and data. A such data structure is represented in JAVA by means of a list of a map. The map is practically a list of elements, but the element are not accessed by numbers, but by their name. These name are called the keys of the map. In our case the keys are the variables selected by the query. 
+
+### Templating ###
+
 Next I show an example dataset and a FTL template to illustrate what happens in the template engine.
 Data from the query: 
 
