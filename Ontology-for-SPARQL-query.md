@@ -20,7 +20,7 @@ The representation of the query using RDF triples:
 
 
 The instance of the _SPARQLQuery_ class is neglected from the image for the sake of clearness. But in the reality each triple object will be connected to it.
-The red ellipses are the instances of the owl:Property or the owl:Class classes. The ovals starts with #, they are the instances of the _Triple_ or _RDFNode_ classes. Please notice that only the first object triple's (_#ObjectTriple1_) object has a values. This value definition defines the type of _#instance1_
+The red ellipses are the instances of the owl:Property or the owl:Class classes. The ovals starts with #, they are the instances of the _Triple_ or _RDFNode_ classes. Please notice that only the first object triple's (_#ObjectTriple1_) object has a values. This value definition defines the type of _#instance1_.
 
 
 [Back](Dynamic List Definition)
