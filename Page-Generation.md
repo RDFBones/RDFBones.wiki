@@ -4,7 +4,7 @@ So let us see how can we display a list that shows the existing CSV to RDF conve
 
 The process starts with a creation of a controller class. The task of this class is to perform the specified SPARQL query, pass the results with the template file to the template engine and send the result to client.
 
-### Data structure ###
+### Query ###
 Just to remind the ontology we want to query for the list looks like this : 
 
 [[images/csv2rdf/subOntology.png]]
