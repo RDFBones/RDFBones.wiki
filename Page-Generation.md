@@ -53,6 +53,8 @@ The result of the engine:
       </div>    
 </html>
 ```
-So the elements of a such controller class in one image: 
 
+### Summary image ###
 [[images/csv2rdf/listController.png]]
+
+
