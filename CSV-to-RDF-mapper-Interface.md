@@ -20,4 +20,4 @@ The user could choose either an object property or a data property. By an object
 [[images/csv2rdf/selectLiteral.png]]
 
 
-The we added triples as long as all of the literals from the CSV file appears in the data structure.
+Then we added triples as long as all of the literals from the CSV file appears in the data structure.
