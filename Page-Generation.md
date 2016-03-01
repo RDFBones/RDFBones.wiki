@@ -1,6 +1,3 @@
-[Back](Dynamic List Definition)
-
-
 ### Query ###
 
 In this example I discuss the generation of the list of existing CSV to RDF mapping schemes. The task starts with the definition of data structure. The next image shows a part of the RDF to CSV mapper ontology:
@@ -73,3 +70,5 @@ So each of these two steps are executed by a controller class. The schematic of 
 
 
 This means, that query is "hard coded" to the Java class, so in case of any modification has to be done in the query or the template file, the programmer has to modify the a code and rebuild the whole web application. 
+
+[Back](Dynamic List Definition)
