@@ -11,7 +11,7 @@ A SPARQL query written on an ontology subset, is nothing else then giving name t
 
 [[images/csv2rdf/query.png]]
 
-If the query is executed, then we get a table, which has as many rows as many CSV2RDFScheme instance there are, and as 4 columns, the name, description, creator and data. A such data structure is represented in JAVA by means of a list of a map. The map is practically a list of elements, but the element are not accessed by numbers, but by their name. These name are called the keys of the map. In our case the keys are the variables selected by the query. 
+If the query is executed, then we get a table, which has as many rows as many CSV2RDFScheme instance there are, and as 4 columns, the name, description, creator and date. A such data structure is represented in JAVA by means of a list of a map. The map is practically a list of elements, but the elements are not accessed by their numbers in the row, but by their name. These name are called the keys of the map. In our case the keys are the variables selected by the query. 
 
 ### Templating ###
 
