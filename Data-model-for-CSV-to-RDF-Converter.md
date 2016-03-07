@@ -15,3 +15,33 @@ The 1. and the 3. can be stored by means of literals, because they are just stri
 Besides the scheme information we should be able to assign a name and a description, so that the other users could find, understand and reuse more easily the existing conversion processes. Moreover the person, who created the scheme, and the date of the creation can be useful as well for the same purpose. So the final ontology of the CSV to RDF Converter interface looks as follows:  
 
 [[images/csv2rdf/ontology.png]]
+
+
+
+### Extended version ###
+
+It can happen that a field in the CSV file is not supposed to be stored, but considered as indicator, that asserts what kind of type of instance should be created. Imagine the following table : 
+
+
+| type        | name           | birth_date  |
+| ------------- |:-------------:| -----:|
+| professor     | Bob | 02.03.1956 |
+| docent     | John      |  12.11.1971  |
+| student   | Bob      |    09.05.1994 |
+
+Now we do not want to store the type column as it is, just it has to be considered by the creation of the new instances. So we want to create (just an example) a _foaf:Professor_ if the value of the type column in the row is _"professor"_, 
+and so on. 
+
+| professor     | foaf:Professor |
+| docent     | foaf:docent  |
+| student   | foaf:Studen|
+
+
+So this requires an extension of the ontology so that an instance does not belong to a constant class, but it is dependent on the value of from the CSV.
+
+[[images/csv2rdf/indicator.png]]
+
+So the new ontology looks as follows: 
+
+[[images/csv2rdf/newCSVOntology.png]]
+
