@@ -1,7 +1,7 @@
 The CSV to RDF converter interface is really important for the data input to our VIVO. A CSV file consist of solely textual data, which as itself cannot be stored on its own. In the RDF world the textual data is a so called Literal and element must be connected to instances through triples. This means if we want to store the data in our CSV file, it necessary to create at least one instance, to which this data can be attached. 
 [[images/csv2rdf/basics.png]]
 
-So the task is to define a scheme, according to the data entries are stored as triples. The usage of the interface for is explained [here](CSV to RDF converter Interface) 
+So the task is to define a scheme, according to the data entries are stored as triples. The usage of the interface for is explained [here](CSV to RDF mapper Interface) 
 
 ### Storing the mapping scheme ####
 

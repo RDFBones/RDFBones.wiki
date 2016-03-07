@@ -17,8 +17,6 @@ Till now we discussed the following FTL template :
 The problem is that in this way the number of columns, namely four cannot be dynamically modified. The idea is to pass not only one variable with the data to the template engine, but as well a list that contains the number of columns to show.
 
 The idea is to achieve the following FTL file:
-
-```FTL
 ```FTL
 <html>
     <#list tableData as data>  <--- This list creates the rows, based on the actual data
@@ -31,7 +29,7 @@ The idea is to achieve the following FTL file:
 </html>
 ```
 
-Let us see how can we achieve this. The first step we need another dataset passed to the template engine, based on the inner loop can iterate. So we have two variables: 
+Let us see how can we achieve this. The first step we need another dataset passed to the template engine as a basis for the inner f
 
 [[images/softwareOntology/tableElements.png]]
 
@@ -45,7 +43,7 @@ ${mapVariable.key}
 ````
 But it there is an other way as well: 
 ```
-$mapVariable["key"]
+${mapVariable["key"]}
 ````
 
 So to access the data from the data list based on the tableElement list, can be done as follows:
@@ -62,7 +60,7 @@ So to access the data from the data list based on the tableElement list, can be 
 </html>
 ```
 
-And if we want to consider the type of the element:
+And if we want to consider the type of the element there is possibility to use if-else inside the FTL template.
 
 ```FTL
 <html>
@@ -72,11 +70,13 @@ And if we want to consider the type of the element:
                <#if tableElement.type == "standardDiv"> 
                   <div>${data[${tableElement.variableName}]}</div>
                <#elif tableElement.type == "link">
-                  <a href="" >${data[${tableElement.variableName}]}</div>
+                  <a href="" >${data[${tableElement.variableName}]}</a>
             </#list>
         </div>
     </#list>
 </html>
 ```
 
+So this was a simple example how can we achieve dynamic page generation. Now I do not explain a possibly ontology for the UI definition, because it will be much more complex than this example. But the most important is to know that the tableElements list is completely loaded from the database.
 
+[Back](Dynamic List Definition)
