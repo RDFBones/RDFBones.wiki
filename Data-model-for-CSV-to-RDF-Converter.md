@@ -39,7 +39,7 @@ and so on.
 
 So this requires an extension of the ontology so that an instance does not belong to a constant class, but it is dependent on the value of from the CSV.
 
-[[images/csv2rdf/indicator.png]]
+[[images/csv2rdf/indicator1.png]]
 
 So the new ontology looks as follows: 
 
