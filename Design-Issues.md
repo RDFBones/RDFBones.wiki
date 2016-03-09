@@ -8,25 +8,24 @@ The main task of the web applications is to enable the users to access data in a
 The process starts with the definition of the SPARQL query. By the SPARQL query we have to define a subgraph of the ontology and add names to nodes we want to query. These names allows us to access the data from the result set after the query execution. 
 If the data is obtained, we have to generate the webpage for the client. For this purpose the template engine is used, which can generate the HTML document dynamically from a template file and dataset. The template file is basically an HTML document, but with a peculiarity that data operations are defined as well according to the template logic. Here is some examples: 
 
-Data:
+_Data_
 ```
 List<String> elements = ["First Element", "Second Element", "Third Element"] 
 ```
-Template:
+_Template_
 ```
 <#list elements as element>
   <div> ${element} </div>
 </#list>
 ```
-Result:
+_Result_
 ```  
 <div> First Element </div>
   <div> Second Element </div> 
   <div> Third Element </div>
 ```
 But it is possible to pass map data structure.
-````
-Data:
+_Data_
 ```
 List<Map<String,String>> elements = [
       type = "textField"  , value = "This is a textfield" ;
@@ -34,7 +33,7 @@ List<Map<String,String>> elements = [
       type = "checkBox"   , value = "false";
 ]
 ```
-Template:
+_Template_
 ```
 <#list elements as element>
    <#if  element.type == "textField" >
@@ -44,7 +43,7 @@ Template:
    </#if>
 </#list>
 ```
-Result:
+_Result_
 ```
 <div> This is a textfield </div>
 <div> This is another textfield </div>
