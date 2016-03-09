@@ -21,8 +21,8 @@ _Template_
 _Result_
 ```  
 <div> First Element </div>
-  <div> Second Element </div> 
-  <div> Third Element </div>
+<div> Second Element </div> 
+<div> Third Element </div>
 ```
 But it is possible to pass map data structure.
 _Data_
