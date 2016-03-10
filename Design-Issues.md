@@ -35,16 +35,11 @@ _Output_
 <div> This is another textfield </div>
 <input type="checkbox" value="false">
 ```
-As we can see the template engine is capable of performing any programming instruction. Therefore it is possible define the look of the web pages only by means of configuration data and an general template file. 
 
 
-### Saving data ###
-
-In the case of data input the task of the server is to understand the HTTP request and substitute into a given data structure. Important to know that each element on a data input form has a specific name, based on they can be identified. 
-So in such application where the main task is related to data operations, the majority of the effort goes into the interface programming and ontology design. 
+In the input case the workflow is a reversed. Then the not the server sends data to client, but the client send new data to the server.  So in this case not the query result are substituted into webpage elements, but the values of input elements on the webpage into RDF triples. So the server has to interpret the incoming request, and get the parameters and store on a predefined way.
 
 
-### Goal of the thesis ###
 
 
 
