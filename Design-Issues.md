@@ -36,13 +36,18 @@ _Output_
 <input type="checkbox" value="false">
 ```
 
-
 In the input case the workflow is a reversed. Then the not the server sends data to client, but the client send new data to the server.  So in this case not the query result are substituted into webpage elements, but the values of input elements on the webpage into RDF triples. So the server has to interpret the incoming request, and get the parameters and store on a predefined way.
 
 
+### The thesis idea ###
 
+In such application the majority of the effort goes into the development of the webpages and the ontology. The server code mainly consists of the classes for the definition of the queries and triples and the calling of the different template for each pages. The idea is not to hard code the queries, triples and template files to classes, but design a data structure that allows the dynamic definition of the interface and the data operations. 
 
-
-
+To generate the interface based on triples requires a universal template file, that interprets the config data and by produces the output data. So the our class not loads the static template file, but it queries the page configuration data and passes to the general template file. In the same way it is possible to store SPARQL queries by means of RDF triples. So the different page configuration classes are replaced by a general class that queries the template file structure and the queries to perform. On the same way would work the submission handler class. The submissions would contain the URI of the submission process, and it is queried, and based on the obtained data the server could perform the necessary operations.
 
  
+
+
+
+
+
