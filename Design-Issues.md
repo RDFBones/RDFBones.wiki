@@ -22,7 +22,7 @@ List<Map<String,String>> users = [
 ```
 <#list users as user>
    <#if  user.type == "male" >
-      <div style="background-color:green;" > ${user.name} </div>
+      <div style="background-color:blue;" > ${user.name} </div>
    </#elif user.gender = "female">
        <div style="background-color:red;" > ${user.name} </div>
    </#if>
@@ -40,35 +40,29 @@ In the input case the workflow is a reversed. Then the not the server sends data
 
 ### The thesis idea ###
 
-A data management software allows the user to access the underlying data, without the understanding of applied technologies. So the software allows us to work on higher level, and hides the complexity of system, by the translation of the interactions on the interface to database operations. Conversely the software helps the user to  perform task on shorter time and with less effort. 
 
-During the my work on the project I realised how tedious is the software development, I decided to design a software framework that can accelerate the development process. The idea is to design an ontology the models the software functionality, so the application can be operated based on a configuration triple set. 
-
-
-As I mentioned that there is a lot of languages to use. To avoid that we can learn each of them, the best way is to design our own higher level language that will be translated to the levels of the above mentioned technologies. In our case the language is the definition of the software ontology, that models the functionality of the our web application. Our software ontology will consist of two main parts. The first is for the front-end and the second is for the back-end. Through the first part of the ontology we are able to store the webpages in RDF triples, and through the second part we can define what should happen if the ontology.
+As it was mentioned already in the introduction, the goal of the thesis is to build an extensible web application. Usage of RDF as data model allows us to extend the data structure conveniently, since the ontology is defined by means of triples. But the challenge is to adapt the interface and the data operations to the extending ontology.
 
 
-If we want to accelerate a process we have to define a higher level language, and write a program that can interprets it. So we can fasten. The definition of the languages is an ontology design 
+The idea of the master is to make the application completely programmable through RDF-triples. This would have the advantage the not only the data, and data ontology could be exchanged between institutes but the software that lets it use. This is a new way Open Linked Software.
+
+
+Let us see the concept how can we generate pages dynamically from. The idea is that the server generates the page not by calling different template files, but by querying the template configuration data and passing it to the engine together with a universal template file. To achieve this, at first we have to design the template ontology that can model the elements of a page, and write the template file that can convert a data from such structure to HTML page.
+
+The process can illustrated here: 
+
+[[images/softwareOntology/pageConfiguration.png]]
+
+
+However the web application is basically a large complicated loops of loop of pages. On each page there is at least one link to another page. Moreover there are lots of elements that send AJAX calls to the server to get or store new data. So if we want to define dynamically the operation of the web page, then we have to model the redirection loop.
+This image show the basic structure of the application ontology:
+
+[[images/softwareOntology/applicationOntology.png]]
+
+The idea that if we click on the page, that initiates an HTTP request, then it URI is sent to the server. Then our main Java class queries what kind of data operations have to be performed and which page has to be displayed next. To display the page we query what kind of data and template data has to be passed to the engine.
 
 
 
-
-
-
-
-gram the whole application by a higher level logic, that hides the complexity of the underlying technolgies, and could accelerate significantly the development process.
-
-
-
-
-
-
-To generate the interface based on triples requires a universal template file, that interprets the config data and by produces the output data. So the our class not loads the static template file, but it queries the page configuration data and passes to the general template file. In the same way it is possible to store SPARQL queries by means of RDF triples. So the different page configuration classes are replaced by a general class that queries the template file structure and the queries to perform. On the same way would work the submission handler class. The submissions would contain the URI of the submission process, and it is queried, and based on the obtained data the server could perform the necessary operations.
-
- 
-
-
-### The master thesis ###
-
+Important to note that we have to handle the data submissions on the same way. For example the saving of the incoming data is done dynamically, so that the with the submission, the server gets the URI of the form. Then Java can query what kind of triples has to be stored from the form data.  
 
 
