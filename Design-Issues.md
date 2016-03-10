@@ -43,14 +43,19 @@ In the input case the workflow is a reversed. Then the not the server sends data
 
 As it was mentioned already in the introduction, the goal of the thesis is to build an extensible web application. Usage of RDF as data model allows us to extend the data structure conveniently, since the ontology is defined by means of triples. But the challenge is to adapt the interface and the data operations to the extending ontology.
 
-Let us see the concept how can we generate pages dynamically from. The idea is that the server generates the page not by calling different template files, but by querying the template configuration data and passing it to the engine together with a universal template file. To achieve this, at first we have to design the template ontology that can model the elements of a page, and write the template file that can convert a data from such structure to HTML page.
+The idea is that the operations and page structures are not stored in Java classes and in template files, but in the triple store in form of configuration triples. 
 
-The process can illustrated here: 
+ At first let us see the concept how can we generate only pages dynamically. The idea is that the server generates the page not by calling different template files, but by querying the template configuration data and passing it together with a universal template file to the template engine. To achieve this, at first we have to design the template ontology that can model the elements of a page, and write the template file that can convert a data from such structure to HTML page.
 
-[[images/softwareOntology/pageConfiguration.png]]
+A really simplified process can be seen on the following image:
+
+[[images/softwareOntology/pageConfiguration2.png]]
+
+But in most pages we want to display particular dataset, which can be accessed with the query. To model this dynamically the philosophy is the same, we have to query what kind of query we want to display. So if a particular page has to be opened then Java queries the page elements and queries of the page. Then the obtained queries are executed and passed to the template engine as well. To show data properly without any modification in Java, is the task of the page element configuration and the universal template.
+
+The last thing to model is the handling of different request coming from the client. Since each element sent to the client has URI, each client request for any data operation can contain the element URI. The handling routine in Java queires what kind of data operations has to be executed by the arrived element, and performs according to the result. Moreover this elements we can assign to which page should be the user redirected. To model this application structure the following simplified ontology is designed :
 
 
-However the web application is basically a large complicated loops of loop of pages. On each page there is at least one link to another page. So if we want to define dynamically the operation of the web page, then we have to model the redirection loop. This image show the basic structure of the application ontology:
 
 [[images/softwareOntology/applicationOntology.png]]
 
