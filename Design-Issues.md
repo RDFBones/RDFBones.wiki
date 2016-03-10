@@ -41,21 +41,22 @@ In the input case the workflow is a reversed. Then not the server sends data to 
 ### The thesis idea ###
 
 
-As it was mentioned already in the introduction, the goal of the thesis is to build an extensible web application. Usage of RDF as data model allows us to extend the data structure conveniently, since the ontology is defined by means of triples. But the challenge is to adapt the interface and the data operations to the extending ontology.
+As it was mentioned already in the introduction, the goal of the thesis is to build an extensible web application. Usage of RDF as data model allows us to extend the data structure conveniently, since the ontology is defined by means of triples. But the challenge is to adapt the interface and the data operations to the eventually extending ontology.
 
-The idea is that the operations and page structures are not stored in Java classes and in template files, but in the triple store in form of configuration triples. 
-
- At first let us see the concept how can we generate only pages dynamically. The idea is that the server generates the page not by calling different template files, but by querying the template configuration data and passing it together with a universal template file to the template engine. To achieve this, at first we have to design the template ontology that can model the elements of a page, and write the template file that can convert a data from such structure to HTML page.
+The idea is that the operations and page structures are not stored in Java classes and in template files, but in the triple store in form of configuration triples. At first let us see the concept how can we generate only pages dynamically. The idea is that the server generates the page not by calling different template files, but by querying the template configuration data and passing it together with a universal template file to the template engine. To achieve this, at first we have to design the template ontology that can model the elements of a page, and write the template file that can convert a data from our structure to HTML page.
 
 A really simplified process can be seen on the following image:
 
 [[images/softwareOntology/pageConfiguration2.png]]
 
-But in most pages we want to display particular dataset, which can be accessed with the query. To model this dynamically the philosophy is the same, we have to query what kind of query we want to display. So if a particular page has to be opened then Java queries the page elements and queries of the page. Then the obtained queries are executed and passed to the template engine as well. To show data properly without any modification in Java, is the task of the page element configuration and the universal template.
+But in most pages we want to display particular dataset, which can be accessed with the queries. To apply query  dynamically the philosophy is the same. We have to store the query in the triple store, and if a page is needed, then we ask the triple store about the page all page information. Then the obtained queries are executed and passed to the template engine as well.
 
-The last thing to model is the handling of different request coming from the client. Since each element sent to the client has URI, each client request for any data operation can contain the element URI. The handling routine in Java queires what kind of data operations has to be executed by the arrived element, and performs according to the result. Moreover this elements we can assign to which page should be the user redirected. To model this application structure the following simplified ontology is designed :
+Another important issue, is the handling of different requests coming from the client. The idea is to utilise that each UI element has URI. In our configuration triples we just have to assign a to each element that initiates initiates HTTP request, a data operation dataset. If the request arrives, it contains the initiator URI, therefore the needed operations can be found on the triple store.
+
+The last this is to model that after a such client request, we have to show a particular page, in case if it is not an AJAX request. So therefore the elements instances should be connected with the page instances to store which.
+
+The handling routine in Java queires what kind of data operations has to be executed by the arrived element, and performs according to the result. Moreover this elements we can assign to which page should be the user redirected. To model this application structure the following simplified ontology is designed :
 
 
 
 [[images/softwareOntology/applicationOntology.png]]
-
