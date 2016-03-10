@@ -7,41 +7,24 @@ For this context, the chosen data model is Resource Description Framework (RDF),
 
 ### Generally about web applications ###
 
-The main task of the web applications is to enable the users to access data in a convenient way. This means there has to be web pages that show the data and there are ones that allows the insertion, modification or deletion of the data. In the output case, the underlying data is converted to web page elements by means of queries and template files, and in the input case the the user interactions are converted to data. In both case the operation is strongly relies on the underlying data structure. This defines how do we query the data and how do we store it. The task of the developer is to design the pages that each segment of the data can be accessed. In the following I discuss the two processes in a bit more details
+The main task of the web applications is to enable the users to access data in a convenient way. This means there has to be web pages that show the data and there are ones that allows the insertion, modification or deletion of the data. In the output case, the underlying data is converted to web page elements by means of queries and template files, and in the input case the the user interactions are converted to data. In both case the operations are strongly dependent on the underlying data structure. This defines how do we query and store the data.
 
-### Displaying data ###
 
-The process starts with the definition of the SPARQL query. By the SPARQL query we have to define a subgraph of the ontology and add names to nodes we want to query. These names allows us to access the data from the result set after the query execution. 
-If the data is obtained, we have to generate the webpage for the client. For this purpose the template engine is used, which can generate the HTML document dynamically from a template file and dataset. The template file is basically an HTML document, but with a peculiarity that data operations are defined as well according to the template logic. Here is some examples: 
+To show a particular dataset on a page, we need two steps. The first is to write the SPARQL query that gets the desired data, and define a template file that defines how the result set has to be displayed. The query is nothing else then a subgraph, where some of the nodes are variables. These variables represent the desired data, and their names allows us to access the values from the result set. Then the result set, together with the template file, is passed to the template engine which generates the page. The great is in the templating that we can apply almost any kind of programming operation based on the input data, such as loops, conditionals and subroutines. This capability has to be taken into account during design phase, because with templating a considerable amount of the application logic can be implemented outside the Java code. Let us see the following example, where the users has to display, and according to their gender the colour of the element is set:
 
 ```
-List<String> elements = ["First Element", "Second Element", "Third Element"] 
-```
-```
-<#list elements as element>
-  <div> ${element} </div>
-</#list>
-```
-_Output_
-```  
-<div> First Element </div>
-<div> Second Element </div> 
-<div> Third Element </div>
-```
-But it is possible to pass map data structure.
-```
-List<Map<String,String>> elements = [
-      type = "textField"  , value = "This is a textfield" ;
-      type = "textField"  , value = "This is another textfield" ;
-      type = "checkBox"   , value = "false";
+List<Map<String,String>> users = [
+       {name = "Bob"  , gender = "male"} ;
+       {name = "Jane"  , gender = "female"} ;
+       {name = "Jack"  , gender = "male"} ;
 ]
 ```
 ```
-<#list elements as element>
-   <#if  element.type == "textField" >
-      <div> ${element.value} </div>
-   </#elif element.type = "checkBox">
-       <input type="checkbox" value="${element.value}">
+<#list users as user>
+   <#if  user.type == "male" >
+      <div style="background-color:green;" > ${user.name} </div>
+   </#elif element.gender = "female">
+       <div style="background-color:red;" > ${user.name} </div>
    </#if>
 </#list>
 ```
