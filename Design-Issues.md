@@ -24,7 +24,7 @@ List<Map<String,String>> users = [
 <#list users as user>
    <#if  user.type == "male" >
       <div style="background-color:green;" > ${user.name} </div>
-   </#elif element.gender = "female">
+   </#elif user.gender = "female">
        <div style="background-color:red;" > ${user.name} </div>
    </#if>
 </#list>
