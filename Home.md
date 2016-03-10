@@ -6,6 +6,6 @@ You can find a more detailed description on the [project website](http://www.uni
 
 ## Wiki categories
 
-| [[/images/development.png]] | [[/images/users.png]] |
-|:---------------------------:|:------------------------:|
-| [[Technical documentation|Technical-documentation]] | [[User guide|User-documentation]] |
+| [[/images/development.png]] | [[/images/users.png]] | [[images/structure.png | width=175px ]]
+|:---------------------------:|:------------------------:|:------------------------:|
+| [[Technical documentation|Technical-documentation]] | [[User guide|User-documentation]] |[[Design Issues|Design Issues]] |
