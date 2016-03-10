@@ -1,7 +1,8 @@
 ### Introduction ###
 
 The master thesis is written in the frame of the project, called Standards for Representing Data From Historical Collections in Physical Anthropology and Anatomy. The goal of the project is to build an Open Source web application to support research activity related to Physical Anthropology.  The main challenge in building research database is, the amount available data is always increasing, and new research methods and techniques are being continuously invented. Conversely the underlying data structure, as well as the web application has to be continuously adapted to be able to manage the increasing complexity.
-  For this context, the chosen data model is Resource Description Framework (RDF), because is the extension of the data scheme is convenient and capable of modeling complex connections. As basis software we are using VIVO, which is a Java based application framework using Apache Jena triple store.  The aim of the master thesis is to extend the VIVO framework; such that the user interface and the data operations could be completely configured by RDF triples. This would allow the researcher to customize and augment to the software without any programming.
+
+For this context, the chosen data model is Resource Description Framework (RDF), because is the extension of the data scheme is convenient and capable of modeling complex connections. As basis software we are using VIVO, which is a Java based application framework using Apache Jena triple store.  The aim of the master thesis is to extend the VIVO framework; such that the user interface and the data operations could be completely configured by RDF triples. This would allow the researcher to customize and augment to the software without any programming.
 
 
 ### Generally about web applications ###
@@ -61,10 +62,6 @@ So in such application where the main task is related to data operations, the ma
 
 ### Goal of the thesis ###
 
-
-
-
-Here comes that the explanation that the template engine can be programmed so that it generates the input elements can be totally configured 
 
 
 
