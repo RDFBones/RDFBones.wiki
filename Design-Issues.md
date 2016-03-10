@@ -59,4 +59,3 @@ The last thing to model is the handling of different request coming from the cli
 
 [[images/softwareOntology/applicationOntology.png]]
 
-The idea that if we click on the page, that initiates an HTTP request, then it URI is sent to the server. Then our main Java class queries what kind of data operations have to be performed and which page has to be displayed next. To display the page we query what kind of data and template data has to be passed to the engine.
