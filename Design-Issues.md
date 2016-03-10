@@ -9,21 +9,7 @@ For this context, the chosen data model is Resource Description Framework (RDF),
 
 The main task of the web applications is to enable the users to access data in a convenient way. This means there has to be web pages that show the data and there are ones that allows the insertion, modification or deletion of the data. In the output case, the underlying data is converted to web page elements by means of queries and template files, and in the input case the user interactions are converted into RDF triple operations. 
 
-The most fundamental part of the web application is the underlying ontology. The ontology defines how the queries has to be formulated, and how the new data has to be stored. After the ontology is defined, the next step is to figure out the functionalities of the pages. The task of the server is to generate the pages and handle the submissions. To the generation we have to define what kind of data has to be shown on what page structure. This requires the definition of the SPARQL queries and the template files. In the case of submission, we have to define how the incoming request and its parameter has to be mapped to RDF triples. 
-
-
-
-Mostly to each page type there is a server class, that contains the SPARQL query and the template file where the results have to substituted. As well as the input operations are handled by classes, where not SPARQL queries are defined but triples to be stored. In both case the operation are dependent on the client request, because way of the communication between the user and database, is actually the substitution of the request parameters to the SPARQL queries or to the new triples. 
-
-
-
-
-
-
-
-
-In both case the operations are strongly dependent on the underlying data structure. This defines how do we query and store the data.
-
+The most fundamental part of the web application is the underlying ontology. The ontology defines how the queries has to be formulated, and how the new data has to be stored. After the ontology is defined, the next step is to design the pages and figure out what kind of data has to be shown or submitted on them. 
 
 To show a particular dataset on a page, we need two steps. The first is to write the SPARQL query that gets the desired data, and define a template file that defines how the result set has to be displayed. The query is nothing else then a subgraph, where some of the nodes are variables. These variables represent the desired data, and their names allows us to access the values from the result set. Then the result set, together with the template file, is passed to the template engine which generates the page. The great is in the templating that we can apply almost any kind of programming operation based on the input data, such as loops, conditionals and subroutines. This capability has to be taken into account during design phase, because with templating a considerable amount of the application logic can be implemented outside the Java code. Let us see the following example, where the users has to display, and according to their gender the colour of the element is set:
 
