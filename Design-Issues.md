@@ -1,11 +1,8 @@
 ### Introduction ###
 
-The master thesis is written in the frame of the project, called Standards for Representing Data From Historical Collections in Physical Anthropology and Anatomy. The goal of the project is to build an Open Source web application to support research activity related to Physical Anthropology. 
+The master thesis is written in the frame of the project, called Standards for Representing Data From Historical Collections in Physical Anthropology and Anatomy. The goal of the project is to build an Open Source web application to support research activity related to Physical Anthropology. The main challenge in building research database is, the amount available data is always increasing, and new research methods and techniques are being continuously invented. Conversely the underlying data structure, as well as the web application has to be constantly adapted to be able to manage the increasing complexity.
 
-A data management software allows the user to access the underlying data, without the understanding of applied technologies. So the software allows us to work on higher level, and hides the complexity of system, by the translation of the interactions on the interface to database operations. Conversely the software helps the user to  perform task on shorter time and with less effort. 
-
-During the my work on the project I realised how tedious is the software development, I decided to design a software framework that can accelerate the development process. The idea is to desing an ontology the models the software functionality, so the application can be operated based on a configuration triple set. 
-
+For this context, the chosen data model is Resource Description Framework (RDF), because is the extension of the data scheme is convenient and capable of modelling complex connections. As basis software we are using VIVO, which is a Java based application framework using Apache Jena triple store.  The aim of the master thesis is to extend the VIVO framework; such that the user interface and the data operations could be completely configured by RDF triples. This would allow the researcher to customise and augment to the software without any programming.
 
 ### Generally about web applications ###
 
@@ -43,13 +40,9 @@ In the input case the workflow is a reversed. Then the not the server sends data
 
 ### The thesis idea ###
 
+A data management software allows the user to access the underlying data, without the understanding of applied technologies. So the software allows us to work on higher level, and hides the complexity of system, by the translation of the interactions on the interface to database operations. Conversely the software helps the user to  perform task on shorter time and with less effort. 
 
-The application allows the user to define data operations on higher level, name through the interface. As the software operates these higher level commands are translated to the data operations. In that sense we could employ the software to accelerate our software development process by defining a higher level language and program that translates it to the actual result.
-
-
-
-
-
+During the my work on the project I realised how tedious is the software development, I decided to design a software framework that can accelerate the development process. The idea is to design an ontology the models the software functionality, so the application can be operated based on a configuration triple set. 
 
 
 As I mentioned that there is a lot of languages to use. To avoid that we can learn each of them, the best way is to design our own higher level language that will be translated to the levels of the above mentioned technologies. In our case the language is the definition of the software ontology, that models the functionality of the our web application. Our software ontology will consist of two main parts. The first is for the front-end and the second is for the back-end. Through the first part of the ontology we are able to store the webpages in RDF triples, and through the second part we can define what should happen if the ontology.
@@ -77,7 +70,5 @@ To generate the interface based on triples requires a universal template file, t
 
 ### The master thesis ###
 
-The master thesis is written in the frame of the project, called Standards for Representing Data From Historical Collections in Physical Anthropology and Anatomy. The goal of the project is to build an Open Source web application to support research activity related to Physical Anthropology. The main challenge in building research database is, the amount available data is always increasing, and new research methods and techniques are being continuously invented. Conversely the underlying data structure, as well as the web application has to be constantly adapted to be able to manage the increasing complexity.
 
-For this context, the chosen data model is Resource Description Framework (RDF), because is the extension of the data scheme is convenient and capable of modeling complex connections. As basis software we are using VIVO, which is a Java based application framework using Apache Jena triple store.  The aim of the master thesis is to extend the VIVO framework; such that the user interface and the data operations could be completely configured by RDF triples. This would allow the researcher to customize and augment to the software without any programming.
 
