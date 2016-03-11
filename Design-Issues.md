@@ -2,7 +2,7 @@
 
 The master thesis is written in the frame of the project, called Standards for Representing Data From Historical Collections in Physical Anthropology and Anatomy. The goal is to build an Open Source web application to support research activity related to Physical Anthropology. The main challenge of building research database is that the amount available data is always increasing, and new research methods and techniques are being continuously invented. Conversely the underlying data structure, as well as the web application has to be constantly adapted to rising complexity.
 
-For this context, the chosen data model is the Resource Description Framework(RDF), because the extension of the data scheme is convenient and it is capable of modelling complex relations. As basis software we are using VIVO, a Java based application framework using Apache Jena triple store. The aim of the master thesis is to extend the VIVO framework, such that the user interface and the data operations could be completely configured by RDF triples. This would allow the researcher to customise and augment to the software without writing code.
+The chosen data model is the Resource Description Framework(RDF), because the extension of the data scheme is convenient and it is capable of modelling complex relations. As basis software we are using VIVO, a Java based application framework using Apache Jena triple store. The aim of the master thesis is to extend the VIVO framework, such that the user interface and the data operations could be completely configured by RDF triples. This would allow the researcher to customise and augment to the software without writing code.
 
 ### Generally about web applications ###
 
