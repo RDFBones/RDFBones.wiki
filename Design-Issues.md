@@ -12,9 +12,8 @@ Usually the web applications contain more pages, to display different subparts o
 
 ### Templating ###
 
-
+The template files and engines are inevitable elements of the modern web application. They are used to display data on dynamic way. The template engine gets a dataset and the template file generates, and generates the response to the client. The template file is basically an HTML page, with logic definitions. Their advantage, that it is possible to define any programming operations such as loops, conditional and subroutines, that are performed on the input data. Due to this capability, in our case the template engine  employed to convert a descriptor dataset into a webpage.
  
-
 
 ### Motivation ###
 
