@@ -6,9 +6,9 @@ For this context, the chosen data model is the Resource Description Framework(RD
 
 ### Generally about web applications ###
 
-The three main units of the web applications, are the interface, the server code and the database. The interface is in our case a webpage, that allows the user to browse and add new data, by communicating with the server. The interface called client as well. The server code acts as a bridge between the client and the database. It has the responsibility to interpret the client request and perform the necessary operations on the database, and generate the response. 
+The three main units of the web applications, are the interface, the server code and the database. The interface, called client as well, is in our case a webpage, that allows the user to browse, insert, edit or delete data. The server code acts as a bridge between the client and the database. It has the responsibility to interpret the client request and perform the necessary operations on the database, and generate the response. 
 
-Usually the web applications contain more different pages, to display different subparts of the dataset. The design of the application is actually definition of which page has to display which kind of data. Furthermore as I mentioned the user has to be able to perform data operations, and for this reason, one of the elements on the page can initiate request to ask the server to do particular operations. All of these elements has a URL which is constant, and parameter list that is dependent from the user interactions. The task is to program the pages and the server, so the server can understand the request of the client and return the appropriate answer.
+Usually the web applications contain more pages, to display different subparts of the dataset. The design of the application is actually definition of how pages have to look like, which data they have to display. This is done by writing of the template file and defining the queries to be performed before the page load. To be able perform data operations and jump to other pages, the pages contain links, that can initiate the server request. The task is to equip each pages with appropriate links, and to program the server that it can interpret the request and perform the necessary operations.
 
 ### Templating ###
 
@@ -19,11 +19,8 @@ Usually the web applications contain more different pages, to display different 
 ### Motivation ###
 
 Leirni hogy miert erdemes teljesen konfiguralhatova tenni.
-
 Java, FTL, 
 queries, template.
-
-
 
 ### Implementation plan ###
 
