@@ -20,12 +20,14 @@ The template files and engines are inevitable elements of the modern web applica
 Our project has the peculiarity, that our software has to be prepared to handle different problems and dataset of different institutes. Our extended VIVO version will be installed by the customers locally, and they will use for their on purpose. The project therefore does not aim to satisfy the requirements of each institute, but to develop an general application and design a core ontology. 
 For these reason it is crucial that the institutes, that will use our software can extend and customise the software conveniently and rapidly. However during my work on the project, I realised how tedious the development of such web application is. It is necessary to write HTML, CSS, Javascript in combination with the Freemarker template files to design the interface, and write Java and SPARQL queries on the back-end. Moreover each new function of the application requires time-consuming planning and documentation. Therefore I decided to dedicate my Master thesis to the design of a framework that can accelerate the development by hiding the complexity of the underlying programming languages and structures.
 
-### Implementation plan ###
+### Software Ontology  ###
 
 Let us discuss generally what do we have to consider during the design web application. The most important unit of the applications is the page. To load a page, we have to define its elements and the data that has to be shown on it. Then if the page is loaded, some of element are capable of initiating HTTP request. The server has to be able to interpret these requests, and perform data operations and return data or page according to if it is an AJAX or a normal call. To be able to substitute the template files and the Java code through RDF triples we have to create an ontology at first, that models or main elements and rules. The pilot structure of the ontology can be seen in the following image: 
 
 [[images/softwareOntology/softwareOntology.png]]
 
+
+### Process Plan ###
 
 The idea is that the application logic is stored by means of these triples and application queries them and operates accordingly. Let us discuss how does a web application works based on the data of this ontology. Each web application has a main page. As each page, it the main page is represented as well by an instance of the _Page_ class. As I already explained, on a page we display particular data with a certain structure. The task of the server is to query he instances of the _Page Elements_ and _Dataset_ classes, that define our page. After the desired data and page structure is obtained, they are passed to the template engine, together with the universal template file, to generate the desired output page.
 
