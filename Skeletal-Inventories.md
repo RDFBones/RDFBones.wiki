@@ -6,6 +6,6 @@ The RDFBones application uses two principal types of skeletal inventories that h
 
 Primary skeletal inventories are used to register skeletal material with the database. Researchers performing this task have to take an initial decision, whether their material contains coherent skeletal regions or consists of individual bones, for which it is uncertain if some of them belong to identical individuals or not (commingled remains). Coherent skeletal regions are skeletal structures from the same individual skeleton, e.g. a skull consisting of several cranial bones or a set of ribs forming a rib cage.
 
-The following chart illustrates the basic work flow for compiling primary skeletal inventories. Refer to the [[flow chart legend | Flow-Chart-Legend]] for explanations of its elements.
+The following chart illustrates the basic work flow for compiling primary skeletal inventories. Refer to the [[flow chart legend | Flow-Chart-Legend]] for explanations of its elements. Please note that, while the chart uses elements of SPARQL syntax as a shorthand to specify certain processes, these statements are not fully fledged queries.
 
 [[/images/RDFBones_SkeletalInventory_Input.png]]
