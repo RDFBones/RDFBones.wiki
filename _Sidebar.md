@@ -11,6 +11,7 @@
 * [Fileupload predicate](Fileupload predicate)
 * [Final customisation issues](Final customisation issues)
 * [Custom Individual Page](Custom Individual Page)
+* [[Skeletal Inventories | Skeletal-Inventories]]
 
 Legends
 
