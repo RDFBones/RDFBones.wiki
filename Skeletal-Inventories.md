@@ -1,0 +1,1 @@
+Skeletal inventories are data sets, listing the skeletal elements from a batch of skeletal material. They may also contain information on the completeness of these elements and on their preservation.
