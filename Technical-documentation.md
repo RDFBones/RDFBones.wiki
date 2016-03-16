@@ -16,3 +16,5 @@ This pages aims to describe the parts of the VIVO web application, which are pre
 * [Dynamic List Definition](Dynamic List Definition)
 * [Dynamic Entry Forms](Dynamic Entry Forms)
 * [Software Modules](Software Modules)
+
+* [[Skeletal Inventories | Skeletal-Inventories]]
