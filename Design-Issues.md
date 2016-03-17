@@ -1,3 +1,5 @@
+[Master Thesis Proposal](Master Thesis Proposal)
+
 ### Introduction ###
 
 The master thesis is written in the frame of the project, called Standards for Representing Data From Historical Collections in Physical Anthropology and Anatomy. The goal is to build an Open Source web application to support research activity related to Physical Anthropology. The main challenge of building research database is that the amount available data is always increasing, and new research methods and techniques are being continuously invented. Conversely the underlying data structure, as well as the web application has to be constantly adapted to rising complexity.
