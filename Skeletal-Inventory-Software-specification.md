@@ -24,10 +24,13 @@ In the following I try to translate your chart to the language of the web applic
 1. **What kind of actions do these elements generate**
 1. **How the generated requests are processes by the server**
 
-Like this : 
+So software the structure with these four steps look like this:
 
 [[images/skeletalInventory/new1.png]]
 
+
+
+[RDF Triple Operation Legend](RDF Triple Operation Legend)
 
 Please just assume that the page "knows" the URI of the skeletal inventory, whose page are we on, and we can program the GUI that it sends together with the selected _Skeletal Region_
 
