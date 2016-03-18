@@ -9,9 +9,6 @@ Since the SPARQL query consists of triples, it is possible represent it by means
 [[images/graphics/sparql.png]]
 
 
-
-
-
 For example the following query : 
 
 ```SPARQL
@@ -26,8 +23,19 @@ WHERE {
 
 ````
 
+can be modelled with the following graph: 
+
+[[images/graphics/sparql1.png]]
 
 
+In this way it much more clear how do we get from our input to the output. 
+
+
+### New triples creation ###
+
+In this case there are a little bit less elements in the model, because we do not have outputs, every triple goes into the database. A node can be a instance or predicate, and it has either a constant, or dependent from input or a new value.
+
+So the elements of the graph are the following:  
 
 [[images/graphics/triples.png]]
 
