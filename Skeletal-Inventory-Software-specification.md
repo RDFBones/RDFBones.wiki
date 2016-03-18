@@ -22,7 +22,7 @@ Considering these four elements I draw my own software plan of the first part. I
 [[images/graphics/new1_1.png]]
 
 
-The most fundamental part of the web application is that we program our webpage that it initiates the wanted request. In our case we have to write the list of the skeletal regions so that they send their URI, and the URI of the skeletal inventory. You do not need to care how it is solved, but you have to aware that this is the way how the client can let the server know that the bone have to be connected to this particular skeletal inventory.
+The most fundamental part of the web application is that we program our webpage that it initiates the wanted request. In our case we have to write the list of the skeletal regions so that they send their URI, and the URI of the skeletal inventory. You do not need to care how it is solved, but you have to aware that this is the way how the client can let the server know that the bone has to be connected to this particular skeletal inventory.
 
 Let us see the next part of the graph : 
 
