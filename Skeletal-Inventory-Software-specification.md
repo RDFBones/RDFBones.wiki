@@ -20,7 +20,7 @@ In the following list I enumerate the most important issues we have to consider 
 
 Using these four steps I translated the first part of your chart to a more clear version. Moreover I replaced the textual representation of the queries and triples to the graphical ones. They are self explanatory, but what the colours stand for you can read [here](RDF Triple Operation Legend).
 
-[[images/skeletalInventory/new1_1.png]]
+[[images/graphics/new1_1.png]]
 
 
 The most fundamental part of the web application is that we program our webpage that it initiates the wanted request. In our case we have to write the list of the skeletal regions so that they send their URI, and the URI of the skeletal inventory. You do not need to care how it is solved, but you have to aware that this is the way how the client can let the server know that the bone have to be connected to this particular skeletal inventory.
