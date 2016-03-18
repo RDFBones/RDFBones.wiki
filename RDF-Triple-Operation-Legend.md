@@ -1,5 +1,5 @@
-In this document I propose a graphical scheme to define SPARQL queries and new triple sturctures that has to be created.
-The goal of the graphical representation of the RDF triple operations is to improve the readability and able to express such information, that through text would be more tedious.
+In this document I propose a graphical scheme to define SPARQL queries and new triple structures that has to be created.
+The goal of the graphical representation is to improve the readability of the software specification.
 
 ### Graphical representation of SPARQL Queries ###
 
