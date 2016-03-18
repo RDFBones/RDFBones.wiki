@@ -33,7 +33,7 @@ In this way it much more clear how do we get from our input to the output.
 
 ### New triples creation ###
 
-In this case there are a little bit less elements to model, because we do not have outputs, every triple goes into the database. A node can be a instance or predicate, and it has either a constant, or dependent from input or new value.
+In this case there are a little bit less elements in the model, because we do not have outputs, every triple goes into the database. A node can be a instance or predicate, and it has either a constant, or dependent from input or a new value.
 
 So the elements of the graph are the following:  
 
