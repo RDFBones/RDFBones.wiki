@@ -31,6 +31,59 @@ Let us see the next part of the graph :
 [[images/skeletalInventory/original_1.png]]
 
 
+From this graph 
 
+At the beginning the rhombus the denotes the user decision is completely okay. But I think the approach is overcomplicated. You do not need two steps in this problem. The
+
+```SPARQL
+SELECT ?BoneSection
+WHERE {
+?BoneSection       rdfs:subClassOf           rdfbones:EntireBone .
+<Skeletal Region>  rdf:type                  ?SkeletalRegion .
+?BoneOrgan         obo:systemic_part_of      ?SkeletalRegion .
+?BoneSection       obo:regional_part_of      ?BoneOrgan .
+}
+````
+
+query uses the previously created, instance to find the class that was created before. We can simply do everything in one step by sending the selected class URI after the decision of completeness. And then we just substitute the class coming from the client into ?SkeletalRegion variable.
+So the query looks so:
+```SPARQL
+SELECT ?BoneSection
+WHERE {
+?BoneSection       rdfs:subClassOf           rdfbones:EntireBone .
+?BoneOrgan         obo:systemic_part_of      ?SkeletalRegion .
+?BoneSection       obo:regional_part_of      ?BoneOrgan .
+}
+````
+
+And just create the "SkeletalRegion" instance afterwards with the type of the selected class.
+
+```SPARQL
+"SkeletalRegion" rdf:type  ?SkeletalRegion 
+````
+
+ 
+
+
+ From the first SPARQL query you are using the "SkeletalRegion" instance created in the first step. But the problem is that this instance is used to find the class that was selected previously.
+
+I mean this line: 
+
+So it is completely useless to generate 
+
+I assume, you meant that after the creation of the "SkeletalRegion" instance in the first step, we send back the URI of it to the client, and if we choose the complete option then this URI sent to the server again. 
+
+
+
+
+
+
+we use the previously created "SkeletalRegion" object the find again the class that was selected before (?SkeletalRegion). Then from this class we can have the Bone Organ and the Bone Section. 
+
+This query can be simplified so, that we just delete the second row, and substitute the selected skeletal region class to into the ?SkeletalRegion variable. 
+
+
+
+The we query again the BoneOrg
 
 
