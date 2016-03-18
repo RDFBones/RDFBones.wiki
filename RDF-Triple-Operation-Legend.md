@@ -12,7 +12,6 @@ Since the SPARQL query consists of triples, it is possible represent it by means
 For example the following query : 
 
 ```SPARQL
-
 SELECT ?BoneSection
 WHERE {
 ?BoneSection       rdfs:subClassOf           rdfbones:EntireBone .
@@ -20,7 +19,6 @@ WHERE {
 ?BoneOrgan         obo:systemic_part_of      ?SkeletalRegion .
 ?BoneSection       obo:regional_part_of      ?BoneOrgan .
 }
-
 ````
 
 can be modelled with the following graph: 
