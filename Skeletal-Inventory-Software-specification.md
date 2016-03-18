@@ -76,7 +76,7 @@ WHERE {
 
 And create the "RegionBones" instances from the ?BoneOrgan result set.
 
-Furthermore I think the _ obo:systemic_part_of _ predicate should have a * after it because in the case, the the region is complete we want to create *all* bone organs that is a systemic part of the selected skeletal region. So to discover the graph like this: 
+Furthermore I think the _ obo:systemic_part_of _ predicate should have a * after it because in the case the bone is complete, then we want to create *all* bone organs that is a systemic part of the selected skeletal region. So to discover the graph like this: 
 
 [[images/skeletalInventory/systemic.png]]
 
