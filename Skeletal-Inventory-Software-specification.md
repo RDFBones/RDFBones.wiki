@@ -94,5 +94,5 @@ WHERE {
 So all in all the my interpretation of the software looks as follows:
 
 [[images/skeletalInventory/newRequest.png]]
-[[images/skeletalInventory/final.png]]
+[[images/skeletalInventory/final2.png]]
 
