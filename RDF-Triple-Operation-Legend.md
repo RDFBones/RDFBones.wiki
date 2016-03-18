@@ -1,5 +1,5 @@
-In this document I propose a graphical scheme to define SPARQL queries and new triple sturctures that has to be created.
-The goal of the graphical representation of the RDF triple operations is to improve the readability and able to express such information, that through text would be more tedious.
+In this document I propose a graphical scheme to define SPARQL queries and new triple structures that has to be created.
+The goal of the graphical representation is to improve the readability of the software specification.
 
 ### Graphical representation of SPARQL Queries ###
 
@@ -32,14 +32,14 @@ In this way it much more clear how do we get from our input to the output.
 ### New triples creation ###
 
 In this case there are a little bit less elements in the model, because we do not have outputs, every triple goes into the database. A node can be a instance or predicate, and it has either a constant, or dependent from input or a new value.
+So the elements of the graph are the following:  
+
+[[images/graphics/triples.png]]
+
 
 In the case of new triples I propose a more compact representation, so that we do not display the instance with the class connected with the _rdf:type_ predicate, but we display only the class instead. By large amount of triples to be created it will be really useful for the readability.
 
 [[images/graphics/abbreviation.png]]
-
-So the elements of the graph are the following:  
-
-[[images/graphics/triples.png]]
 
 
 
