@@ -62,13 +62,30 @@ And just create the "SkeletalRegion" instance afterwards with the type of the se
 "SkeletalRegion" rdf:type  ?SkeletalRegion 
 ````
 
-The next over complication is the query right below the first one. It aims to find the ?BoneOrgan class form the previously created "RegionBonesSections" instances, to create "RegionTypes" objects. But the ?BoneOrgan class have already occurred in the previous query. So I believe we can completely omit the second query, by selecting the ?BoneOrgan as well from the first query: 
+The next over complicated part is the query right below the first one. It aims to find the ?BoneOrgan class form the previously created "RegionBonesSections" instances, to create "RegionTypes" objects. But the ?BoneOrgan class have already occurred in the previous query. So I believe we can completely omit the second query, by selecting the ?BoneOrgan as well from the first query: 
 
 ```SPARQL
 SELECT ?BoneSection   ?BoneOrgan 
 WHERE {
 ?BoneSection       rdfs:subClassOf           rdfbones:EntireBone .
 ?BoneOrgan         obo:systemic_part_of      ?SkeletalRegion .
+?BoneSection       obo:regional_part_of      ?BoneOrgan .
+}
+````
+
+And create the "RegionBone" instances from the ?BoneOrgan result set.
+
+Furthermore I think the _ obo:systemic_part_of _ predicate should have a * after it because in the complete case we want to create all bone organ that is a systemic part of the selected skeletal region. So to discover the graph like this: 
+
+[[images/skeletalInventory/systemic.png]]
+
+we need a query: 
+
+```SPARQL
+SELECT ?BoneSection   ?BoneOrgan 
+WHERE {
+?BoneSection       rdfs:subClassOf           rdfbones:EntireBone .
+?BoneOrgan         obo:systemic_part_of*     ?SkeletalRegion .
 ?BoneSection       obo:regional_part_of      ?BoneOrgan .
 }
 ````
