@@ -13,9 +13,9 @@ The next that this black box, according to the Flow Chart Legend, means that the
 
 In the following list I enumerate the most important issues we have to consider in a web application:  
 
-1. **We have to at first what kind of elements do we have on the page**
-1. **How were they generated**
-1. **What kind of actions do these elements generate**
+1. **What kind of elements do we have on the page**
+1. **How the page is assembled by the server**
+1. **What kind of request do these elements generate**
 1. **How the generated requests are processes by the server**
  
 
