@@ -1,6 +1,3 @@
-
-[Feedback Skeletal Inventory](Feedback Skeletal Inventory)
-
 In the following I go step by step and explain my interpretation, and explain my suggestions to the software structure and to the graphical representation.
 
 Let us start with the following part of the chart: 
