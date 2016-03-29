@@ -92,3 +92,6 @@ So all in all the my interpretation of the software looks as follows:
 
 [[images/skeletalInventory/newRequest.png]]
 [[images/skeletalInventory/final4.png]]
+
+
+[Back](Skeletal Inventory Software specification)
