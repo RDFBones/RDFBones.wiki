@@ -5,6 +5,7 @@
 
 ### Software Ontology ###
 
+[Page Configuration](Page Configuration)
 
 ### Check list for Diskreta ###
 
