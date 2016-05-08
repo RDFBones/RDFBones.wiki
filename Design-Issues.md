@@ -8,12 +8,11 @@ The main purpose of our web application is to operate on with research data. Thi
 
 A web application constains a lot of pages with different queries. Currently in VIVO the queries and UI elements are hard coded into Java classes and template files. Therefore if we want to develop the software we have to have knowledge of these programming languages. The goal of the software ontology is to enable the user to define the problem on higher level logic.
 
-The main goal of such system is to accelerate the development process by automatising one of the steps. 
+The master is the design of a large web application library for displaying semantic web based data. During the master thesis a specification of the different problems, and the application adapts to the ontology pattern.
 
 
-
-
-
+* Modelling of the skeletal inventory
+* Modelling of the token interface
 
 
 [Page Configuration](Page Configuration)
