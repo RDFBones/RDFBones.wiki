@@ -12,7 +12,8 @@ Let assume we want to show only the label and the description of it in the table
 
 ![screen shot 2016-05-08 at 23 41 43](https://cloud.githubusercontent.com/assets/7580884/15100601/738340c8-1576-11e6-9166-21ba35c2d34b.png)
 
-But we would like to offer another page that displays above the label and description the images, systemic parts and the tokens. So in the ontology level the distinction looks like this : 
+But we would like to offer another page that displays above the label and description the images, systemic parts and the tokens.
 
-![screen shot 2016-05-08 at 23 48 52](https://cloud.githubusercontent.com/assets/7580884/15100632/858c2644-1577-11e6-8fb1-18d6633366af.png)
+![screen shot 2016-05-08 at 23 58 01](https://cloud.githubusercontent.com/assets/7580884/15100665/b781cda6-1578-11e6-9904-d222d6f93444.png)
 
+Now the question is how can I configure that an editor page shows and allows the editing of further information of the list.
