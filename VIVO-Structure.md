@@ -30,7 +30,9 @@ This is as well possible in VIVO but it is not convenient as it could be. The id
 
 The idea behind this is that queries can be considered as graphs, so it is possible to build an interface assembles a query as a graph. Moreover by the user interface consist of list and table, which as well easy to model. 
 
-Important to note that this configuration belongs always to predicate. In the last case this predicate is the _:studies_. To this predicate we have to define our custom configuration.
+Important to note that this configuration belongs always to predicate. In the last case this predicate is the _:studies_. To this predicate we have to define our custom configuration. Like this : 
+
+![screen shot 2016-05-09 at 15 45 04](https://cloud.githubusercontent.com/assets/7580884/15115006/0957b12a-15fd-11e6-9cb0-ed854af1250a.png)
 
 
 
