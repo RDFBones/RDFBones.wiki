@@ -1,3 +1,4 @@
+[Back](Design Issues)
 
 We do not divide the custom entry forms and view forms any more.
 On the profile of an instance, its literals can be edited. This make the page more convenient to use.
