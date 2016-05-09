@@ -1,3 +1,5 @@
+[Back](Design Issues)
+
 Here we discuss how can I configure the profile. Why based on predicates.
 
 Definition of custom view form by means of triples.
