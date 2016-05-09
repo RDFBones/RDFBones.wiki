@@ -1,6 +1,11 @@
 
 
-** [Semantic Web based web applications](Semantic Web based web applications) **
+### Semantic Web based applications ###
+
+The following article explains the advantages of the usage of a RDF Data. It is discussed how the application structure is influenced.
+
+[Semantic Web based web applications](Semantic Web based web applications)
+
 
 
 
