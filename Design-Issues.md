@@ -28,6 +28,8 @@ on the interface could modelled by triples.
 
 [Software ontology for Skeletal Inventory III](Software Ontology III.)
 
+[Software ontology for Skeletal Inventory IV](Software Ontology IV.)
+
 The editing based on the example of skeletal inventory. And more flexible information display with floating pages.
 
 [Editing](Software Ontology II.)
