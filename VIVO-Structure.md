@@ -34,7 +34,6 @@ Important to note that this configuration belongs always to predicate. In the la
 
 ![screen shot 2016-05-09 at 15 45 04](https://cloud.githubusercontent.com/assets/7580884/15115006/0957b12a-15fd-11e6-9cb0-ed854af1250a.png)
 
-
-
-
+So the server checks by each predicate if it is a custom query and template, and if it exists then it has to be applied.
+In the next document I would like to show this subset of the software ontology that could be capable of storing the required information.
 
