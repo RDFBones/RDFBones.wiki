@@ -1,3 +1,4 @@
+[Back](Design Issues)
 
 This article discusses the configuration of the data display. In the previous [first part](Software Ontology I.) I already addressed how should we display the particular data. This is actually just actually an advanced table view.
 
