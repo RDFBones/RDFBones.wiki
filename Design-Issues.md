@@ -17,12 +17,12 @@ This article provides information about how the data can be added by custom entr
 
 ### Master Thesis Proposal ###
 
-
 Right now I assume that page lists stays the same. Now I concentrate on the definition of the profile pages.
+Software ontology that replaces the custom view form. 
+In the following I discuss the Skeletal Inventory use case and through this example I introduce how the operations
+on the interface could modelled by triples.
 
-Software ontology that replaces the custom view forms.
-
-[Software ontology I](Software Ontology I.)
+[Software ontology for Skeletal Inventory](Software Ontology I.)
 
 The editing based on the example of skeletal inventory. And more flexible information display with floating pages.
 
