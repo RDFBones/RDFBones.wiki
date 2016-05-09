@@ -2,6 +2,12 @@
 
 [Skeletal Inventory Software specification](Skeletal Inventory Software specification)
 
+### General Data Management Application ###
+
+There are two different types of pages in VIVO are the profile pages and instance browsers. The instance browser displays individuals from the same class, or at least with common superclass. These list do not display large amount information about the instances but as many that you can identify the desired instance, and click on it to display its profile page.
+The profile page is the one that displays more information about instances and allows editing of the data as well.
+
+
 ### Software Ontology ###
 
 The main purpose of our web application is to operate on with research data. This incorporates the displaying and the editing of the data. By the display we have to perform certain queries and display it on the interface. By the edition we have to design UI elements that the user can perform the desired operation and the client sends the appropriate commands to the server.
