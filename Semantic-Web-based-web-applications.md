@@ -36,7 +36,7 @@ where {
 }
 ```
 
-Graphically representation :
+Graphical representation :
 
 ![screen shot 2016-05-09 at 11 33 39](https://cloud.githubusercontent.com/assets/7580884/15109099/e7b8e75a-15d9-11e6-9be7-c194209227a0.png)
 
