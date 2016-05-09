@@ -1,12 +1,19 @@
 [Back](Design Issues)
 
-We do not divide the custom entry forms and view forms any more.
-On the profile of an instance, its literals can be edited. This make the page more convenient to use.
+
+So as I mentioned beforehand, we have two sections on the skeletal inventory page. The _Coherent Bone Region_ and the _Single Bones_. Both requires a slightly different interface and type of queries. My approach is to follow the VIVO philosophy and create two faux properties to for the predicate _has_part_, and define the both sections with an extended software ontology. 
+
+The really first thing we need to define in case of a faux property is the corresponding queries. I do not go into the details how can we store a query in triples, because for now its not important.
+
+For _Coherent Bone Regions_ : 
+
+![screen shot 2016-05-09 at 20 13 15](https://cloud.githubusercontent.com/assets/7580884/15123135/81e0328c-1622-11e6-8688-a86f9a66784d.png)
+
+And for _Single Bones_
+
+![screen shot 2016-05-09 at 20 13 06](https://cloud.githubusercontent.com/assets/7580884/15123130/7ff503e4-1622-11e6-8156-49ce8d9cee78.png)
 
 
-We have to introduce the restriction based faux property, that does not offer each existing type.
+Now the question how does the application works with this data. If I click on the the instance of the skeletal in the skeletal inventory list, then the server loads the page dynamically based on the ontology and based on the software ontology. The query to be performed : 
 
-This dataset as will be passed to the custom entry form handler Javascript object.
-In this case we have variables in the input dataset, so we can choose what are variables that we want to modify.
-We want to modify the data of the profile page.
-It always has to have
+![screen shot 2016-05-09 at 20 20 56](https://cloud.githubusercontent.com/assets/7580884/15123323/8efdc62c-1623-11e6-8489-4a2e5ad38ec4.png)
