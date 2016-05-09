@@ -1,4 +1,3 @@
-[Skeletal Inventory Software specification](Skeletal Inventory Software specification)
 
 
 ** [Semantic Web based web applications](Semantic Web based web applications) **
