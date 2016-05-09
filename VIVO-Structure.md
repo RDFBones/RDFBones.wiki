@@ -8,7 +8,7 @@ But it can happen that we do not just want display single instances with their l
 
 Let assume that the extension of our toy ontology : 
 
-
+![screen shot 2016-05-09 at 14 00 15](https://cloud.githubusercontent.com/assets/7580884/15112418/67d86618-15ee-11e6-9bc9-ff56d0bf1910.png)
 
 
 
