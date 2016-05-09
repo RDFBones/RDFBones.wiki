@@ -9,3 +9,15 @@ We have the possibility to show this data in a simple table :
 
 But we would like to build a more sophisticated interface that groups the results based on field of the table and shows it.
 
+![screen shot 2016-05-09 at 19 37 12](https://cloud.githubusercontent.com/assets/7580884/15122027/73866e5e-161d-11e6-800b-a1389485b8fa.png)
+
+![screen shot 2016-05-09 at 19 14 44](https://cloud.githubusercontent.com/assets/7580884/15121314/4f20bf68-161a-11e6-8674-df6b670f6433.png)
+
+
+To be able to tackle the problem we have to define what happens. Actually nothing special happens just the rows of the table is placed into the leaf of the tree.
+Simple example : 
+
+![screen shot 2016-05-09 at 20 58 29](https://cloud.githubusercontent.com/assets/7580884/15124533/d11b8990-1628-11e6-9575-728bcbe705c3.png)
+
+
+
