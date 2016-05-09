@@ -19,5 +19,11 @@ Simple example :
 
 ![screen shot 2016-05-09 at 20 58 29](https://cloud.githubusercontent.com/assets/7580884/15124533/d11b8990-1628-11e6-9575-728bcbe705c3.png)
 
+So let us see how can we model then the application with a more elaborate software ontology : 
+
+![screen shot 2016-05-09 at 21 00 03](https://cloud.githubusercontent.com/assets/7580884/15124583/0af44800-1629-11e6-9c39-326ec192f4ae.png)
+
+
+
 
 
