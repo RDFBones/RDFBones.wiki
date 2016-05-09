@@ -23,7 +23,9 @@ In the following I discuss the Skeletal Inventory use case and through this exam
 on the interface could modelled by triples.
 
 [Software ontology for Skeletal Inventory I](Software Ontology I.)
+
 [Software ontology for Skeletal Inventory II](Software Ontology II.)
+
 [Software ontology for Skeletal Inventory III](Software Ontology III.)
 The editing based on the example of skeletal inventory. And more flexible information display with floating pages.
 
