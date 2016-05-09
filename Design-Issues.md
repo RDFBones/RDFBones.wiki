@@ -18,8 +18,13 @@ The next topic is the software structure of VIVO. I explain how VIVO utilises th
 
 Right now I assume that page lists stays the same. Now I concentrate on the definition of the profile pages.
 
-Software ontology that replaces the custom entry forms.
+Software ontology that replaces the custom view forms.
+
 [Software ontology I](Software Ontology I.)
+
+The replacement of the custom entry form definition : 
+
+[Software ontology I](Software Ontology II.)
 
 
 
