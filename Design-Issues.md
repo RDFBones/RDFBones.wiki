@@ -10,8 +10,7 @@ A web application constains a lot of pages with different queries. Currently in 
 
 The master is the design of a large web application library for displaying semantic web based data. During the master thesis a specification of the different problems, and the application adapts to the ontology pattern.
 
-
-* Modelling of the skeletal inventory
+* [Skeletal Inventory Page Specification and Modelling](Skeletal Inventory Page Specification and Modelling)
 * Modelling of the token interface
 
 
