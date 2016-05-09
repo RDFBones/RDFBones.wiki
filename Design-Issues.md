@@ -22,7 +22,8 @@ Software ontology that replaces the custom view form.
 In the following I discuss the Skeletal Inventory use case and through this example I introduce how the operations
 on the interface could modelled by triples.
 
-[Software ontology for Skeletal Inventory](Software Ontology I.)
+[Software ontology for Skeletal Inventory I](Software Ontology I.)
+[Software ontology for Skeletal Inventory II](Software Ontology II.)
 
 The editing based on the example of skeletal inventory. And more flexible information display with floating pages.
 
