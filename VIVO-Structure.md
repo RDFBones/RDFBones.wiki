@@ -10,7 +10,7 @@ Let assume that the extension of our toy ontology :
 
 ![screen shot 2016-05-09 at 14 00 15](https://cloud.githubusercontent.com/assets/7580884/15112418/67d86618-15ee-11e6-9bc9-ff56d0bf1910.png)
 
-
+So then it is clear that it is not possible to load the information of this extended ontology as it was written [here](Semantic Web based web applications)
 
 * Profile page definition of different instances
 * More complex case of the toy ontology of the last article - Custom View Forms
