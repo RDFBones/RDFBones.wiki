@@ -1,0 +1,11 @@
+
+This article discusses the configuration of the data display. In the previous [first part](Software Ontology I.) I already addressed how should we display the particular data. This is actually just actually an advanced table view.
+
+After the queries defined with the faux properties are performed, they are immediately sent to the page in a form of list of objects, which were generated from the sparql result table : 
+
+We have the possibility to show this data in a simple table : 
+
+![screen shot 2016-05-09 at 20 37 58](https://cloud.githubusercontent.com/assets/7580884/15123863/f2a75862-1625-11e6-9c8e-0990347ef70b.png)
+
+But we would like to build a more sophisticated interface that groups the results based on field of the table and shows it.
+
