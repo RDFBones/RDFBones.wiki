@@ -22,12 +22,13 @@ Software ontology that replaces the custom view forms.
 
 [Software ontology I](Software Ontology I.)
 
-The replacement of the custom entry form definition : 
+The editing based on the example of skeletal inventory. And more flexible information display with floating pages.
 
-[Software ontology I](Software Ontology II.)
+[Editing](Software Ontology II.)
 
 
-
+Then comes the custom entry form definition that defines the manner how we can create new triples.
+After through the Token ontology I define new classes for data addition mechanism.
 
 There are two different types of pages in VIVO are the profile pages and instance browsers. The instance browser displays individuals from the same class, or at least with common superclass. These list do not display large amount information about the instances but as many that you can identify the desired instance, and click on it to display its profile page.
 The profile page is the one that displays more information about instances and allows editing of the data as well.
