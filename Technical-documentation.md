@@ -17,3 +17,4 @@ This pages aims to describe the parts of the VIVO web application, which are pre
 * [Dynamic Entry Forms](Dynamic Entry Forms)
 * [Software Modules](Software Modules)
 * [[Skeletal Inventories | Skeletal-Inventories]]
+* [Skeletal Inventory Software specification](Skeletal Inventory Software specification)
