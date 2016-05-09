@@ -13,7 +13,16 @@ The next topic is the software structure of VIVO. I explain how VIVO utilises th
 [VIVO Data Input](VIVO Data Input)
 
 
-### VIVO Application Structure ###
+### Master Thesis Proposal ###
+
+
+Right now I assume that page lists stays the same. Now I concentrate on the definition of the profile pages.
+
+Software ontology that replaces the custom entry forms.
+[Software ontology I](Software Ontology I.)
+
+
+
 
 There are two different types of pages in VIVO are the profile pages and instance browsers. The instance browser displays individuals from the same class, or at least with common superclass. These list do not display large amount information about the instances but as many that you can identify the desired instance, and click on it to display its profile page.
 The profile page is the one that displays more information about instances and allows editing of the data as well.
