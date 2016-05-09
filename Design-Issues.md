@@ -8,7 +8,10 @@ The following article explains the advantages of the usage of a RDF Data. It is 
 
 The next topic is the software structure of VIVO. I explain how VIVO utilises the semantic web technologies to build an extensible web application.
 
-[VIVO Structure](VIVO Structure)
+[VIVO Data display](VIVO Structure)
+
+[VIVO Data Input](VIVO Data Input)
+
 
 ### VIVO Application Structure ###
 
