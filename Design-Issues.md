@@ -1,14 +1,17 @@
-
+### RDF Basics ###
 
 ### Semantic Web based applications ###
 
-The following article explains the advantages of the usage of a RDF Data. It is discussed how the application structure is influenced.
-
+The articles of this section introduces how can a web application on the top RDF Store build. Moreover it will be discussed how VIVO solves certain problems, and I point out the possibilities for improvements.
+The following article discusses generally semantic web based applications :
+ 
 [Semantic Web based web applications](Semantic Web based web applications)
 
 The next topic is the software structure of VIVO. I explain how VIVO utilises the semantic web technologies to build an extensible web application.
 
 [Semantic Web based applications by VIVO - Data Display](VIVO Structure)
+
+This article provides information about how the data can be added by custom entry forms.
 
 [Semantic Web based applications by VIVO - Data Input](VIVO Data Input)
 
