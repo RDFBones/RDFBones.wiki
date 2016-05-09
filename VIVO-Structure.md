@@ -21,7 +21,14 @@ WHERE {
    ?attendance    :to    ?to .
 }
 ```
-The next issue 
-This is as well possible in VIVO but it is not convenient as it could be.
 
-The goal is that the
+So in the case of this extended ontology we have to rewrite our class like this : 
+
+![screen shot 2016-05-09 at 15 34 12](https://cloud.githubusercontent.com/assets/7580884/15114714/81d1c17e-15fb-11e6-9316-f18a5ecd9309.png)
+
+This is as well possible in VIVO but it is not convenient as it could be. The idea is to define an application ontology, with which that be able to define queries and interface layouts from an interface conveniently.
+
+The idea behind this is that queries can be considered as graphs, so it is possible to build an interface assembles a query as a graph. Moreover by the user interface consist of list and table, which as well easy to model. 
+
+
+
