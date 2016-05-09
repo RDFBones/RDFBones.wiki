@@ -2,11 +2,16 @@
 
 [Skeletal Inventory Software specification](Skeletal Inventory Software specification)
 
-### General Data Management Application ###
+
+** [Semantic Web based web applications](Semantic Web based web applications) **
+
+
+
+
+### VIVO Application Structure ###
 
 There are two different types of pages in VIVO are the profile pages and instance browsers. The instance browser displays individuals from the same class, or at least with common superclass. These list do not display large amount information about the instances but as many that you can identify the desired instance, and click on it to display its profile page.
 The profile page is the one that displays more information about instances and allows editing of the data as well.
-
 
 ### Software Ontology ###
 
