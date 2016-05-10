@@ -74,11 +74,11 @@ which has again completeness state selector interface. And after the done button
 
 So I would suggest is to instead of defining all the certain Entire Bone subclasses, 
 
-![screen shot 2016-05-10 at 19 07 09](https://cloud.githubusercontent.com/assets/7580884/15155464/d56f49cc-16e2-11e6-8df0-22085d669fdb.png)
+![screen shot 2016-05-10 at 19 10 08](https://cloud.githubusercontent.com/assets/7580884/15155552/4783e018-16e3-11e6-83f1-35051861ee17.png)
 
 but just leave it out, like this : 
 
-![screen shot 2016-05-10 at 19 07 09](https://cloud.githubusercontent.com/assets/7580884/15155499/00a42536-16e3-11e6-8127-312bd3849b8a.png)
+![screen shot 2016-05-10 at 19 11 21](https://cloud.githubusercontent.com/assets/7580884/15155562/4f49c4ca-16e3-11e6-8661-08bcc8e06b8b.png)
 
 And if we operate on a primary skeletal inventory, then the above written query will not find any regional part definition to any Bone Organ subclasses, so the Entire Bone instance will be created.
 
