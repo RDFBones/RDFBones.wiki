@@ -81,5 +81,5 @@ but just leave it out, like this :
 
 ![screen shot 2016-05-10 at 19 15 18](https://cloud.githubusercontent.com/assets/7580884/15155628/a1165034-16e3-11e6-8e85-ee32f2a61da3.png)
 
-And if we operate on a primary skeletal inventory, then the above written query will not find any regional part definition to any Bone Organ subclasses, so the Entire Bone instance will be created.
+And if we operate on a primary skeletal inventory, then the above written query will not find any regional part definition to any Bone Organ subclasses, so the Entire Bone instance will be created automatically. And we do not loose any information because the regional part predicate will denote, to which bone organ our entire bone belongs.
 
