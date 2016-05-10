@@ -22,7 +22,7 @@ Here I would like to explain how the skeletal inventory page should take the cus
 
 ![screen shot 2016-05-10 at 16 56 56](https://cloud.githubusercontent.com/assets/7580884/15151129/3adc97fa-16d0-11e6-88f8-19d2c6a8f16e.png)
 
-After the selection of a _Bone Organ_ class, the program has to figure out, if any regional part definition of the selected bone organ exists. Because if any exists then the interface has to offer the custom regional parts. Since this information is stored in the configuration triples, it is straightforward that we have to perform a query. By most of the queries, there are variables acting as inputs, so that they will be substituted into the query string. In our case the first input is the URI (**?skeletalInventoryURI**) of the skeletal inventory - on whose page are we operating - and the second is the URI (**?selectedBoneOrganURI**) of the selected _Bone Organ_ class.
+After the selection of a _Bone Organ_ class, the program has to figure out, if any regional part definition of the selected bone organ exists. **Because if any exists then the interface has to offer the custom regional parts**. Since this information is stored in the configuration triples, it is straightforward that we have to perform a query. By most of the queries, there are variables acting as inputs,that needs to be substituted into the query string. In our case the first input is the URI (**?skeletalInventoryURI**) of the skeletal inventory - on whose page are we operating - and the second is the URI (**?selectedBoneOrganURI**) of the selected _Bone Organ_ class.
 According to the previously defined configuration of the custom skeletal inventory, the query for the custom bone segments can be formulated as follows.
 
 ```SPARQL
@@ -41,7 +41,7 @@ where {
 }
 ````
 
-After running this query we either get a set of custom regional parts or we do not get any. If we get result then we have to offer the user to select them on the bone editor. In our example if the user clicked on the Left Parietal Bone the following interface should appear : 
+After running this query we either get a set of custom regional parts or we do not get any. If we get any result then we have to offer the user to select them on the bone editor. In our example if the user clicked on the Left Parietal Bone the following interface should appear : 
 
 ![screen shot 2016-05-10 at 19 00 26](https://cloud.githubusercontent.com/assets/7580884/15155160/79bcee00-16e1-11e6-9028-f6911b481da3.png)
 
@@ -58,9 +58,7 @@ And if we want to add the _Back_ regional part as well, telling the database tha
 ![screen shot 2016-05-10 at 19 01 34](https://cloud.githubusercontent.com/assets/7580884/15155194/a2711f56-16e1-11e6-8718-2f2df90f7d80.png)
 
 
-
-
-Now the question is what happens if the query does not result any regional part. This means we did not define any segment of selected _Bone Organ_ so that we can add the bone only as whole. And this case will always happen by the primary skeletal inventories. So for me the simplest solution would be, that in such cases just to add an _Entire Bone_ instance, and connect it with the _obo:regional_part_ predicate to the newly created _Bone Organ_ class. For example the user wants to add an _Occipital Bone_, which does not have any defined regional parts, then the following dataset would be created : 
+Now the question is what happens if the query does not result any regional part. This means we did not define any segment of selected _Bone Organ_ so that we can add the bone only as whole. And this case will always happen by the primary skeletal inventories. So for me the simplest solution would be, that in such cases just to add an _Entire Bone_ instance so that we denote that our _Bone Organ_ have been given as whole. For example the user wants to add an _Occipital Bone_, which does not have any defined regional parts, then the following dataset would be created : 
  
 ![screen shot 2016-05-10 at 22 11 42](https://cloud.githubusercontent.com/assets/7580884/15160901/32ae0362-16fc-11e6-8a84-afbdb290eb6f.png)
 
