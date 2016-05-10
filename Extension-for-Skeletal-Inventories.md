@@ -41,10 +41,9 @@ where {
 }
 ````
 
-After running this query we either get a set of custom regional parts or, we do not get any. If we get result then we have to offer the user to select them on the bone editor. So in our example if the user clicked on the Left Parietal Bone the following interface should appear : 
+After running this query we either get a set of custom regional parts or we do not get any. If we get result then we have to offer the user to select them on the bone editor. In our example if the user clicked on the Left Parietal Bone the following interface should appear : 
 
 ![screen shot 2016-05-10 at 19 00 26](https://cloud.githubusercontent.com/assets/7580884/15155160/79bcee00-16e1-11e6-9028-f6911b481da3.png)
-
 
 Then if we click on one of the regional parts the subeditor should appear the interface where we can select the completeness :
 
@@ -58,11 +57,14 @@ And if we want to add the _Back_ regional part as well, telling the database tha
 
 ![screen shot 2016-05-10 at 19 01 34](https://cloud.githubusercontent.com/assets/7580884/15155194/a2711f56-16e1-11e6-8718-2f2df90f7d80.png)
 
-Now the question is what happens if the query does not result any regional part. This means we did not define any regional part of the selected _Bone Organ_ so that we can add the bone as whole. And this case will always happen by the primary skeletal inventories. So for me the simplest solution would be is in such cases just to add an _Entire Bone_ instance, and connect it with the _obo:regional_part_ predicate to the newly created _Bone Organ_ class. So for example the user wants to add an _Occipital Bone_, which does not have any defined regional parts, then the following dataset would be created : 
+
+
+
+Now the question is what happens if the query does not result any regional part. This means we did not define any segment of selected _Bone Organ_ so that we can add the bone only as whole. And this case will always happen by the primary skeletal inventories. So for me the simplest solution would be, that in such cases just to add an _Entire Bone_ instance, and connect it with the _obo:regional_part_ predicate to the newly created _Bone Organ_ class. For example the user wants to add an _Occipital Bone_, which does not have any defined regional parts, then the following dataset would be created : 
  
 ![screen shot 2016-05-10 at 22 11 42](https://cloud.githubusercontent.com/assets/7580884/15160901/32ae0362-16fc-11e6-8a84-afbdb290eb6f.png)
 
-And we would not loose any information because we have the type of the _Bone Organ_. So in such cases the interface would show the completeness choice immediately : 
+And we would not loose any information because we have the type of the _Bone Organ_ instance as Occipital bone. Moreover in such cases the interface would show the completeness choice immediately : 
 
 ![screen shot 2016-05-10 at 19 05 02](https://cloud.githubusercontent.com/assets/7580884/15155289/1e7a3e70-16e2-11e6-8d2f-eea7fc0659d3.png)
 
