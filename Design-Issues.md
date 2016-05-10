@@ -56,6 +56,8 @@ The master thesis incorporates the design of a large web application library for
 
 [Page Configuration](Page Configuration)
 
-### Check list for Diskreta ###
-
 [Ontology and Configuration](Diskreta - Ontology and Configuration)
+
+
+[Extension for Skeletal Inventories](Extension for Skeletal Inventories)
+
