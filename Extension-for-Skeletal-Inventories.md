@@ -68,8 +68,17 @@ Now the question is what happens if the query does not result any regional part.
 
 ![screen shot 2016-05-10 at 19 05 02](https://cloud.githubusercontent.com/assets/7580884/15155289/1e7a3e70-16e2-11e6-8d2f-eea7fc0659d3.png)
 
-which has again completeness state selector interface, and after the done button store the following dataset : 
+which has again completeness state selector interface. And after the done button store the following dataset : 
 
 ![screen shot 2016-05-10 at 19 07 09](https://cloud.githubusercontent.com/assets/7580884/15155352/6910b9e6-16e2-11e6-9549-b451638c0e67.png)
 
+So I would suggest is to instead of defining all the certain Entire Bone subclasses, 
+
+![screen shot 2016-05-10 at 19 07 09](https://cloud.githubusercontent.com/assets/7580884/15155464/d56f49cc-16e2-11e6-8df0-22085d669fdb.png)
+
+but just leave it out, like this : 
+
+![screen shot 2016-05-10 at 19 07 09](https://cloud.githubusercontent.com/assets/7580884/15155499/00a42536-16e3-11e6-8127-312bd3849b8a.png)
+
+And if we operate on a primary skeletal inventory, then the above written query will not find any regional part definition to any Bone Organ subclasses, so the Entire Bone instance will be created.
 
