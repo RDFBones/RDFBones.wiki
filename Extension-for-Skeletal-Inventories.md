@@ -3,17 +3,16 @@
 A skeletal inventory extension should enable the researcher to define custom regional parts of certain bones. The bones, to them regional parts are defined, are the subclasses of class _Bone Organ_, and the regional parts in turn the subclasses of _Bone Segment_. The steps of the definition are the following : 
 
 1. Create a new subclass of the _SkeletalInventory_ class. 
-2. Create a new subclass of the _Measurement Datum_ class (It does not have to be necessarily a direct subclass)
-3. Define by a restriction that our new _SkeletalInventory_ class can be connected with the _has_part_ predicate only to the new _Measurement Datum_ class
-4. Define the new _Bone Segment_ subclasses
-5. Define by a restriction that our new _Measurement Datum_ class can be connected with the _is about_ predicate only to the new _Bone Segment_ classes
+2. Create a new or use an existing subclass of the _Thaponomic state datum_ or _Completenes datum_ class (It does not have to be necessarily a direct subclass) 
+3. Define by a restriction that our new  _SkeletalInventory_ class can be connected with the _has_part_ predicate only to the defined _Thaponomic state datum_ or _Completenes datum_ class
+4. Define the new _Bone Segment_ subclasses - OPTIONAL
+5. Define by a restriction that our _Measurement Datum_ class can be connected with the _is about_ predicate only to the selected _Bone Segment_ classes
 6. Define by restriction that the new _Bone Segment_ classes are the regional parts of a certain _Bone Organ_ class
 
 The listed steps are illustrated by an example where we want to define the _Front_ and _Back_ part of the _Left Parietal Bone_ as custom regional part : 
 
 
-![screen shot 2016-05-10 at 21 56 15](https://cloud.githubusercontent.com/assets/7580884/15160503/33661468-16fa-11e6-831b-afc9e8b06a18.png)
-
+![screen shot 2016-05-12 at 23 12 34](https://cloud.githubusercontent.com/assets/7580884/15230728/7f71fc70-1897-11e6-8e5d-29f3d79cee7d.png)
 
 
 ### Skeletal Inventory Interface - Custom Inventory###
