@@ -13,6 +13,23 @@ At the beginning before that data is loaded through AJAX, we have to place loadi
 ### Table view task ###
 
 It can happen that a table contains images or anything that has can have various height. The task is make the table extensible so that the text and action image cells remain always  vertically centered.
+This can be achieved with the following : 
+```CSS
+.column {
+	width : 140px;
+	overflow : auto;
+	display : inline-block;
+	height : 100%;
+	margin : 5px;
+}
+```
+
+Task i need to show in one line a dive that has vertically aligned element and an image. And I want as well that 
+the container adopts to it. And the div text has a max width
+
+
+
+
 
 
 ### Styling in RDF Bones ###
