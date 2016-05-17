@@ -4,7 +4,12 @@ This documentation covers a web application for standardised data collection in 
 
 You can find a more detailed description on the [project website](http://www.uniklinik-freiburg.de/anthropology/research/osteologic-database-project.html).
 
-## Wiki categories
+## Wiki structure ###
+
+The first part introduces the structure of the chosen framework, the VIVO. VIVO is an open source Java based application developed initially by the Cornell University in the United States. The application is build on Jena Triple store and uses extensively the semantic web structure. It offer a lot of useful features for convenient extension. The following document explains the most important parts of VIVO : 
+
+[VIVO Structure](VIVO Structure)
+
 
 | [[/images/development.png]] | [[/images/users.png]] | [[images/structure.png | width=175px ]]
 |:---------------------------:|:------------------------:|:------------------------:|
