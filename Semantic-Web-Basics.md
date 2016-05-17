@@ -6,10 +6,6 @@ As I already denoted our application uses an so called RDF-Store. RDF is the abb
 
 To be able to build an RDF based web application the very first step is to design an ontology, that defines how the RDF triples are stored in our system. The definition of such data scheme is inevitable for the formulation of the queries that show us the existing data.
 
-
-[Ontology Design I
-
-
 Let us start with how can we design an ontology. The ontology defines how are we allowed to build a triples. Each triple consists of a subject, predicate and object. In the following image you can see an example for a really simple ontology.
 
 ![screen shot 2016-05-06 at 17 55 14](https://cloud.githubusercontent.com/assets/7580884/15078475/b8be2078-13b3-11e6-8c1f-99f631d2b8a6.png)
