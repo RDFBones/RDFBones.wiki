@@ -10,10 +10,11 @@ An add all button can trigger a series of steps. We should be able to define wha
 [JavaScript Representation of the Constraints](JavaScript Representation of the Constraints)
 
 
+If we want to add automatically a set of instances, then we have to check the triples with cardinality 1. And if one of the predicates with cardinality 1 can be only choose from a set of existing states, then ok.
 
+So task is to write an algorithm that allows the add all button. 
 
-
-
+[Simplified Use Case](Simplified Use Case)
 
 
 [Back to home](Home)
