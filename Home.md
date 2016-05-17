@@ -6,7 +6,12 @@ You can find a more detailed description on the [project website](http://www.uni
 
 ## Wiki structure ###
 
-The first part introduces the structure of the chosen framework, the VIVO. VIVO is an open source Java based application developed initially by the Cornell University in the United States. The application is build on Jena Triple store and uses extensively the semantic web structure. It offer a lot of useful features for convenient extension. The following document explains the most important parts of VIVO : 
+The first part introduces the basics of Semantic Web and Resource Description Framework(RDF). I will discuss how can we define data structures, how do we create new data and how can these data be queried. 
+
+[Semantic Web Basics](Semantic Web Basics)
+
+
+The second part introduces the structure of the chosen framework, the VIVO. VIVO is an open source Java based application developed initially by the Cornell University in the United States. The application is build on Jena Triple store and uses extensively the semantic web structure. It offer a lot of useful features for convenient extension. The following document explains the most important parts of VIVO : 
 
 [VIVO Structure](VIVO Structure)
 
