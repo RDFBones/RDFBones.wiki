@@ -21,3 +21,7 @@ var restrictions = {
 }
 ```
  
+
+
+
+[Back to Software Ontology](Software Ontology)
