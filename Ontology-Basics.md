@@ -14,4 +14,4 @@ Moreover about the predicate we have to define what kind of instances can it con
 In this example John, Bob and Jane are the instances of the Student class, and Harward and Oxford are the instances of the class _University_ class.
 
 
-[Back](Semantic Web Basics)
+[Back to Semantic Web Basics](Semantic Web Basics)
