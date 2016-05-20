@@ -1,11 +1,18 @@
 In the article for the ontology basics the following dataset were illustrated 
 
 ![screen shot 2016-05-20 at 20 39 30](https://cloud.githubusercontent.com/assets/7580884/15438133/f81d497a-1eca-11e6-9e16-756b3b27789d.png)
+Since everything is stored through subject, predicate and object, the query can be formulated as well through this pattern.
+Let assume that we want to ask the database, which students visit the university, Harward. 
 
-This is actually a simplified RDF graph, because the URI-s are not denoted. As it was described each instance (denoted by blue and red), has a URI, and the different data
+```SPARQL
+SELECT ?student
+WHERE {
+?student  visits   Harward .
+}
+````
 
-
-
+This query is really simple, because it contains only one triple. The triples has two constant, the predicate and the object, and one variable. Formulated with words, the query means, return all subjects (?student) that appear in a triple 
+whose predicate is visits and the object is Harward. 
 
 
 [Back](Semantic Web Basics)
