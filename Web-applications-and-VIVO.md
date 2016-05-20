@@ -1,9 +1,8 @@
+The web applications have two main parts. The first is the front-end, which incorporates the webpages that allows the user to browse, add and edit data. The second part is the back-end, which is basically the server code that processes requests, perform the necessary data operations, queries and assembles the response page.
 
-The most important capability of VIVO, that it can be extended without coding.  
+I would like to 
 
-Currently in VIVO there is a such page structure : 
 
-![screen shot 2016-05-09 at 13 48 26](https://cloud.githubusercontent.com/assets/7580884/15112182/be37ebde-15ec-11e6-8b2e-aaf779f7dcdf.png)
 
 But it can happen that we do not just want display single instances with their label, but more complicated data structures consisting of multiple triples.
 
@@ -38,4 +37,7 @@ Important to note that this configuration belongs always to predicate. In the la
 So the server checks by each predicate if it is a custom query and template, and if it exists then it has to be applied.
 In the next document I would like to show this subset of the software ontology that could be capable of storing the required information.
 
+Currently in VIVO there is a such page structure : 
+
+![screen shot 2016-05-09 at 13 48 26](https://cloud.githubusercontent.com/assets/7580884/15112182/be37ebde-15ec-11e6-8b2e-aaf779f7dcdf.png)
 [Back to Home](Home)
