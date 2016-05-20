@@ -11,4 +11,4 @@ In the previous document the basics of the ontologies were discussed. In the fol
 
 [SPARQL Basics](SPARQL Basics)
 
-[Back](Home)
+[Back to Home](Home)
