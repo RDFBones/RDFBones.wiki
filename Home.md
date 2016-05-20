@@ -10,11 +10,7 @@ The first part introduces the basics of Semantic Web and Resource Description Fr
 
 [Semantic Web Basics](Semantic Web Basics)
 
-The second section is dedicated to the topic web application. This incorporates how can build web pages that allow the users to browse, add and edit data, and how the server can has to be programmed accordingly. 
-
-[Web application basics](Web application basics) 
-
-The second part introduces the structure of the chosen framework, the VIVO. VIVO is an open source Java based application developed initially by the Cornell University in the United States. The application is build on Jena Triple store and uses extensively the semantic web structure. It offer a lot of useful features for convenient extension. The following document explains the most important parts of VIVO : 
+The second part introduces the structure of the chosen framework, the VIVO. VIVO is an open source Java based application developed initially by the Cornell University in the United States. The application is build on Jena Triple store and uses extensively the semantic web structure. It offer a lot of useful features for convenient extension. In the following document the basics of web application is discussed, through examples from VIVO.
 
 [VIVO Structure](VIVO Structure)
 
