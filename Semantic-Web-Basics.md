@@ -7,6 +7,8 @@ Building a web application always requires a data scheme, in RDF it is called on
 
 [Ontology Basics](Ontology Basics)
 
+In the previous document the basics of the ontologies were discussed. In the following I would like to describe how can we get information about the triples, so how can we query it. The following article introduces the SPARQL language.
 
+[SPARQL Basics](SPARQL Basics)
 
 [Back](Home)
