@@ -1,5 +1,7 @@
 [Back](Design Issues)
 
+The most important capability of VIVO, that it can be extended without coding.  
+
 Currently in VIVO there is a such page structure : 
 
 ![screen shot 2016-05-09 at 13 48 26](https://cloud.githubusercontent.com/assets/7580884/15112182/be37ebde-15ec-11e6-8b2e-aaf779f7dcdf.png)
