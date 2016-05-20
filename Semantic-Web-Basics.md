@@ -2,9 +2,6 @@
 
 As I already denoted our application uses an so called RDF-Store. RDF is the abbreviation for Resource Description Framework. 
 
-
-[Semantic Web Based Application](Semantic Web Based Application)
-
 ### Ontology Basics ###
 
 To be able to build an RDF based web application the very first step is to design an ontology, that defines how the RDF triples are stored in our system. The definition of such data scheme is inevitable for the formulation of the queries that show us the existing data.
