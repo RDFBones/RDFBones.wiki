@@ -1,4 +1,3 @@
-[Back](Design Issues)
 
 The most important capability of VIVO, that it can be extended without coding.  
 
@@ -39,3 +38,4 @@ Important to note that this configuration belongs always to predicate. In the la
 So the server checks by each predicate if it is a custom query and template, and if it exists then it has to be applied.
 In the next document I would like to show this subset of the software ontology that could be capable of storing the required information.
 
+[Back to Home](Home)
