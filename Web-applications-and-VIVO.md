@@ -5,7 +5,8 @@ The web applications have two main parts. The first is the **front-end**, which 
 
 The continuation of the previous article is the static version of the profile page loader : 
 
-[Web application II. Dynamic](Web application II. Dynamic)
+[Web application II. Static](Web application II. Static)
 
+[Web application II. Dynamic](Web application II. Dynamic)
 
 [Advanced case in VIVO](Advance case in VIVO)
