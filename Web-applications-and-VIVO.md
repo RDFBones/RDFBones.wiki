@@ -1,6 +1,8 @@
-The web applications have two main parts. The first is the front-end, which incorporates the webpages that allows the user to browse, add and edit data. The second part is the back-end, which is basically the server code that processes requests, perform the necessary data operations, queries and assembles the response page.
+The web applications have two main parts. The first is the **front-end**, which incorporates the webpages that allows the user to browse, add and edit data. The second part is the back-end, which is basically the server code that processes requests, perform the necessary data operations, queries and assembles the response page.
 
-I would like to 
+Through a simple example I would like tho show the main logic of an application : 
+
+
 
 
 
