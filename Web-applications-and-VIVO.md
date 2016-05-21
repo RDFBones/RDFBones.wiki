@@ -20,22 +20,6 @@ WHERE {
 }
 ```
 
-
-
-
-
-So then it is clear that it is not possible to load the information of this extended ontology as it was written [here](Semantic Web based web applications). but we have to define a more complex query.
-
-```SPARQL
-SELECT ?unversity ?from ?to
-WHERE {
-   ?instanceUri   :studies ?attendance .
-   ?attendance    :at      ?universtiy .
-   ?attendance    :from    ?from .
-   ?attendance    :to    ?to .
-}
-```
-
 Let assume the the following dataset comes out : 
 
 | ?person        | ?label    | 
