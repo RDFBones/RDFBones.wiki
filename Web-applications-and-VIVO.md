@@ -62,5 +62,9 @@ Where the <a/> tag makes around the div makes a link from it. The idea is that t
 </#list>
 ```
 
+So in one image the class that generates the main page of our application looks like this : 
+
+![screen shot 2016-05-21 at 08 37 31](https://cloud.githubusercontent.com/assets/7580884/15446933/52364e34-1f2f-11e6-9bb2-62e799999dc1.png)
+
 
 [Advanced case in VIVO](Advance case in VIVO)
