@@ -9,4 +9,7 @@ The continuation of the previous article is the static version of the profile pa
 
 [Web application II. Dynamic](Web application II. Dynamic)
 
+
+
+
 [Advanced case in VIVO](Advance case in VIVO)
