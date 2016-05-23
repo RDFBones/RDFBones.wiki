@@ -17,9 +17,7 @@ We have to not the first page is in a sense static, that the the query that load
 
 In the following two article it is explained how the two types of pages are generated : 
 
-* [Conventional Page Load with Template Files](Conventional Page Load with Template Files)
-
-
-
+* [Main Page Loading](Main Page Loading)
+* [Profile Page Loading](Profile Page Loading)
 
 [Back to Web applications and VIVO](Web applications and VIVO)
