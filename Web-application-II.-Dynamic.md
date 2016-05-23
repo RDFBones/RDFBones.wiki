@@ -43,6 +43,4 @@ The advantage of this approach is if the ontology is extended with a predicates 
 ![screen shot 2016-05-06 at 21 30 14](https://cloud.githubusercontent.com/assets/7580884/15084123/c02e885c-13d1-11e6-9201-cf591d4b42fb.png)
 
 
-
-
-
+**[Back to Web applications and VIVO](Web applications and VIVO)**
