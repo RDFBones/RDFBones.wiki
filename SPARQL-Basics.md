@@ -15,4 +15,4 @@ This query is really simple, because it contains only one triple. The triples ha
 whose predicate is visits and the object is Harward. 
 
 
-[Back to Semantic Web basics](Semantic Web Basics)
+[![left-arrow](https://cloud.githubusercontent.com/assets/7580884/15472888/8fb0d494-20fd-11e6-964e-21291ca0e15a.png)](Semantic Web Basics)
