@@ -3,12 +3,12 @@
 
 This article discusses how can we build an application that can show the information of an individual so that we do not hard code neither the queries and the template file.
 
-As it was explained beforehand, the RDF ontology is set of RDF triples, therefore it is possible to query them. The most important for is the _rdfs:domain_ predicate, that defines which predicates can build triples with a particular class.
-
+As it was mentioned beforehand, the RDF ontology is set of RDF triples, therefore it is possible to query them. If we would like to display data of person, then we have to query what are the predicates whose domain is the _foaf:Person_ class. 
+Just as reminder the ontology : 
 
 ![screen shot 2016-05-23 at 10 14 45](https://cloud.githubusercontent.com/assets/7580884/15464371/30a17432-20cf-11e6-93cf-f3584105f0bf.png)
 
-the following query
+So we can get the domain predicates by the following query : 
 
 ```SPARQL
 select ?predicate ?predicateLabel
@@ -18,25 +18,13 @@ where {
 }
 ```
 
-is executed, then we get the predicates : 
+For our ontology we get the following three predicates : 
 
 * livesIn
 * hasCar 
 * studyAt
 
-But let assume that we do not know the class of the individual, on the uri.
-
-```SPARQL
-select ?predicate ?predicateLabel
-where {
-   ?instanceURI rdf:type ?class .
-   ?predicate   rdfs:domain ?classes .
-   ?predicate   rdfs:label  ?predicateLabel .
-}
-```
-
-This query and the resulting dataset allows us to dynamically create the queries, by substituting the values into the following **default** query : 
-
+This query and the resulting dataset allows us to dynamically create the queries, by substituting the URI of the predicates into the following **default** query to the _?predicate_ variable : 
 
 ```SPARQL
 SELECT ?uri ?label
@@ -48,9 +36,10 @@ WHERE {
 
 This means in our case we have three different queries and thus three different dataset.
 
-### Templateing ###
+### Templating ###
 
-The task here is to write a such template file that handles that adopts to predicates queried from the ontology. So the following FTL file would **NOT** work if the ontology is extended : 
+
+If we are aware of that a person has three different predicates then the following template file could display the information about our individual.
 
 ```FTL
 <div> Cars </div>
@@ -73,23 +62,20 @@ The task here is to write a such template file that handles that adopts to predi
 </#list>
 ```
 
-But we have to write a general FTL file that creates as many tables for the data. However the first step is the creation of the dataset used by the new general template file. 
-
-We know that there is a list of predicates, and with each predicate a query is executed that results another list. So the data structure contains the following elements : 
+**But this is already a hard coding!** We have to write a general FTL file that creates as many tables, as many predicates was found with query for the domain predicates. We know that there is a list of predicates, and with each predicate a query is executed that results another list. So one data set consist of the predicate definition and of the data connected to the individual through this particular predicate.
 
 
 ![screen shot 2016-05-23 at 12 35 05](https://cloud.githubusercontent.com/assets/7580884/15468146/ce6fe492-20e2-11e6-97ef-ceb1e50abd29.png)
 
 (where blue is the array, the red is the map, orange is the key, white is the string)
 
-After the execution of the ontology query and after the data queries, let assume we have the following dataset : 
+
+Just for illustration, let assume we have the following dataset after the execution of the query for the domain predicates, and the default queries for each found predicate :  
+
 
 ![screen shot 2016-05-23 at 12 11 08](https://cloud.githubusercontent.com/assets/7580884/15467558/798293ba-20df-11e6-9515-356acf0ae7cb.png)
 
-
-To display this data we would need the following template file : 
-
-
+This means that in the template file we need two loops. On for the predicates, and an inner loop for the data display :  
 
 ``````FTL
 <#list pageData as pagedata>
