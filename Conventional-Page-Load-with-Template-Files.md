@@ -34,26 +34,48 @@ people[1].get("label")
 people[2].get("personUri")
 ```
 
+Now let us see the possibilities two possibilities to generate web pages from the this data.
 
+### Template Files ### 
 
-To turn this data into a web page we need a template file and a template engine. The template engine is program part runs on the server and capable of generating webpages dynamically based on input data.
+To turn this data into a web page we need a template file and a template engine. The template engine is in our case the FTL template engine. The idea is that the template engine receives a template file and a dataset, and generates the out HTML page. The template engine can handle any kind of datatype represented in Java. So we can pass simply the dataset explained above.
 
-We have to exercise by writing our template :  
-* Display the name of the people
-* Program the name field that it works as link 
+In FTL we can access generate a list of elements if a lists is passed to the engine. Since our data is called _people_ we can access this in FTL like this : 
 
-The result is passed to the template engine in form of a list of objects called _person_, and each element of the list has the two fields personUri and label. So the template file looks like this : 
+```FTL
+<#list people as person>
+   // The definition of the page
+</#list>
+````
+
+As the _people_ list is an object, then the _person_ variable will be an object whose fields can be accessed : 
+
+```FTL
+<#list people as person>
+   ${person.personUri}    ${person.label}
+</#list>
+```
+
+Till now it was only the programming logic of the FTL, but let us see how can we create an HTML page. As it was explained on the parent article, the list does not only shows the data but its entries has to be links to the profile page to the individual people. So we have to make a link that shows redirects us to next the profile page, and its value is the name of the person. To this we have to assemble the URL of the link, so that if it is clicked, then the server knows what kind of page has to be shown. For example we program our application the _/profilePage_ URL is processed by the profile page generator class, then the linke the _Black Bob_'s page looks like this in HTML : 
+
+```HTML
+<a href="http://myApplication.com/profilePage/uri=12345">
+  <div> Black Bob </div>
+</a>
+````
+
+Putting together everything the template file : 
 
 ```FTL
 <div class="header"> People </div>
 <#list people as person>
-   <a href="http://myApplication.com/profilePage/$(person.personUri)">
+   <a href="http://myApplication.com/profilePage/uri=$(person.personUri)">
      <div class = "myStyle"> $(person.label) </div>
    </a>
 </#list>
 ```
 
-Where the <a/> tag makes around the div makes a link from it. The idea is that to href parameter we substitute the uri of the person, so that the servers knows after the click which person`s data has to be displayed. So the result page comes out from the template engine : 
+And the result accordingly : 
 
 ```HTML
 <div class="header"> People </div>
