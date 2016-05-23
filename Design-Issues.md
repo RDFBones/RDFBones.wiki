@@ -1,14 +1,3 @@
-
-The next topic is the software structure of VIVO. I explain how VIVO utilises the semantic web technologies to build an extensible web application.
-
-[Semantic Web based applications by VIVO - Data Display](VIVO Structure)
-
-This article provides information about how the data can be added by custom entry forms.
-
-[Semantic Web based applications by VIVO - Data Input](VIVO Data Input)
-
-### Master Thesis Proposal ###
-
 Right now I assume that page lists stays the same. Now I concentrate on the definition of the profile pages.
 Software ontology that replaces the custom view form. 
 In the following I discuss the Skeletal Inventory use case and through this example I introduce how the operations
