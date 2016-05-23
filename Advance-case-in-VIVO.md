@@ -29,9 +29,10 @@ The steps of the page generation :
 * Get the properties whose domain class is the found class
 * Check if there is a default query and template definition
 * Perform the default or custom queries to get the data
-* Pass the data into the template engine
+* Pass the data into the template engine incorporating the data custom template names
 
-[Back to Web applications and VIVO](Web applications and VIVO)
+
+**[Back to Web applications and VIVO](Web applications and VIVO)**
 
 
 
