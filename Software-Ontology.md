@@ -20,4 +20,4 @@ So task is to write an algorithm that allows the add all button.
 [Simplified Use Case](Simplified Use Case)
 
 
-**[Back to home](Home)**
+**[Back to home](New Software Ontology Approach)**
