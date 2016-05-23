@@ -17,10 +17,8 @@ We have to not the first page is in a sense static, that the the query that load
 
 The task of the program is to convert data from the database into a web page. The following two article, explains the two possibility for the page load.
 
-* Conventional Page Load with Template Files
+* [Conventional Page Load with Template Files](Conventional Page Load with Template Files)
 * [AJAX Based Page Load](Ajax Based Page Load)
-
-
 
 
 [Back to Web applications and VIVO](Web applications and VIVO)
