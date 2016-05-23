@@ -1,7 +1,8 @@
 
 This article is dedicated to the explanations how a web app shows the data through the following toy ontology :  
 
-![screen shot 2016-05-06 at 21 01 57](https://cloud.githubusercontent.com/assets/7580884/15083490/ce1357da-13cd-11e6-9838-0453c32f8835.png)
+![screen shot 2016-05-23 at 10 14 45](https://cloud.githubusercontent.com/assets/7580884/15464371/30a17432-20cf-11e6-93cf-f3584105f0bf.png)
+
 
 ### Desing Considerations ###
 
