@@ -63,6 +63,7 @@ Till now it was only the programming logic of the FTL, but let us see how can we
   <div> Black Bob </div>
 </a>
 ````
+(In the next article it will be explained how the _uri=12345_ is handled by the server).
 
 Putting together everything the template file : 
 
@@ -79,21 +80,20 @@ And the result accordingly :
 
 ```HTML
 <div class="header"> People </div>
-   <a href="http://myApplication.com/profilePage/12345">
+   <a href="http://myApplication.com/profilePage/id=12345">
      <div class = "myStyle"> Black Bone </div>
    </a>
-   <a href="http://myApplication.com/profilePage/12346">
+   <a href="http://myApplication.com/profilePage/id=12346">
      <div class = "myStyle"> Jane Red </div>
    </a>
-   <a href="http://myApplication.com/profilePage/12347">
-     <div class = "myStyle"> Black Bob </div>
+   <a href="http://myApplication.com/profilePage/id=12347">
+     <div class = "myStyle"> Adam  White </div>
    </a>
 </#list>
 ```
 
 So in one image the class that generates the main page of our application looks like this : 
 
-![screen shot 2016-05-21 at 08 39 38](https://cloud.githubusercontent.com/assets/7580884/15446938/9282bcca-1f2f-11e6-883a-bf3a036c08d7.png)
-
+![screen shot 2016-05-23 at 10 00 08](https://cloud.githubusercontent.com/assets/7580884/15464022/2bdeeada-20cd-11e6-83d5-7a777aa37b94.png)
 
 [Back to Web applications - Data Display](Web applications - Data Display)
