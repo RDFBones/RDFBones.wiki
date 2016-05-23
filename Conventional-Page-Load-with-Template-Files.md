@@ -36,7 +36,7 @@ people[2].get("personUri")
 
 Now let us see the possibilities two possibilities to generate web pages from the this data.
 
-### Template Files ### 
+### Templating
 
 To turn this data into a web page we need a template file and a template engine. The template engine is in our case the FTL template engine. The idea is that the template engine receives a template file and a dataset, and generates the out HTML page. The template engine can handle any kind of datatype represented in Java. So we can pass simply the dataset explained above.
 
