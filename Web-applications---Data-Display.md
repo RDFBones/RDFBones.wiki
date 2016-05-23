@@ -16,9 +16,12 @@ We have to not the first page is in a sense static, that the the query that load
 
 ### Program Logic ###
 
-In the following two article it is explained how the two types of pages are generated : 
+In the following two article it is explained how the two types of pages are generated. The first article the basics of the web applications is discussed, including templating.
 
 * [Main Page Loading](Main Page Loading)
+
+The second article is extension of the first, by giving a little more details to the Java web servers.
+
 * [Profile Page Loading](Profile Page Loading)
 
 **[Back to Web applications and VIVO](Web applications and VIVO)**
