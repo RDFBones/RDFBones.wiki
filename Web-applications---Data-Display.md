@@ -21,4 +21,4 @@ In the following two article it is explained how the two types of pages are gene
 * [Main Page Loading](Main Page Loading)
 * [Profile Page Loading](Profile Page Loading)
 
-[Back to Web applications and VIVO](Web applications and VIVO)
+**[Back to Web applications and VIVO](Web applications and VIVO)**
