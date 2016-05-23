@@ -11,14 +11,13 @@ You can find a more detailed description on the [project website](http://www.uni
 
 The first part introduces the basics of Semantic Web and Resource Description Framework(RDF). I will discuss how can we define data structures, how do we create new data and how can these data be queried. 
 
-[![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)
-](Semantic Web Basics)
+[![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](Semantic Web Basics)
 
 ### Web applications and VIVO ###
 
 The second part introduces the structure of the chosen framework, the VIVO. VIVO is an open source Java based application developed initially by the Cornell University in the United States. The application is build on Jena Triple store and uses extensively the semantic web structure. It offer a lot of useful features for convenient extension. In the following document the basics of web application is discussed, through examples from VIVO.
 
-[![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)(Web applications and VIVO)
+[![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](Web applications and VIVO)
 
 ### Software Ontology ###
 
