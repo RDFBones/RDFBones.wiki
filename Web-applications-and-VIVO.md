@@ -3,7 +3,8 @@ The web applications have two main parts. The first is the **front-end**, which 
 
 [Web applications - Data Display](Web applications - Data Display)
 
-The continuation of the previous article is the static version of the profile page loader : 
+
+In the next article I would like to explain how can the application built to more dynamic. The fundamental point is that in contrast with the relational databases, the the RDF triple store allows to query the data structure. If the data structure is queried, then the we are able to know what are the predicates that can be connected to our instance.
 
 
 [Web application II. Dynamic](Web application II. Dynamic)
