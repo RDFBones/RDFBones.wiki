@@ -14,6 +14,9 @@ If we want to add automatically a set of instances, then we have to check the tr
 
 So task is to write an algorithm that allows the add all button. 
 
+
+[New approach (not complete)](New Software Ontology Approach)
+
 [Simplified Use Case](Simplified Use Case)
 
 
