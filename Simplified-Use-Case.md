@@ -63,12 +63,4 @@ var getRequiredTriples = function(startNode){
 
 }
 ```
-
-
-
-
-
-
-
-
-[Back to Software Ontology](Software Ontology)
+**[Back to home](New Software Ontology Approach)**
