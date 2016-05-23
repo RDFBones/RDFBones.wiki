@@ -14,6 +14,7 @@ The the server looks the URL in the _web.xml_ file to know which class has to be
 
 And as we have seen in the previous article the URL patters are set to the template files. And the task of the profile page loading consist of two parts. The first is to program the link with the appropriate URL and parameter (as it was written in the [main page load], and the second is to write the class with the queries and template files that loads the page. Now I do not go into the details how do we show the profile page, because it does not contain a lot new information. I just show a simplified image of the routine of the profile page generator class : 
 
+![screen shot 2016-05-23 at 10 52 11](https://cloud.githubusercontent.com/assets/7580884/15465362/6cf5aa5c-20d4-11e6-8b20-8ce62885835a.png)
 
-![screen shot 2016-05-23 at 10 50 07](https://cloud.githubusercontent.com/assets/7580884/15465287/26acbe96-20d4-11e6-9bcc-6954d31ef8bc.png)
 
+[Back to Web applications - Data Display](Web applications   Data Display)
