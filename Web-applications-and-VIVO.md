@@ -26,4 +26,4 @@ Custom Entry Form - Extension possibilities
 The problem if we can add new or just create an existing
 
 
-[![left-arrow](https://cloud.githubusercontent.com/assets/7580884/15472888/8fb0d494-20fd-11e6-964e-21291ca0e15a.png)](Home)
+[[images/leftArrow.png]](Home)
