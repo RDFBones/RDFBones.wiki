@@ -17,4 +17,7 @@ The previous article explained an ontologically a really simple case. However mo
 
 [Advanced case in VIVO](Advance case in VIVO)
 
+### Data Input ###
+
+
 **[Back to Home](Home)**
