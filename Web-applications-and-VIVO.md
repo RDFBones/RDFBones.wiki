@@ -10,7 +10,7 @@ In the next article I would like to explain how can the application built to mor
 [Web application - Dynamic Data Display](Web applications Dynamic Data Display)
 
 
-
+The previous article explained an ontologically a really simple case. However mostly we have more complex data structure that a simple instance with a label. VIVO is able to handle the more complicated, and this is the topic of the next article.
 
 [Advanced case in VIVO](Advance case in VIVO)
 
