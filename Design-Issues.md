@@ -1,11 +1,3 @@
-### RDF Basics ###
-
-### Semantic Web based applications ###
-
-The articles of this section introduces how can a web application on the top RDF Store build. Moreover it will be discussed how VIVO solves certain problems, and I point out the possibilities for improvements.
-The following article discusses generally semantic web based applications :
- 
-[Semantic Web based web applications](Semantic Web based web applications)
 
 The next topic is the software structure of VIVO. I explain how VIVO utilises the semantic web technologies to build an extensible web application.
 
