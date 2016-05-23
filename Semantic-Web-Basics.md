@@ -11,4 +11,4 @@ In the previous document the basics of the ontologies were discussed. In the fol
 
 [SPARQL Basics](SPARQL Basics)
 
-**[Back to Home](Home)**
+[![left-arrow](https://cloud.githubusercontent.com/assets/7580884/15472888/8fb0d494-20fd-11e6-964e-21291ca0e15a.png)](Home)
