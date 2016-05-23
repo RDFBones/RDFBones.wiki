@@ -17,7 +17,7 @@ Let assume the the following dataset comes out :
 | 12346        | Jane Red  |   
 | 12347  | Adan White    |    
 
-This dataset is represent in Java as list of the map :  
+This dataset is represented in Java as list of the map :  
 
 ```JAVA
 ArrayList<Map<String, String>> people
@@ -32,7 +32,7 @@ people[1].get("label")
 
 ```JAVA
 people[2].get("personUri")
-````
+```
 
 
 
