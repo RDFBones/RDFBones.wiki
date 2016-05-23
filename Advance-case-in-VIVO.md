@@ -1,16 +1,12 @@
 But it can happen that we do not just want display single instances with their label, but more complicated data structures consisting of multiple triples.
 
-Let assume that the extension of our toy ontology : 
+Let assume that we want to store the date of the start and end of the person studies. This requires a so called mediator class that encapsulates a set information. This the _Attendance_ class. 
 
 ![screen shot 2016-05-09 at 14 00 15](https://cloud.githubusercontent.com/assets/7580884/15112418/67d86618-15ee-11e6-9bc9-ff56d0bf1910.png)
 
-So in the case of this extended ontology we have to rewrite our class like this : 
 
-![screen shot 2016-05-09 at 15 34 12](https://cloud.githubusercontent.com/assets/7580884/15114714/81d1c17e-15fb-11e6-9316-f18a5ecd9309.png)
+So then it is clear that it is not possible to load the information of this extended ontology as it was written in the previous article, but we need a more complex case.
 
-
-
-So then it is clear that it is not possible to load the information of this extended ontology as it was written [here](Semantic Web based web applications). but we have to define a more complex query.
 
 ```SPARQL
 SELECT ?unversity ?from ?to
@@ -22,7 +18,21 @@ WHERE {
 }
 ```
 
-This is as well possible in VIVO but it is not convenient as it could be. The idea is to define an application ontology, with which that be able to define queries and interface layouts from an interface conveniently.
+And this requires a new type of template as well. Because it were not enough to display only the label, like by the default case. For this purpose VIVO offers the custom view forms.
+
+### VIVO Custom View Forms ###
+
+
+Each custom view form consist of a query definition, and of a custom template file. It is right now defined in an XML file so not configurable through RDF-triples, this means it is not configurable totally through triples.
+
+```N3
+:Attendance       vitro:customViewForm      "attendanceCustomViewForm.xml" 
+````
+
+
+![screen shot 2016-05-23 at 13 16 41](https://cloud.githubusercontent.com/assets/7580884/15469150/9dbaf156-20e8-11e6-8603-54a5bb0b0064.png)
+
+
 
 The idea behind this is that queries can be considered as graphs, so it is possible to build an interface assembles a query as a graph. Moreover by the user interface consist of list and table, which as well easy to model. 
 
