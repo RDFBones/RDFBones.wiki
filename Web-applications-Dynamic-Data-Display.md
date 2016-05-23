@@ -82,35 +82,25 @@ We know that there is a list of predicates, and with each predicate a query is e
 
 (where blue is the array, the red is the map, orange is the key, white is the string)
 
+After the execution of the ontology query and after the data queries, let assume we have the following dataset : 
+
+![screen shot 2016-05-23 at 12 11 08](https://cloud.githubusercontent.com/assets/7580884/15467558/798293ba-20df-11e6-9515-356acf0ae7cb.png)
 
 
-```JAVA
-ArrayList<Map<String, String>> people
-````
-
-but now we have three from it : 
-
-```JAVA
-ArrayList<Map<String, String>> cars
-ArrayList<Map<String, String>> cities
-ArrayList<Map<String, String>> universities
-````
-
-To display this data we would need the following template engine : 
+To display this data we would need the following template file : 
 
 
 
-**But this is hard coded as well, and we want to avoid it**. So the solution is to generate a more complex data structure for the template and use two list.
-
-The datatype is Java : 
-
-```JAVA
-ArrayList<Map<String, Object>>> pageData 
-````
-where the _Object_ could be an array or string. So the idea is that we have one data in Java that contains each piece of information about our individual. 
-
-
-### Dynamic Page Load - Complete ###
+``````FTL
+<#list pageData as pagedata>
+    <div> ${pageData.predicateLabel} </div>
+    <#list pagedata.data as data>
+      <a href="http://myApplication.com/profilePage/uri=$(data.personUri)">
+        <div class = "myStyle"> $(data.label) </div>
+      </a>
+   </#list>
+</#list>
+```
 
 
 ![screen shot 2016-05-09 at 11 33 39](https://cloud.githubusercontent.com/assets/7580884/15109099/e7b8e75a-15d9-11e6-9be7-c194209227a0.png)
@@ -133,7 +123,6 @@ Graphical representation :
 
 
 
-![screen shot 2016-05-23 at 12 11 08](https://cloud.githubusercontent.com/assets/7580884/15467558/798293ba-20df-11e6-9515-356acf0ae7cb.png)
 
 
 **[Back to Web applications and VIVO](Web applications and VIVO)**
