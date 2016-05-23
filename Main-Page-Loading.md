@@ -96,4 +96,4 @@ So in one image the class that generates the main page of our application looks 
 
 ![screen shot 2016-05-23 at 10 00 08](https://cloud.githubusercontent.com/assets/7580884/15464022/2bdeeada-20cd-11e6-83d5-7a777aa37b94.png)
 
-**[Back to Web applications - Data Display](Web applications - Data Display)**
+[![left-arrow](https://cloud.githubusercontent.com/assets/7580884/15472888/8fb0d494-20fd-11e6-964e-21291ca0e15a.png)](Web applications - Data Display)
