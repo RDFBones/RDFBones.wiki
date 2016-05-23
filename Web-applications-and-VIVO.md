@@ -13,4 +13,4 @@ The continuation of the previous article is the static version of the profile pa
 
 [Advanced case in VIVO](Advance case in VIVO)
 
-[Back to Home](Home)
+**[Back to Home](Home)**
