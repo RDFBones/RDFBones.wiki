@@ -17,4 +17,4 @@ And as we have seen in the previous article the URL patters are set to the templ
 ![screen shot 2016-05-23 at 10 52 11](https://cloud.githubusercontent.com/assets/7580884/15465362/6cf5aa5c-20d4-11e6-8b20-8ce62885835a.png)
 
 
-[Back to Web applications - Data Display](Web applications   Data Display)
+**[Back to Web applications - Data Display](Web applications   Data Display)**
