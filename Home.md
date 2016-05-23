@@ -19,11 +19,11 @@ The second part introduces the structure of the chosen framework, the VIVO. VIVO
 
 [![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](Web applications and VIVO)
 
-### Software Ontology ###
+### Our VIVO Extensions ###
 
-VIVO offers a so called display ontology, that allows the users, developer to customise the page by means of RDF triples. The idea is that a lot of page in VIVO is not loaded solely based on Java classes and template files, but as well based on RDF data. This is done by querying the display dataset at each page, in order to get to know how exactly the page has to be loaded. However the current display ontology of VIVO is quite limited and thus it is not possible to model the majority of our problems. So one of our main challenges is to extend this software ontology so that more complex pages can be developed without coding. In the following document the approach is explained through examples.
+The following section collects the documentation of the already implemented features in VIVO, as well as the discussion of the different design considerations of future tasks.
 
-[![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](Software Ontology)
+[![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](VIVO Extensions)
 
 
 
