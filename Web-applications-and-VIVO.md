@@ -19,5 +19,11 @@ The previous article explained an ontologically a really simple case. However mo
 
 ### Data Input ###
 
+Default Entry Form
+
+Custom Entry Form - Extension possibilities
+
+The problem if we can add new or just create an existing
+
 
 **[Back to Home](Home)**
