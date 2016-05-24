@@ -90,5 +90,5 @@ This means that in the template file we need two loops. On for the predicates, a
 
 The advantage of this approach is if the ontology is extended with a predicates and classes, the application does not have to be modified at all.
 
-
-**[Back to Web applications and VIVO](Web applications and VIVO)**
+---
+[![](images/leftArrow.png)](Web applications and VIVO)
