@@ -16,5 +16,5 @@ And as we have seen in the previous article the URL patters are set to the templ
 
 ![screen shot 2016-05-23 at 10 52 11](https://cloud.githubusercontent.com/assets/7580884/15465362/6cf5aa5c-20d4-11e6-8b20-8ce62885835a.png)
 
-
-[![left-arrow](https://cloud.githubusercontent.com/assets/7580884/15472888/8fb0d494-20fd-11e6-964e-21291ca0e15a.png)](Web applications   Data Display)
+---
+[![](images/leftArrow.png)](Web applications   Data Display)
