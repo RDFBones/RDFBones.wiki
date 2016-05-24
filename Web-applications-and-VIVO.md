@@ -22,9 +22,8 @@ The previous article explained an ontologically a really simple case. However mo
 In this section I would like to discuss how the can we add new data to VIVO. The structure is the same as in the Data Display section, at first first I discuss the default and then the custom version.
 
 [Default Entry Form](Default Entry Form)
-[Custom Entry Form](Custom Entry Form)
 
-The problem if we can add new or just create an existing
+[Custom Entry Form](Custom Entry Form)
 
 ---
 [![](images/leftArrow.png)](Home)
