@@ -11,4 +11,4 @@ coherent bone region, which means
 
 ---
 
-[![](images/leftArrow.png)](VIVO Extensions)
+[![](images/leftArrow.png)](Skeletal Inventory Specification)
