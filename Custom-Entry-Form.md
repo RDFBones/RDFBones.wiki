@@ -22,4 +22,4 @@ The definition of a VIVO custom entry form consist of two parts. The first is th
 ```
 
 ---
-[![](images/leftArrow.png)][Web applications and VIVO)
+[![](images/leftArrow.png)](Web applications and VIVO)
