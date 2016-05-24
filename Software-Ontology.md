@@ -42,4 +42,4 @@ The master thesis incorporates the design of a large web application library for
 
 ---
 
-[![Software Ontology](images/leftArrow.png)](VIVO Extensions)
+[![](images/leftArrow.png)](VIVO Extensions)
