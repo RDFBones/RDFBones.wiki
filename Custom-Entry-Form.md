@@ -21,5 +21,5 @@ The definition of a VIVO custom entry form consist of two parts. The first is th
 	"edu.cornell.mannlib.vitro.webapp.edit.n3editing.configuration.generators.DocumentUploadFormGenerator"^^<http://www.w3.org/2001/XMLSchema#string> .
 ```
 
-
-[![](images/leftArrow.png)[Web applications and VIVO)
+---
+[![](images/leftArrow.png)][Web applications and VIVO)
