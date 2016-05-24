@@ -15,4 +15,4 @@ where,
 So it is possible to query the ontology for the systemic parts of a skeleton subdivision.
 
 ---
-[![](images/leftArrow.png)](Skeletal Inventories)
+[![](images/leftArrow.png)](Skeletal Inventories Specification)
