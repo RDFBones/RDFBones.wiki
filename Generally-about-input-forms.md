@@ -37,6 +37,18 @@ After the submission the following HTTP request is sent to the server :
 
 ![screen shot 2016-05-24 at 16 23 05](https://cloud.githubusercontent.com/assets/7580884/15507418/d00d78d4-21cb-11e6-91c6-595a8020cbcd.png)
 
+Then the task of the server is get the values from the request, and perform the necessary operations. In Java a possible interpretation of the request : 
+
+```JAVA
+@Override
+protected void doGet(HttpServletRequest request,
+	HttpServletResponse response) throws ServletException, IOException {
+	
+        String thshirtText = request.getParameter("thshirtText");
+        String size = request.getParemeter("size");
+        TShirtOrder order = new TShirtOrder(tshirtText, size)
+}
+```
 ---
 
 [![](images/leftArrow.png)](Web applications and VIVO)
