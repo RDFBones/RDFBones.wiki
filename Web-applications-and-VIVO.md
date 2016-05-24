@@ -26,5 +26,4 @@ Custom Entry Form - Extension possibilities
 The problem if we can add new or just create an existing
 
 ---
-
 [![](images/leftArrow.png)](Home)
