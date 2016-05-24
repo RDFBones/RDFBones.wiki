@@ -17,8 +17,6 @@ VIVO offers a so called display ontology, that allows the users, developer to cu
 The first real developed anthropology related task is related to the skeletal inventory. To understand the interface it is inevitable to explain the part of the ontology for representing the human skeleton. 
 
 [![](images/rightArrow.png)](Skeletal Inventories Specification)
-
-[Skeletal Inventory](Skeletal Inventory) 
  
 ---
 
