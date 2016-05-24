@@ -19,6 +19,10 @@ The previous article explained an ontologically a really simple case. However mo
 
 ### Data Input ###
 
+The following article introduces the fundamentals of data input in web application. I will discuss the HTML and Java background of the process.
+
+[Generally about input forms](Generally about input forms)
+
 In this section I would like to discuss how the can we add new data to VIVO. The structure is the same as in the Data Display section, at first first I discuss the default and then the custom version.
 
 [Default Entry Form](Default Entry Form)
