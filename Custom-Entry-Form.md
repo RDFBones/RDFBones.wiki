@@ -15,8 +15,8 @@ In VIVO it is possible to define so called Custom Entry Forms. Since each data e
 
 The definition of a VIVO custom entry form consist of two parts. The first is the template file, that is actually the form definition, and the second is the RDF triples to be stored in the database after form the submission. In VIVO these information is defined in a so called Generator class, and this generator class name is connected to the property with the predicate _vitro:customEntryFormAnnot_. An example for this : 
 
-'''N3
+```N3
 <http://vivoweb.org/ontology/core#featuredIn>
 	vitro:customEntryFormAnnot 
 	"edu.cornell.mannlib.vitro.webapp.edit.n3editing.configuration.generators.DocumentUploadFormGenerator"^^<http://www.w3.org/2001/XMLSchema#string> .
-'''
+```
