@@ -12,5 +12,6 @@ VIVO offers a so called display ontology, that allows the users, developer to cu
 
 [![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](Software Ontology)
 
+---
 
 [![Software Ontology](images/leftArrow.png)](Software Ontology)
