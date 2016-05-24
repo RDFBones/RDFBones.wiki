@@ -14,4 +14,4 @@ VIVO offers a so called display ontology, that allows the users, developer to cu
 
 ---
 
-[![Software Ontology](images/leftArrow.png)](Software Ontology)
+[![](images/leftArrow.png)](Software Ontology)
