@@ -12,12 +12,11 @@ VIVO offers a so called display ontology, that allows the users, developer to cu
 
 [![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](Software Ontology)
 
-
 ### Skeletal Inventory ###
 
 The first real developed anthropology related task is related to the skeletal inventory. To understand the interface it is inevitable to explain the part of the ontology for representing the human skeleton. 
 
-[OBO Ontology Set for Skeletal Inventories](OBO Ontology Set for Skeletal Inventories)
+[![](images/rightArrow.png)](Skeletal Inventories Specification)
 
 [Skeletal Inventory](Skeletal Inventory) 
  
