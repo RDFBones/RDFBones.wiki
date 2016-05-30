@@ -1,4 +1,9 @@
-Input - ?skeletalInventoryURI 
+Input
+```SPARQL
+?skeletalInventoryURI 
+```
+
+Query : 
 
 ```SPARQL
 select ?possibleBoneOrgans 
