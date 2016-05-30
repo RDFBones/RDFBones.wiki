@@ -3,5 +3,8 @@
 
 [Skeletal Inventory Interface](Skeletal Inventory Interface) 
 
+
+[Page Routine for Skeletal Inventory](Page Routine for Skeletal Inventory)
+
 ---
 [![](images/leftArrow.png)](VIVO Extensions)
