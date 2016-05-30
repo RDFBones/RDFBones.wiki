@@ -11,7 +11,7 @@ The process is the following :
 
 * Query what kind of Bone Organs could be added - [query](query I.)
 * Offer a list that allows this addition
-* After the click ask what kind of Bone Segments can be added to this bone organ [query](query I.)
+* After the click ask what kind of Bone Segments can be added to this bone organ - [query](query II.)
 * Offer the list of possible Bone Segment
 * After the selection ask what type of Measurement Datums can be added 
 
