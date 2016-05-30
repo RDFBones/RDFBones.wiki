@@ -1,4 +1,4 @@
 
 
 
-[![images/leftArrow.png]](Skeletal Inventory Specification)
+[![][images/leftArrow.png]](Skeletal Inventory Specification)
