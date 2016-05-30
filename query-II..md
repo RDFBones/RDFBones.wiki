@@ -1,12 +1,13 @@
 Input
 ```SPARQL
 ?skeletalInventoryURI 
+?selectedBoneOrgan
 ```
 
 Query : 
 
 ```SPARQL
-select ?possibleBoneOrgans 
+select ?customBoneSegments 
 where {
    ?skeletalInventoryURI       rdf:type   ?skeletalInventoryType
    ?skeletalInventoryType      rdfs:subClassOf   [ a owl:Restriction,
@@ -17,7 +18,7 @@ where {
          owl:someValuesFrom   ?customBoneSegments ]
    ?customBoneSegments    rdfs:subClassOf   [ a owl:Restriction,
          owl:onProperty   obo:regional_part_of,
-         owl:someValuesFrom   ?possibleBoneOrgans]
+         owl:someValuesFrom   ?selectedBoneOrgan]
 }
 ```
 
