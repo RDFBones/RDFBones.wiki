@@ -24,7 +24,7 @@ By the solution we exploit in the RDF the restrictions are possible to be stored
 
 In the definitions looks as follows : 
 
-```N3
+```Turtle
 Kona rdfs:subClassOf [
    rdf:type   owl:restriction .
    owl:onProperty  extra   .
@@ -34,7 +34,7 @@ Kona rdfs:subClassOf [
 KTM rdfs:subClassOf [
    rdf:type   owl:restriction .
    owl:onProperty  extra   .
-   owl:allValuesFrom _KonaComponents_ .]
+   owl:allValuesFrom _KTMComponents_ .]
 
 ````
 
