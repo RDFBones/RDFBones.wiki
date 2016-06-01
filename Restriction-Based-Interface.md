@@ -13,6 +13,7 @@ To model the problem, we need additionally a class for the components with subcl
 ![screen shot 2016-06-01 at 12 35 33](https://cloud.githubusercontent.com/assets/7580884/15706778/8ad877ac-27f5-11e6-8c96-0a4ee75f5542.png)
 
 
+
 ### Solution ###
 
 By the solution we exploit in the RDF the restrictions are possible to be stored in RDF triples. What we have to do is define with RDF triples the following rules : 
@@ -38,6 +39,23 @@ KTM rdfs:subClassOf [
 ````
 
 In illustrate the restrictions in a simplified way by red arrows : 
+
+![screen shot 2016-06-01 at 12 46 10](https://cloud.githubusercontent.com/assets/7580884/15707030/d88e0a24-27f6-11e6-8afb-7abdc67c3c27.png)
+
+
+So our ontology we extended and now it contains the restriction. The nice in RDF that we query the this 
+
+
+### Application ###
+
+In the explanation I stay by the VIVO page organisation. So we have a profile page, that offer links for adding new information by custom entry form. In our example the only one link points to custom entry form for extra components.
+So the goal is that if we are on the profile page of a bike, and we click on the add new component then the entry shows
+the admissible components : 
+
+
+![screen shot 2016-06-01 at 12 46 10](https://cloud.githubusercontent.com/assets/7580884/15707274/22149ea0-27f8-11e6-822e-d16a3cc563d2.png)
+ 
+ 
 
 
 
