@@ -1,4 +1,4 @@
-### Example Problem and Ontology ###
+### Example Problem  ###
 
 Let assume our application has to manage an online bike store. The store sells only two types of bikes, _KTM_ and _Kona_.
 
@@ -13,8 +13,7 @@ To model the problem, we need additionally a class for the components with subcl
 ![screen shot 2016-06-01 at 12 35 33](https://cloud.githubusercontent.com/assets/7580884/15706778/8ad877ac-27f5-11e6-8c96-0a4ee75f5542.png)
 
 
-
-### Solution ###
+### Restrictions ###
 
 By the solution we exploit in the RDF the restrictions are possible to be stored in RDF triples. What we have to do is define with RDF triples the following rules : 
 
@@ -53,9 +52,7 @@ So the goal is that if we are on the profile page of a bike, and we click on the
 the admissible components : 
 
 
-![screen shot 2016-06-01 at 12 46 10](https://cloud.githubusercontent.com/assets/7580884/15707274/22149ea0-27f8-11e6-822e-d16a3cc563d2.png)
- 
- 
+![screen shot 2016-06-01 at 12 55 23](https://cloud.githubusercontent.com/assets/7580884/15707524/7a74001c-27f9-11e6-812d-919593531cbf.png)
 
 
 
