@@ -3,6 +3,14 @@
 [File Store](File Store)
 
 
+### Extensions ###
+
+The main goal of our application is the extensibility. Under extensibility we mean the possibility to extend the data structure and interface without writing code. As RDF triple store stores the ontology and the data both in triples it is possible. The following document contains a small example for enabling extensible web applications.
+
+[Restriction Based Interface](Restriction Based Interface)
+
+
+
 ### Software Ontology ###
 
 VIVO offers a so called display ontology, that allows the users, developer to customise the page by means of RDF triples. It is really useful unfortunately it can be used only to task with a restricted complexity.
