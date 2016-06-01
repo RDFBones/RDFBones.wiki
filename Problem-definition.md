@@ -1,27 +1,10 @@
 On the skeletal inventory page, we have two types of case. The first where we add Single Bones and One where we add Coherent Bone regions.
 
+### Coherent Bone Regions ###
 
-The profile page should look like this : 
-
-
-We create two tabs and a content div : 
-
-![screen shot 2016-05-31 at 10 59 38](https://cloud.githubusercontent.com/assets/7580884/15669102/dabfbf8c-271e-11e6-98d1-994e62a09465.png)
+In the case of coherent bone regions if we want to add new bones to the database the interface has to be aware of the extensions defined through restrictions by the researcher.
 
 
-Specification : 
-
-* There has to be an initial selected tab - It could be the always the first one in the lists
-* The selected tab should be disabled
-* After selecting the other the currently showed tab has to fade out, and the new tab has to fade in
-
-
-### Tab content ###
-
-
-In the content we would like to display a list of data.
-
-Single bones
 
 ```SPARQL
           + "SELECT  DISTINCT ?boneOrgan ?label ?type ?description (COUNT(?boneSegment) AS ?boneSegmentCount)
@@ -139,3 +122,11 @@ where {
 ```
 
 [![](images/leftArrow.png)](Skeletal Inventory Specification)
+
+
+Used later on : 
+
+We create two tabs and a content div : 
+
+![screen shot 2016-05-31 at 10 59 38](https://cloud.githubusercontent.com/assets/7580884/15669102/dabfbf8c-271e-11e6-98d1-994e62a09465.png)
+
