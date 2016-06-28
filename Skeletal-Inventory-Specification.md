@@ -1,16 +1,8 @@
-Let us start the documentation of with the data structure that has to be created on the skeletal inventory page. 
+Collecting data regarding a skeletal inventory starts with the creation of the instance of the inventory. This instance will be the basis of each data operations, since the additional triples representing the bones in scope will be connected to this instance.
 
-Single bones : 
-
-![screen shot 2016-06-28 at 23 27 03](https://cloud.githubusercontent.com/assets/7580884/16432939/fc4f9bfc-3d87-11e6-814f-72fa7c4f0df1.png)
+More detailed explanation you can read in the following [link](https://github.com/RDFBones/RDFBones-O/wiki/Skeletal-inventories)
 
 
-Coherent bone regions : 
-
-![screen shot 2016-06-28 at 23 27 20](https://cloud.githubusercontent.com/assets/7580884/16432940/fe4199b0-3d87-11e6-9925-3a2ee854f223.png)
-
-
-[![](images/rightArrow.png)](Coherent Bone Region Types)
 
 ### Older Links ###
 
