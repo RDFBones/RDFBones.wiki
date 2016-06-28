@@ -10,7 +10,7 @@ Coherent bone regions :
 ![screen shot 2016-06-28 at 23 27 20](https://cloud.githubusercontent.com/assets/7580884/16432940/fe4199b0-3d87-11e6-9925-3a2ee854f223.png)
 
 
-[![](images/leftArrow.png)](Coherent Bone Region Types)
+[![](images/rightArrow.png)](Coherent Bone Region Types)
 
 ### Older Links ###
 
