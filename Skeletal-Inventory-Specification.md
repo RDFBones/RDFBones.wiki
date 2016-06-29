@@ -28,5 +28,4 @@ The second is the single bone regions where the bone organs are not connected to
 
 
 
-
 [![](images/leftArrow.png)](VIVO Extensions)
