@@ -6,7 +6,7 @@ Our interface will offer two possibility to upload bones to the interface. The f
 
 ![screen shot 2016-06-29 at 10 40 53](https://cloud.githubusercontent.com/assets/7580884/16446051/fb8aca3a-3de5-11e6-8f1f-ebf5bb0468a4.png)
 
-More detailed description about the interface and program logic, you can read [here](Coherent Bone Regions]
+More detailed description about the interface and program logic, you can read [here](Coherent Bone Regions)
 
 The second is the single bone regions where the bone organs are not connected to a specific bone division : 
 
