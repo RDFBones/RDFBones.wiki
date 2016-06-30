@@ -1,3 +1,5 @@
+### Ontological Background ###
+
 In the coherent bone region case, that most important task is to find which bone organs are the systemic parts of the selected bone division. This information is stored in the ontology by means of restrictions. A restriction is a set of triple, that can be queried just like any other data stored in triples. 
 
 Let us the the Neurocranium as an example. The following bone organs are the systemic parts of it : 
@@ -28,7 +30,7 @@ _Occipital Bone_    rdfs:label    [
 
 And so on..
 
-** Loading the custom entry form page **
+## Loading the custom entry form page ##
 
 The application follows the VIVO idea and lets the user add data through custom entry form. Just roughly explained, the server get the URI of the bone division class, and it has to query its systemic parts and show them on the interface.
 As we know the data structure of the restriction we can assemble the query : 
