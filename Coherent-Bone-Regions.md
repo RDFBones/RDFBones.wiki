@@ -30,6 +30,7 @@ _Occipital Bone_    rdfs:label    [
 
 As everything is stored in triples, we can write a query that returns the systemic parts of a particular bone division : 
 
+```SPARQL
 select ?boneOrgan
 where {
    ?boneOrgan rdfs:subClassOf  ?restriction .
