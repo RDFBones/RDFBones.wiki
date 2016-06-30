@@ -52,6 +52,9 @@ The general illustration of the structure :
 ![screen shot 2016-07-01 at 00 42 53](https://cloud.githubusercontent.com/assets/7580884/16506756/d4c1613a-3f24-11e6-9d40-b347a6dfd0a0.png)
 
 
+Implementation of the custom entry form for such bone divisions : [![](images/rightArrow.png)](Skeletal Inventory Specification)
+
+
 
 
 
