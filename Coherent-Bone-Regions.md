@@ -28,15 +28,7 @@ _Occipital Bone_    rdfs:label    [
 ]
 ```
 
-And so on..
-
-## Loading the custom entry form page ##
-
-The application follows the VIVO idea and lets the user add data through custom entry form. Just roughly explained, the server get the URI of the bone division class, and it has to query its systemic parts and show them on the interface.
-As we know the data structure of the restriction we can assemble the query : 
-
-
-```SPARQL
+As everything is stored in triples, we can write a query that returns the systemic parts of a particular bone division : 
 
 select ?boneOrgan
 where {
@@ -47,8 +39,19 @@ where {
 }
 ````
 
+This is the really basics of the generation of the custom entry forms of the different bone divisions. In the following part I go into a more details of the special cases.
 
-By the application desing we have to be aware, that the user do not necessarily know that the bone the left or the right one. Thus we have to offer to add i.e by the parietal bones that the  
+
+### Different types of custom entry forms ###
+
+I called the first group of bone division symmetric bone divisions. In this case there are three bone divisions to choose from. The left, the right and the general. 
+
+The general illustration of the structure : 
+
+![screen shot 2016-07-01 at 00 42 53](https://cloud.githubusercontent.com/assets/7580884/16506756/d4c1613a-3f24-11e6-9d40-b347a6dfd0a0.png)
+
+
+
 
 
 
