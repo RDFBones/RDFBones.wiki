@@ -58,12 +58,16 @@ The general illustration of the structure :
 Implementation of the custom entry form for such bone divisions  [![](images/rightArrow1.png)](Symmetric Bone Divisions)
 
 
+**Partly Symmetric Bone Divisions**
+
+In this case we have only one type of bone division (no left and right), but it contains such bone organs that could have left and right parts. We would like to offer the possibility, to add general bone organs of these types if the user do not know exactly if the bone organ left or right. 
+
+In the ontology these type of bones looks like this : 
+
+![screen shot 2016-07-01 at 10 56 28](https://cloud.githubusercontent.com/assets/7580884/16516829/966542e8-3f7a-11e6-9054-db76ddc46a9f.png)
 
 
-
-
-
-
+Implementation of the custom entry form for such bone divisions  [![](images/rightArrow1.png)](Party Symmetric Bone Divisions)
 
 
 
