@@ -80,10 +80,6 @@ In this case the bones are not divided by left and right, but by an other scheme
 Implementation of the custom entry form for such bone divisions  [![](images/rightArrow1.png)](Divided Symmetric Bone Divisions)
 
 
----
-[![](images/leftArrow.png)](Coherent Bone Regions)
-
-
 
 ---
 [![](images/leftArrow.png)](Skeletal Inventory Specification)
