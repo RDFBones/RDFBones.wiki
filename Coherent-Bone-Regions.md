@@ -45,6 +45,9 @@ This is the really basics of the generation of the custom entry forms of the dif
 
 ### Different types of custom entry forms ###
 
+
+**Symmetric bone divisions**
+
 I called the first group of bone division symmetric bone divisions. In this case there are three bone divisions to choose from. The left, the right and the general. 
 
 The general illustration of the structure : 
