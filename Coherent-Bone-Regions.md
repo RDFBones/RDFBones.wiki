@@ -10,12 +10,12 @@ Let us the the Neurocranium as an example. The following bone organs are the sys
 * Right parietal bone
 
 
-The definition of the restriction look as follows : 
+The definition of the restriction look as follows (simplified because I used the labels instead of the uris) : 
 
 ```N3
 _Frontal Bone_    rdfs:label    [
      a     owl:Restriction .
-     owl:someValuesFrom     _NeuroCranium_  .
+     owl:someValuesFrom     _Neurocranium_  .
      owl:onProperty         obo:systemic_part_of . 
 ]
 ```
@@ -23,7 +23,7 @@ _Frontal Bone_    rdfs:label    [
 ```N3
 _Occipital Bone_    rdfs:label    [
      a     owl:Restriction .
-     owl:someValuesFrom     _NeuroCranium_  .
+     owl:someValuesFrom     _Neurocranium_  .
      owl:onProperty         obo:systemic_part_of . 
 ]
 ```
@@ -33,10 +33,10 @@ As everything is stored in triples, we can write a query that returns the system
 ```SPARQL
 select ?boneOrgan
 where {
-   ?boneOrgan rdfs:subClassOf  ?restriction .
-   ?restriction   rdf:type     owl:Restriction .
-   ?restriction   owl:someValuesFrom    ?boneDivision .
-   ?restriction  owl:onProperty     obo:systemic_part_of .
+   ?boneOrgan     rdfs:subClassOf        ?restriction .
+   ?restriction   rdf:type               owl:Restriction .
+   ?restriction   owl:someValuesFrom     ?boneDivision .
+   ?restriction   owl:onProperty         obo:systemic_part_of .
 }
 ````
 
