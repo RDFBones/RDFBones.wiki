@@ -19,11 +19,11 @@ The second part introduces the structure of the chosen framework, the VIVO. VIVO
 
 [![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](Web applications and VIVO)
 
-### Our VIVO Extensions ###
+### New Features in VIVO ###
 
 The following section collects the documentation of the already implemented features in VIVO, as well as the discussion of the different design considerations of future tasks.
 
-[![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](VIVO Extensions)
+[![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](New Features in VIVO)
 
 
 

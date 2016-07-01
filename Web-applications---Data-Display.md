@@ -24,4 +24,5 @@ The second article is extension of the first, by giving a little more details to
 
 * [Profile Page Loading](Profile Page Loading)
 
-[![left-arrow](https://cloud.githubusercontent.com/assets/7580884/15472888/8fb0d494-20fd-11e6-964e-21291ca0e15a.png)](Web applications and VIVO)
+---
+[![](images/leftArrow.png)](Web applications and VIVO)

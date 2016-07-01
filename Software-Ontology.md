@@ -40,4 +40,6 @@ The master thesis incorporates the design of a large web application library for
 
 [New approach (not complete)](New Software Ontology Approach)
 
-**[Back to home](Home)**
+---
+
+[![](images/leftArrow.png)](VIVO Extensions)

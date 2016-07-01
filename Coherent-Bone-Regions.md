@@ -1,0 +1,73 @@
+### Ontological Background ###
+
+In the coherent bone region case, that most important task is to find which bone organs are the systemic parts of the selected bone division. This information is stored in the ontology by means of restrictions. A restriction is a set of triple, that can be queried just like any other data stored in triples. 
+
+Let us the the Neurocranium as an example. The following bone organs are the systemic parts of it : 
+
+* Frontal bone
+* Occipital bone
+* Left parietal bone
+* Right parietal bone
+
+
+The definition of the restriction look as follows : 
+
+```N3
+_Frontal Bone_    rdfs:label    [
+     a     owl:Restriction .
+     owl:someValuesFrom     _NeuroCranium_  .
+     owl:onProperty         obo:systemic_part_of . 
+]
+```
+
+```N3
+_Occipital Bone_    rdfs:label    [
+     a     owl:Restriction .
+     owl:someValuesFrom     _NeuroCranium_  .
+     owl:onProperty         obo:systemic_part_of . 
+]
+```
+
+As everything is stored in triples, we can write a query that returns the systemic parts of a particular bone division : 
+
+```SPARQL
+select ?boneOrgan
+where {
+   ?boneOrgan rdfs:subClassOf  ?restriction .
+   ?restriction   rdf:type     owl:Restriction .
+   ?restriction   owl:someValuesFrom    ?boneDivision .
+   ?restriction  owl:onProperty     obo:systemic_part_of .
+}
+````
+
+This is the really basics of the generation of the custom entry forms of the different bone divisions. In the following part I go into a more details of the special cases.
+
+
+### Different types of custom entry forms ###
+
+I called the first group of bone division symmetric bone divisions. In this case there are three bone divisions to choose from. The left, the right and the general. 
+
+The general illustration of the structure : 
+
+![screen shot 2016-07-01 at 00 42 53](https://cloud.githubusercontent.com/assets/7580884/16506756/d4c1613a-3f24-11e6-9d40-b347a6dfd0a0.png)
+
+
+Implementation of the custom entry form for such bone divisions  [![](images/rightArrow.png)](Symmetric Bone Divisions)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+[![](images/leftArrow.png)](Skeletal Inventory Specification)

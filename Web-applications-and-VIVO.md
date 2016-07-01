@@ -19,11 +19,15 @@ The previous article explained an ontologically a really simple case. However mo
 
 ### Data Input ###
 
-Default Entry Form
+The following article introduces the fundamentals of data input in web application. I will discuss the HTML and Java background of the process.
 
-Custom Entry Form - Extension possibilities
+[Generally about input forms](Generally about input forms)
 
-The problem if we can add new or just create an existing
+In this section I would like to discuss how the can we add new data to VIVO. The structure is the same as in the Data Display section, at first first I discuss the default and then the custom version.
 
+[Default Entry Form](Default Entry Form)
 
-[![left-arrow](https://cloud.githubusercontent.com/assets/7580884/15472888/8fb0d494-20fd-11e6-964e-21291ca0e15a.png)](Home)
+[Custom Entry Form](Custom Entry Form)
+
+---
+[![](images/leftArrow.png)](Home)
