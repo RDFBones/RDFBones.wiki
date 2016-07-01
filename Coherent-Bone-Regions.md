@@ -70,7 +70,14 @@ In the ontology these type of bones looks like this :
 Implementation of the custom entry form for such bone divisions  [![](images/rightArrow1.png)](Party Symmetric Bone Divisions)
 
 
+**Divided Bone Divisions **
 
+In this case the bones are not divided by left and right, but by an other scheme. The ontology generally looks like this : 
+
+![screen shot 2016-07-01 at 11 16 38](https://cloud.githubusercontent.com/assets/7580884/16517370/4d8f939a-3f7d-11e6-8250-d998992259c3.png)
+
+
+Implementation of the custom entry form for such bone divisions  [![](images/rightArrow1.png)](Divided Symmetric Bone Divisions)
 
 
 
