@@ -9,5 +9,15 @@ So the interface has to allow to add the Frontal and Occipital bone organs direc
 ![screen shot 2016-07-01 at 11 05 27](https://cloud.githubusercontent.com/assets/7580884/16517054/bf553a90-3f7b-11e6-9637-858fb5466776.png)
 
 
+Moreover the interface allows us to add multiple Parietal Bones but, but not more then two. The following screenshot comes after the add click that aimed to add the third Parietal Bone : 
+
+
+![screen shot 2016-07-01 at 11 07 32](https://cloud.githubusercontent.com/assets/7580884/16517151/3ea69f3c-3f7c-11e6-863d-bba31402a128.png)
+
+And of course we are not allowed to add two from the same type : 
+
+![screen shot 2016-07-01 at 11 09 50](https://cloud.githubusercontent.com/assets/7580884/16517166/585119bc-3f7c-11e6-9c47-059704c4771e.png)
+
+
 
 
