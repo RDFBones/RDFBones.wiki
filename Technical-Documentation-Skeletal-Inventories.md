@@ -27,22 +27,21 @@ FMA:52734    rdfs:subClassOf [
     owl:hasValueFrom   FMA:53672 . ]
 ```
 
-The advantage of the triple based definition is that we are able to build the web application dynamic, so that the interface elements were generated based on the results of queries on the ontology. In the following section I will discuss how do we add skeletal elements to the skeletal inventories
+The advantage of the triple based definition is that anatomical model can obtained through SPARQL queries. So ware able to build the web application dynamic, so that the interface elements were generated based on the results of queries on the ontology. In the following section I will discuss how do we add skeletal elements to the skeletal inventories
 
 
 ### Adding skeletal elements to skeletal inventories ###
 
-In our application we provide the user to add _Single Bones_, _Coherent Skeletal Regions_ and _Skeletal Subdivision_. In the following parts I discuss briefly the triples generated during this cases.
+In our application we provide the user the possibility to add _Single Bones_, _Coherent Skeletal Regions_ and _Skeletal Subdivision_. In the following parts I discuss briefly the triples generated during this cases.
 
 * Single Bones *
 
-The simples case is when the user adds individual bones as the subject of the investigation. In this case the restrictions on the systemic_part_of and _regional_part_of do not play any role, because we do not create any instance of any skeletal subdivision.
+The simplest case is when the user adds individual bones as the subject of the investigation. In this case the restrictions on the systemic_part_of and _regional_part_of do not play any role, because we do not create any instance of any skeletal subdivision.
 
 Let us see what roughly how the process works. Please disregard for now how the interface were generated. In this case the user makes two decision : 
 
 * Which _Bone Organ_ has to be added to inventory
 * Is the selected _Bone Organ_ complete or partly present 
-
 
 ![screen shot 2016-07-11 at 14 32 28](https://cloud.githubusercontent.com/assets/7580884/16730668/8385d578-4774-11e6-8b7f-17fa4db9ce77.png)
 
@@ -52,18 +51,16 @@ So in case adding more bone organs to the skeletal inventory the created data st
 
 ![screen shot 2016-06-29 at 00 02 42](https://cloud.githubusercontent.com/assets/7580884/16433896/df1632ee-3d8c-11e6-9de6-8367e9e36b50.png)
 
-
 **Coherent Skeletal Regions**
 
-In this case the restrictions has to be considered. The main difference that originally a skeletal subdivision is selected, then the user has choose at least one bone organ. Therefore the sent data structure contains a list (depicted with blue), from which server generates the appropriate instances : 
+In this case the restrictions has to be considered. The main difference that originally a skeletal subdivision is selected, then the user has choose at least one bone organ with the particular completeness state. Therefore the sent data structure contains a list (depicted with blue), from which server generates the appropriate instances : 
 
 ![screen shot 2016-07-11 at 16 20 47](https://cloud.githubusercontent.com/assets/7580884/16733839/773b0a40-4783-11e6-84d6-abb731726414.png)
 
 
 **Skeletal Subdivisions**
 
-This case is really similar to the previous. The only difference that we add an additional skeletal division instance, whose systemic parts will be the selected skeletal divisions, with the bone organs. So the data object coming from client 
-contains two lists : 
+This case is really similar to the previous. The only difference that we add an additional skeletal division instance, whose systemic parts will be the selected skeletal divisions, bone organ systemic part. So the data object coming from client contains two lists : 
 
 ![screen shot 2016-07-11 at 16 34 55](https://cloud.githubusercontent.com/assets/7580884/16734330/6b19a51c-4785-11e6-88f7-4343a68c8567.png)
 
@@ -71,4 +68,6 @@ contains two lists :
 And accordingly the created data structure : 
 
 ![screen shot 2016-07-11 at 16 35 41](https://cloud.githubusercontent.com/assets/7580884/16734348/86f25f40-4785-11e6-9a3b-c38981f109a4.png)
+
+
 
