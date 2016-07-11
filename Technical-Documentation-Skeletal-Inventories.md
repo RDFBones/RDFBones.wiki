@@ -6,7 +6,7 @@ At the beginning I would like to introduce the basic structure of FMA ontology t
 
 ![screen shot 2016-07-11 at 15 11 11](https://cloud.githubusercontent.com/assets/7580884/16731695/bfc1952c-4779-11e6-90a1-e0375670fd4d.png)
 
-Each of these classes are the subclasses of the FMA:5018 class. More detailed description of the anatomical model you can read [here](Anatomical model).
+Each of these classes are the subclasses of the FMA:5018 class. More detailed description of the anatomical model you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Anatomical model).
 
 
 
