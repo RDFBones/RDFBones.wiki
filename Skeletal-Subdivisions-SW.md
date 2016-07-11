@@ -1,4 +1,10 @@
-**PageUri**   : skeletalSubdivision 
+**PageUri**   
+* skeletalSubdivision 
+
+**Pages**
+
+* skeletalInventory ProfilePage
+* skeletalSubDivision Profile Page
 
 
 **Input Parameters** 
@@ -12,16 +18,11 @@ They are coming only from the profile page edit button.
 * existingLabel - existing skeletal subdivision label
 
 
-[**Data Operations**](https://github.com/RDFBones/RDFBones/blob/skeletalInventory/productMods/js/customConfigData/CEF/skeletalSubdivision/dataOperationConfig.js)
+**Data Operations**
+* [dataOperationConfig.js](https://github.com/RDFBones/RDFBones/blob/skeletalInventory/productMods/js/customConfigData/CEF/skeletalSubdivision/dataOperationConfig.js)
 
 
-*** Example DataSett
-
-```JS
-
-
-
-
+** PageDataLoader ***
 
 ----
 [![](images/leftArrow.png)](Technical Documentation Skeletal Inventories)
