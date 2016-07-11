@@ -47,10 +47,6 @@ Let us see what roughly how the process works. Please disregard for now how the 
 
 [Explanation for the triple graph](RDF Triple Operation Legend)
 
-So in case adding more bone organs to the skeletal inventory the created data structure looks like this : 
-
-![screen shot 2016-06-29 at 00 02 42](https://cloud.githubusercontent.com/assets/7580884/16433896/df1632ee-3d8c-11e6-9de6-8367e9e36b50.png)
-
 **Coherent Skeletal Regions**
 
 In this case the restrictions has to be considered. The main difference that originally a skeletal subdivision is selected, then the user has choose at least one bone organ with the particular completeness state. Therefore the sent data structure contains a list (depicted with blue), from which server generates the appropriate instances : 
