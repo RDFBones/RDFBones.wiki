@@ -28,8 +28,8 @@ Building a web application is a complex task, because principally two different 
 
 The documentation is divided into two parts. The first part is the technical documentation that discusses the underlying ontology and briefly the main elements of the code. In turn the second part acts as user guide, thus provides a detailed description how to use interface.
 
-[Technical Documentation](Technical Documentation Skeletal Inventories)
-[User Guide](User Guide Skeletal Inventories)
+* [Technical Documentation](Technical Documentation Skeletal Inventories)
+* [User Guide](User Guide Skeletal Inventories)
 
 [![](images/rightArrow.png)](Skeletal Inventory Specification)
  
