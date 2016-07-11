@@ -67,7 +67,6 @@ And accordingly the created data structure :
 
 Software implements Skeletal Subdivision [![](images/rightArrow.png)](Skeletal Subdivisions SW)
 
-[![](images/leftArrow.png)](Technical Documentation Skeletal Inventories)
 
 ---
 
