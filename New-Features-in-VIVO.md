@@ -18,10 +18,19 @@ VIVO offers a so called display ontology, that allows the users, developer to cu
 
 VIVO offers a so called display ontology, that allows the users, developer to customise the page by means of RDF triples. The idea is that a lot of page in VIVO is not loaded solely based on Java classes and template files, but as well based on RDF data. This is done by querying the display dataset at each page, in order to get to know how exactly the page has to be loaded. However the current display ontology of VIVO is quite limited and thus it is not possible to model the majority of our problems. So one of our main challenges is to extend this software ontology so that more complex pages can be developed without coding. In the following document the approach is explained through examples.
 
+
+### General Libraries for Semantic Web Based Application ###
+
+Building a web application is a complex task, because principally two different software has to be developed, whose communication has to be solved. 
+
+
 ### Skeletal Inventory ###
 
-The first real developed anthropology related task is related to the skeletal inventory. In the following section the underlying ontology, as well the interface challenges are discussed.
- 
+The documentation is divided into two parts. The first part is the technical documentation that discusses the underlying ontology and briefly the main elements of the code. In turn the second part acts as user guide, thus provides a detailed description how to use interface.
+
+[Technical Documentation](Technical Documentation Skeletal Inventories)
+[User Guide](User Guide Skeletal Inventories)
+
 [![](images/rightArrow.png)](Skeletal Inventory Specification)
  
 ---
