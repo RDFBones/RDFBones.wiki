@@ -12,9 +12,9 @@ They are coming only from the profile page edit button.
 * existingLabel - existing skeletal subdivision label
 
 
-(**Data Operations**)[https://github.com/RDFBones/RDFBones/blob/skeletalInventory/productMods/js/customConfigData/CEF/skeletalSubdivision/dataOperationConfig.js]
+[**Data Operations**](https://github.com/RDFBones/RDFBones/blob/skeletalInventory/productMods/js/customConfigData/CEF/skeletalSubdivision/dataOperationConfig.js)
 
-(L
+
 *** Example DataSett
 
 ```JS
