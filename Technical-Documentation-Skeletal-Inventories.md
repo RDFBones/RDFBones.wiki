@@ -2,22 +2,21 @@ About the ontological background of the skeletal inventories you can read [here]
 
 ### FMA Basics ###
 
-At the beginning I would like to introduce the basic structure of FMA ontology that model the human skeleton. One of the most important elements of the FMA ontology for us are the classes for the bone organs.
+At the beginning I would like to introduce the basic structure of FMA ontology for human skeleton. One of the most important elements of the FMA ontology are the _Bone Organ_
 
 ![screen shot 2016-07-11 at 15 11 11](https://cloud.githubusercontent.com/assets/7580884/16731695/bfc1952c-4779-11e6-90a1-e0375670fd4d.png)
 
 More detailed description of the anatomical model you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Anatomical model).
 
-So each distinct bone of the human can be found in the subclass tree of the FMA:5038 'Bone Organ'. Moreover FMA contains not only the individual bone organs, but the different subdivisions of the skeleton. The subdivisions are stored as well 
-in subclass tree : 
+So each distinct bone of the human skeleton can be found in the subclass tree of the FMA:5038 'Bone Organ'. Moreover FMA contains not only the individual bone organs, but the different subdivisions of the skeleton. The subdivisions are stored as well in a subclass tree : 
 
 ![screen shot 2016-07-11 at 15 36 40](https://cloud.githubusercontent.com/assets/7580884/16732405/48921662-477d-11e6-84fa-559c7aefd54c.png)
 
 ### Restrictions ####
 
-In this sections I will discuss how FMA stores which bone organ belongs to which subdivision. So if we would like to store not only a bone organ, but a whole bone divisions and with the existing bone divisions, the application has to be aware of the anatomical model, so that the user cannot create inconsistent dataset. For this purpose the ontology defines so-called restrictions. Restriction is set of triples that restricts the way how we can connect different instances.
+In this section I will discuss how FMA stores which bone organ belongs to which skeletal division. So if we would like to store not only a bone organ, but a whole bone divisions and with the existing bone divisions, the application has to be aware of the anatomical model, in order to create only consistent dataset. For this purpose the ontology contains so-called restrictions. Restriction is set of triples that tells us the way how we can connect different instances.
 
-Let us see an example with the bone organ _Frontal Bone_ (FMA:52734) and the bone division _Neurocranium_ (FMA:53672) . FMA expresses the relationship between the bone organs and bone divisions with the _obo:systemic_part_of_, and _obo:regional_part_of_ predicates. So the task is define the _Frontal Bone_ (FMA:52734) can be connected with the _obo:systemic_part_of_ predicate to only _Neurocranium_ bone division instances. 
+Let us see an example with the bone organ _Frontal Bone_ (FMA:52734) and the skeletal subdivision _Neurocranium_ (FMA:53672) . FMA expresses the relationship between the bone organs and bone divisions with the _obo:systemic_part_of_, and _obo:regional_part_of_ predicates. So the task is define the _Frontal Bone_ (FMA:52734) can be connected with the _obo:systemic_part_of_ predicate to only _Neurocranium_ bone division instances. 
 
 This is done in the following way : 
 
@@ -28,7 +27,7 @@ FMA:52734    rdfs:subClassOf [
     owl:hasValueFrom   FMA:53672 . ]
 ```
 
-The advantage of the definition is that we are able to build the web application dynamic, so that the interface elements were generated based on the results of queries on the ontology. In the following section I will discuss how do we add skeletal elements to the skeletal inventories
+The advantage of the triple based definition is that we are able to build the web application dynamic, so that the interface elements were generated based on the results of queries on the ontology. In the following section I will discuss how do we add skeletal elements to the skeletal inventories
 
 
 ### Adding skeletal elements to skeletal inventories ###
@@ -54,16 +53,14 @@ So in case adding more bone organs to the skeletal inventory the created data st
 ![screen shot 2016-06-29 at 00 02 42](https://cloud.githubusercontent.com/assets/7580884/16433896/df1632ee-3d8c-11e6-9de6-8367e9e36b50.png)
 
 
-*** Coherent Skeletal Regions ***
+**Coherent Skeletal Regions**
 
 In this case the restrictions has to be considered. The main difference that originally a skeletal subdivision is selected, then the user has choose at least one bone organ. Therefore the sent data structure contains a list (depicted with blue), from which server generates the appropriate instances : 
 
 ![screen shot 2016-07-11 at 16 20 47](https://cloud.githubusercontent.com/assets/7580884/16733839/773b0a40-4783-11e6-84d6-abb731726414.png)
 
 
-
-
-*** Skeletal Subdivisions ***
+**Skeletal Subdivisions**
 
 This case is really similar to the previous. The only difference that we add an additional skeletal division instance, whose systemic parts will be the selected skeletal divisions, with the bone organs. So the data object coming from client 
 contains two lists : 
