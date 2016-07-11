@@ -8,7 +8,7 @@ At the beginning I would like to introduce the basic structure of FMA ontology f
 
 More detailed description of the anatomical model you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Anatomical model).
 
-So each distinct bone of the human skeleton can be found in the subclass tree of the FMA:5038 'Bone Organ'. Moreover FMA contains not only the individual bone organs, but the different subdivisions of the skeleton. The subdivisions are stored as well in a subclass tree : 
+Moreover FMA contains not only the individual bone organs, but the different subdivisions of the skeleton. The subdivisions are stored as well in a subclass tree : 
 
 ![screen shot 2016-07-11 at 15 36 40](https://cloud.githubusercontent.com/assets/7580884/16732405/48921662-477d-11e6-84fa-559c7aefd54c.png)
 
