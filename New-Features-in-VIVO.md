@@ -21,7 +21,12 @@ VIVO offers a so called display ontology, that allows the users, developer to cu
 
 ### General Libraries for Semantic Web Based Application ###
 
-Building a web application is a complex task, because principally two different software has to be developed, whose communication has to be solved. 
+Building a web application is a complex tedious task. Therefore the developers are always aiming to build libraries that make the development more clearer and faster. By the programming of the web application there are two main tasks. Firstly is to display the existing data, by converting the queried raw data into web pages, secondly is convert the user interactions with the interface into the appropriate data operations, such as adding, modifying and deleting triples.
+
+So the two main group of the documentation : 
+
+* [Data Display](Data Display)
+* [Data Input](Data Input)
 
 
 ### Skeletal Inventory ###
