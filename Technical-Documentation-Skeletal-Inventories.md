@@ -2,7 +2,7 @@ About the ontological background of the skeletal inventories you can read [here]
 
 ### FMA Basics ###
 
-At the beginning I would like to introduce the basic structure of FMA ontology for human skeleton. One of the most important elements of the FMA ontology are the _Bone Organ_
+At the beginning I would like to introduce the basic structure of FMA ontology for human skeleton. One of the most important elements of the FMA ontology are the _Bone Organs_. All individual bone can be found as the subclass of the class "Bone Organ" (FMA:5018).
 
 ![screen shot 2016-07-11 at 15 11 11](https://cloud.githubusercontent.com/assets/7580884/16731695/bfc1952c-4779-11e6-90a1-e0375670fd4d.png)
 
