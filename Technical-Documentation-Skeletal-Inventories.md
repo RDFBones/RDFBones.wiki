@@ -34,7 +34,7 @@ The advantage of the triple based definition is that anatomical model can obtain
 
 In our application we provide the user the possibility to add _Single Bones_, _Coherent Skeletal Regions_ and _Skeletal Subdivision_. In the following parts I discuss briefly the triples generated during this cases.
 
-* Single Bones *
+**Single Bones**
 
 The simplest case is when the user adds individual bones as the subject of the investigation. In this case the restrictions on the systemic_part_of and _regional_part_of do not play any role, because we do not create any instance of any skeletal subdivision.
 
