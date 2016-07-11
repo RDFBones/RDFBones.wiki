@@ -66,4 +66,7 @@ And accordingly the created data structure :
 ![screen shot 2016-07-11 at 16 35 41](https://cloud.githubusercontent.com/assets/7580884/16734348/86f25f40-4785-11e6-9a3b-c38981f109a4.png)
 
 
+---
+
+[![](images/leftArrow.png)](New Features in VIVO)
 
