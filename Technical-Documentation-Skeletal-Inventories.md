@@ -1,12 +1,41 @@
 About the ontological background of the skeletal inventories you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Skeletal-inventories). 
 
-
+### FMA Basics ###
 
 At the beginning I would like to introduce the basic structure of FMA ontology that model the human skeleton. One of the most important elements of the FMA ontology for us are the classes for the bone organs.
 
 ![screen shot 2016-07-11 at 15 11 11](https://cloud.githubusercontent.com/assets/7580884/16731695/bfc1952c-4779-11e6-90a1-e0375670fd4d.png)
 
-Each of these classes are the subclasses of the FMA:5018 class. More detailed description of the anatomical model you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Anatomical model).
+More detailed description of the anatomical model you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Anatomical model).
+
+So each distinct bone of the human can be found in the subclass tree of the FMA:5038 'Bone Organ'. Moreover FMA contains not only the individual bone organs, but the different subdivisions of the skeleton. The subdivisions are stored as well 
+in subclass tree : 
+
+![screen shot 2016-07-11 at 15 36 40](https://cloud.githubusercontent.com/assets/7580884/16732405/48921662-477d-11e6-84fa-559c7aefd54c.png)
+
+
+### Restriction ####
+
+
+In this sections I will discuss how FMA stores which bone organ belongs to which subdivision. So if we would like to store not only a bone organ, but a whole bone divisions and with the existing bone divisions, the application has to be aware of the anatomical model, so that the user cannot create inconsistent dataset. For this purpose the ontology defines so-called restrictions. Restriction is set of triples that restricts the way how we can connect different instances.
+
+
+Let us see an example with the bone organ _Frontal Bone_ (FMA:52734) and the bone division _Neurocranium_ (FMA:53672) . FMA expresses the relationship between the bone organs and bone divisions with the _obo:systemic_part_of_, and _obo:regional_part_of_ predicates. So the task is define the _Frontal Bone_ (FMA:52734) can be connected with the _obo:systemic_part_of_ predicate to only _Neurocranium_( bone division instances. 
+
+This is done in the following way : 
+
+```N3
+FMA:52734    rdfs:subClassOf [
+    rdf:type    owl:Restriction .
+    owl:onProperty   obo:systemic_parts_of .
+    owl:hasValueFrom  FMA:53672 . ]
+```
+
+
+
+
+
+
 
 
 
