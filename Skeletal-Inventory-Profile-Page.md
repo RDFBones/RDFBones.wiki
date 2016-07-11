@@ -1,11 +1,8 @@
 
 * Tabs 
- * []
-
-
-
----
-[![](images/leftArrow.png)](Skeletal Inventory Profile Page)
+ * [Skeletal SubDivision Tab](Skeletal Subdivision Tab)
+ * [Coherent Skeletal Division Tab](Coherent Skeletal Division Tab)
+ * [Bone Organ Tab](Bone Organ Tab)
 
 
 ---
