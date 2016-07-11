@@ -13,7 +13,7 @@ in subclass tree :
 
 ![screen shot 2016-07-11 at 15 36 40](https://cloud.githubusercontent.com/assets/7580884/16732405/48921662-477d-11e6-84fa-559c7aefd54c.png)
 
-### Restriction ####
+### Restrictions ####
 
 In this sections I will discuss how FMA stores which bone organ belongs to which subdivision. So if we would like to store not only a bone organ, but a whole bone divisions and with the existing bone divisions, the application has to be aware of the anatomical model, so that the user cannot create inconsistent dataset. For this purpose the ontology defines so-called restrictions. Restriction is set of triples that restricts the way how we can connect different instances.
 
