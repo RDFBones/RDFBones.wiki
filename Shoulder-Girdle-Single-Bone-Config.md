@@ -1,7 +1,7 @@
-Inputclass : Skeleton of pectoral girdle (FMA:24141)
 
 
 **PageUri** : shoulderGirdleSingleBonesCEF
+
 **SubPageOf** : SingleBonesCEF
 
 ```JS
