@@ -4,6 +4,19 @@ This is simple and always same. We do not care about existing bone organs. We ca
 This is the assembly of multiple custom entry forms, so we send JSON Object to the server. 
 Let see the different cases : 
 
+
+### The discussion of the configuration of the different skeletal regions ###
+
+* [Vertebral Column](Vertebral Column Single Bone Config)
+* [Skull Limb](Skull Limb Single Bone Config)
+* [Upper Limb](Upper Limb Single Bone Config)
+* [Lower Limb](Lower Limb Single Bone Config)
+* [Thoracic Bones](Thoracic Bones Single Bone Config)
+* [Pelvic Girdle](Pelvic Girdle Single Bone Config)
+* [Shoulder Girdle](Shoulder Girdle Single Bone Config)
+
+
+
 ### Vertebral Column ###
 
 **InputClass** : FMA:9914
