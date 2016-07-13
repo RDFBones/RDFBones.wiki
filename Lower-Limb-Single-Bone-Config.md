@@ -28,13 +28,5 @@ pageData.elements = [
 ]
 ```
 
-
-
-
-
-
----
-[![](images/leftArrow.png)](Bone Organ CEF)
-
 ---
 [![](images/leftArrow.png)](Bone Organ CEF)
