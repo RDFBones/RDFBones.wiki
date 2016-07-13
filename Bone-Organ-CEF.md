@@ -36,7 +36,6 @@ For : **Metacarpal bone (FMA:9612)**,**Tarsal Bone (FMA:24491)**, **Metatarsal b
 
 For : _Phalanx of finger (FMA:23914)_, _Phalanx of toe (FMA:24493)_, _Carpal Bone_, _Humerus_, _Femur_, _Tibia_, _Patella_, _Fibula_,
 
-
 **Secondary Subclass List**
 
 * Adds its label to the title 
@@ -44,16 +43,23 @@ For : _Phalanx of finger (FMA:23914)_, _Phalanx of toe (FMA:24493)_, _Carpal Bon
 
 For : **Forearm**, 
 
-__3ary SubclassList__
+**3ary SubclassList**
 
 * Create a list of the subclasses incorpored itself
 
 
 
-### Classes with systemic part relations ###
+**PartlySymmetric**
 
+* Adds itself as title 
+* Add for each systemicPart PartlySymmetric 1 
 
+**PartlySymmetric 1**
+* Adds itself as title 
+* Add for each systemicPart PartlySymmetric 2
 
+**Partly Symmetric 2** 
+* List if the object has subclass, otherwise simple adder
 
 
 ---
