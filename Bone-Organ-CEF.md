@@ -8,7 +8,7 @@ Let see the different cases :
 ### The discussion of the configuration of the different skeletal regions ###
 
 * [Vertebral Column](Vertebral Column Single Bone Config)
-* [Skull](Skull Limb Single Bone Config)
+* [Skull](Skull Single Bone Config)
 * [Upper Limb](Upper Limb Single Bone Config)
 * [Lower Limb](Lower Limb Single Bone Config)
 * [Thoracic Bones](Thoracic Bones Single Bone Config)
