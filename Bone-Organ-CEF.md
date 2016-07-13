@@ -25,8 +25,6 @@ Let see the different cases :
 * Add one single adder element with the label, uri
 * Add 3ary subclass list for all subclasses
 
-For : **Metacarpal bone (FMA:9612)**,**Tarsal Bone (FMA:24491)**, **Metatarsal bone (FMA:24492)**,
-
 **Primary Subclass List**
 
 * Adds its label to the title
@@ -40,12 +38,10 @@ For : _Phalanx of finger (FMA:23914)_, _Phalanx of toe (FMA:24493)_, _Carpal Bon
 * Call 3ary classList of its subclasses
 
 **3ary SubclassList**
-* Create a list of the subclasses incorpored itself
-
+* Create a list of the subclasses incorporated itself
 
 
 **PartlySymmetric**
-
 * Adds itself as title 
 * Add for each systemicPart PartlySymmetric 1 
 
