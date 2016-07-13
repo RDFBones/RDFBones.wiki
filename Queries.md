@@ -14,6 +14,15 @@ where {
 ```
 
 
+**Name** : leafSubClasses
+```SPARQL
+select DISTINCT ?subClass ?label 
+where {
+    ?subClass rdfs:subClassOf   ?inputClass .
+    ?subClass rdfs:label        ?label .
+    FILTER NOT EXISTS { ?subClass1 rdfs:subClassOf   ?subClass }.
+}
+```
 ---
 [![](images/leftArrow.png)](Data Display)
 
