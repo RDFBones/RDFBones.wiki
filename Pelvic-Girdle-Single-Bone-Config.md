@@ -15,7 +15,7 @@
    uri : "http://purl.obolibrary.org/obo/FMA_12527",
    dataOperation : "subClass2,
    type : "default",
-}
+}]
  
 ```
 
