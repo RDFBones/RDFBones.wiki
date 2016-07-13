@@ -9,7 +9,7 @@
 * Custom Entry Forms 
  * [Skeletal SubDivision CEF](Skeletal SubDivision CEF)
  * [Coherent Skeletal Division CEF](Coherent Skeletal Division CEF)
- * [Bone Organ Profile Page](Bone Organ Profile Page)
+ * [Bone Organ Profile Page](Bone Organ CEF)
 
 
 ---
