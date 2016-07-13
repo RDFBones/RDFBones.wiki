@@ -5,18 +5,22 @@ _SubpageOf_ : singleBoneCef
 pageData.elements = [
        { //Humerus 
            uri : "http://purl.obolibrary.org/obo/FMA_23463",
+           dataOperation : "subClass",
            type : "primary",
        }, { //Forearm
            uri : "http://purl.obolibrary.org/obo/FMA_23466",
-           type : "secondary",
+           dataOperation : "constitutionalSubclass",
+           type : "primary",
        }, { //Carpal Bone  
            uri : "http://purl.obolibrary.org/obo/FMA_23889",
+           dataOperation : "subClass3",
            type : "primary",
        }, { //Metacarpal Bone 
            uri : "http://purl.obolibrary.org/obo/FMA_9612",
-           type : "default",
+           type : "subClass2",
        }, { //Phalanx of finger
            uri : "http://purl.obolibrary.org/obo/FMA_23914",
+           type : "subClass3",
            type : "primary",
        }
 ]
