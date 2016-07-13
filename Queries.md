@@ -1,0 +1,16 @@
+
+When the first level subclasses has only one level subclasses more, then we can query the it : 
+
+```SPARQL
+select ?subClass ?label 
+where {
+    ?subClass rdfs:subClassOf   ?inputClass .
+    ?subClass rdfs:label        ?label .
+    ?subClass1 rdfs:subClassOf   ?subClass .
+} 
+```
+
+
+---
+[![](images/leftArrow.png)](Data Display)
+
