@@ -51,25 +51,25 @@ Two type : On that
 **Multiple level subclass list**
 
 
-_Default SubClass List_
+**Default SubClass List**
  
 * Adds the label as title
 * Add one single adder element with the label, uri
 * Add 3ary subclass list for all subclasses
 
-For : **Metacarpal bone**,
+For : **Metacarpal bone (FMA:9612)**,**Tarsal Bone (FMA:24491)**, **Metatarsal bone (FMA:24492)**,
 
 
-_Primary Subclass List_
+**Primary Subclass List**
 
 * Adds its label to the title
 * Creates a list from the direct subclasses, incorporated itself 
 * If the its subclass has subclass then appends a secondary list of
 
-For : **Phalanx of finger**, **Carpal Bone**, **Humerus**,
+For : **Phalanx of finger (FMA:23914)**, **Phalanx of toe (FMA:24493)**, **Carpal Bone**, **Humerus**, **Femur**, **Tibia**, **Patella**, **Fibula**,
 
 
-__Secondary Subclass List__
+**Secondary Subclass List**
 
 * Adds its label to the title 
 * Call 3ary classList of its subclasses
@@ -81,7 +81,12 @@ __3ary SubclassList__
 * Create a list of the subclasses incorpored itself
 
 
-### 
+
+### Classes with systemic part relations ###
+
+
+
+
 
 ---
 [![](images/leftArrow.png)](Skeletal Inventory Pages)
