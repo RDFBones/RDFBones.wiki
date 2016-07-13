@@ -1,5 +1,5 @@
-**PageUri** : shoulderGirdleSingleBonesCEF
-**SubPageOf** : SingleBonesCEF
+_PageUri_ : lowerLimbBoneConfig
+_SubpageOf_ : singleBoneCef
 
 ```JS
 pageData.elements = [
