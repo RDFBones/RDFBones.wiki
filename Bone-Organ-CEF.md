@@ -6,6 +6,8 @@ Let see the different cases :
 
 ### Vertebral Column ###
 
+**InputClass** : FMA:9914
+
 Least but one subclasses
 ```SPARQL
 select ?subClass ?label 
@@ -47,12 +49,14 @@ object, that is programmed so that it uses _pageData.inputClasses_ variable.
 ```JS
 pageData.pageElements = [ {
 	type : sw.customPage,
-	pageLoader : _SingleBoneCustomEntryForm_,
+	pageLoader : SingleBoneCustomEntryForm,
 } ]
 ````
 
 
 ### Skull ###
+
+**InputClass*  : FMA:46565
 
 And we have as hard coded dataset the symmetric bones of Neurocranium and Viscerocranium.
 
@@ -115,6 +119,12 @@ dataInit = [{
 ```
 
 
+```JS
+pageData.pageElements = [ {
+	type : sw.customPage,
+	pageLoader : PartlySymmetricSingleBones,
+} ]
+````
 
 
 
