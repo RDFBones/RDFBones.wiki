@@ -13,8 +13,10 @@ We get the same data operation as we got in case of the Skeletal Subdivision pag
 
 ```JS
 pageData.pageElements = [ {
-	type : sw.customPage,
-	pageLoader : PartlySymmetricSingleBones,
+      //Skull 	 
+      uri : "http://purl.obolibrary.org/obo/FMA_46565", 
+      dataOperation : "partlySymmetric",
+      type : "", 
 } ]
 ````
 
