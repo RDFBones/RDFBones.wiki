@@ -66,7 +66,7 @@ For : **Metacarpal bone (FMA:9612)**,**Tarsal Bone (FMA:24491)**, **Metatarsal b
 * Creates a list from the direct subclasses, incorporated itself 
 * If the its subclass has subclass then appends a secondary list of
 
-For : **Phalanx of finger (FMA:23914)**, **Phalanx of toe (FMA:24493)**, **Carpal Bone**, **Humerus**, **Femur**, **Tibia**, **Patella**, **Fibula**,
+For : _Phalanx of finger (FMA:23914)_, _Phalanx of toe (FMA:24493)_, _Carpal Bone_, _Humerus_, _Femur_, _Tibia_, _Patella_, _Fibula_,
 
 
 **Secondary Subclass List**
