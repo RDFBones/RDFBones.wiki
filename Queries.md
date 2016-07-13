@@ -13,6 +13,17 @@ where {
 } 
 ```
 
+**Name** : subClass3
+```SPARQL
+select DISTINCT ?subClass ?label 
+where {
+    ?subClass rdfs:subClassOf   ?inputClass .
+    ?subClass rdfs:label        ?label .
+    ?subClass1 rdfs:subClassOf   ?subClass .
+    ?subClass2 rdfs:subClassOf   ?subClass1 .
+} 
+```
+
 
 **Name** : leafSubClasses
 ```SPARQL
