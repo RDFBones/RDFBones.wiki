@@ -8,12 +8,12 @@ def = [{
 }, {
    //Sacral Vertebra
    uri : "http://purl.obolibrary.org/obo/FMA_12526",
-   dataOperation : "subClass2,
+   dataOperation : "subClass2",
    type : "default",
 }, {
    //Coccyegal Vertebra
    uri : "http://purl.obolibrary.org/obo/FMA_12527",
-   dataOperation : "subClass2,
+   dataOperation : "subClass2",
    type : "default",
 }]
  
