@@ -56,7 +56,7 @@ pageData.pageElements = [ {
 
 ### Skull ###
 
-**InputClass*  : FMA:46565
+**InputClass**  : FMA:46565
 
 And we have as hard coded dataset the symmetric bones of Neurocranium and Viscerocranium.
 
