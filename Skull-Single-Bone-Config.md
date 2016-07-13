@@ -16,7 +16,7 @@ pageData.pageElements = [ {
       //Skull 	 
       uri : "http://purl.obolibrary.org/obo/FMA_46565", 
       dataOperation : "partlySymmetric",
-      type : "", 
+      type : "partlySymmetric", 
 } ]
 ````
 
