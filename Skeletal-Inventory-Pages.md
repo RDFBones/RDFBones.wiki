@@ -12,5 +12,12 @@
  * [Bone Organ CEF](Bone Organ CEF)
 
 
+
+[Skeletal System Config Files](Skeletal Inventory Pages)
+
+
+
+
+
 ---
 [![](images/leftArrow.png)](Technical Documentation Skeletal Inventories)
