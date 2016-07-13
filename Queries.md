@@ -1,6 +1,9 @@
 
 When the first level subclasses has only one level subclasses more, then we can query the it : 
 
+
+**Name**  : subClass2
+
 ```SPARQL
 select ?subClass ?label 
 where {
