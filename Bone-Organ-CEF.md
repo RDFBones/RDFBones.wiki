@@ -27,7 +27,6 @@ Let see the different cases :
 
 For : **Metacarpal bone (FMA:9612)**,**Tarsal Bone (FMA:24491)**, **Metatarsal bone (FMA:24492)**,
 
-
 **Primary Subclass List**
 
 * Adds its label to the title
@@ -37,14 +36,10 @@ For : **Metacarpal bone (FMA:9612)**,**Tarsal Bone (FMA:24491)**, **Metatarsal b
 For : _Phalanx of finger (FMA:23914)_, _Phalanx of toe (FMA:24493)_, _Carpal Bone_, _Humerus_, _Femur_, _Tibia_, _Patella_, _Fibula_,
 
 **Secondary Subclass List**
-
 * Adds its label to the title 
 * Call 3ary classList of its subclasses
 
-For : **Forearm**, 
-
 **3ary SubclassList**
-
 * Create a list of the subclasses incorpored itself
 
 
@@ -60,6 +55,36 @@ For : **Forearm**,
 
 **Partly Symmetric 2** 
 * List if the object has subclass, otherwise simple adder
+
+
+### Data Operations ###
+
+**InputClass** : FMA:9914
+
+```JS
+dataInit = [{
+  object : "pageData.inputClasses",
+  operation : {
+     type : "query",
+     queryType : "subClass2",
+     parameters : [{
+         type : sw.gloabal,
+         key : "classUri",
+         value : "inputClass",
+     }]
+ }
+}, {
+  object : "pageData.inputClasses.subClasses"
+  operation : {
+     type : "query",
+     queryType : "subClass",
+     parameters : [{
+         value : "inputClasses.uri",
+         name : "inputClass",
+     }]
+ }, 
+}]
+````
 
 
 ---
