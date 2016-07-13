@@ -1,3 +1,13 @@
+**Called by**
+* Skull
+* Vertebral Column
+
+
+**DataOperationDescription**
+
+
+  
+
 ```JS
 pageData.restrictionPredicate = {
 
