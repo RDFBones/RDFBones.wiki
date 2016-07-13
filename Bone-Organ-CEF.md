@@ -32,12 +32,10 @@ Here we have to hard code
 * Metacarpal Bone : subClass2,
 * Phalanx of finger : customSubclasses,
 
-
 **Subclass2**
 
 Here we have to offer the parent class as well.
 SubClassEditor 
-
 
 **customSubclasses**
 
@@ -50,12 +48,25 @@ Here we start from the parent class. Its label is the title of the module.
 It gets an object. If the object does not have subclasses, then it does not go further.
 Two type : On that 
 
+**Multiple level subclass list**
+
+
+_Default SubClass List_
+ 
+* Adds the label as title
+* Add one single adder element with the label, uri
+* Add 3ary subclass list for all subclasses
+
+For : **Metacarpal bone**,
+
+
 _Primary Subclass List_
 
- 
 * Adds its label to the title
 * Creates a list from the direct subclasses, incorporated itself 
 * If the its subclass has subclass then appends a secondary list of
+
+For : **Phalanx of finger**, **Carpal Bone**, **Humerus**,
 
 
 __Secondary Subclass List__
@@ -63,10 +74,14 @@ __Secondary Subclass List__
 * Adds its label to the title 
 * Call 3ary classList of its subclasses
 
+For : **Forearm**, 
+
 __3ary SubclassList__
 
 * Create a list of the subclasses incorpored itself
 
+
+### 
 
 ---
 [![](images/leftArrow.png)](Skeletal Inventory Pages)
