@@ -5,7 +5,7 @@ When the first level subclasses has only one level subclasses more, then we can 
 **Name**  : subClass2
 
 ```SPARQL
-select ?subClass ?label 
+select DISTINCT ?subClass ?label 
 where {
     ?subClass rdfs:subClassOf   ?inputClass .
     ?subClass rdfs:label        ?label .
