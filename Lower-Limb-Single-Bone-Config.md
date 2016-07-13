@@ -15,8 +15,15 @@ pageData.elements = [
        }, { //Fibula
            uri : "http://purl.obolibrary.org/obo/FMA_13394",
            type : "primary",
-       }, {
-         
+       }, { //Phalanx of toe (FMA:24493)
+           uri : "http://purl.obolibrary.org/obo/FMA_24493",
+           type : "primary",
+       },{ //Tarsal Bone
+           uri : "http://purl.obolibrary.org/obo/FMA_24491",
+           type : "default",
+       }, { //Metatarsal bone
+           uri : "http://purl.obolibrary.org/obo/FMA_24492",
+           type : "default",
        }
 ]
 ```
