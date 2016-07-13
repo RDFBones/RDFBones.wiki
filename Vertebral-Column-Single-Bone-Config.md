@@ -32,8 +32,9 @@ object, that is programmed so that it uses _pageData.inputClasses_ variable.
 
 ```JS
 pageData.pageElements = [ {
-	type : sw.customPage,
-	pageLoader : SingleBoneCustomEntryForm,
+        
+    
+        pageLoader : default,
 } ]
 ````
 
