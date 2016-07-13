@@ -17,8 +17,54 @@ Let see the different cases :
 
 
 
+### UI Generation ###
 
-### Skull ###
+This part discusses the different types of interfaces and the handling of the data.
+
+The first task that we need to decide, whose skeletal region's _Bone Organs_ has to be displayed for addition.
+
+Here we have to hard code
+
+**Upper Limb**  FMA:7183
+
+* Forearm  : constitutional-subclass
+* Carpal Bone : subClass3,
+* Metacarpal Bone : subClass2,
+* Phalanx of finger : customSubclasses,
+
+
+**Subclass2**
+
+Here we have to offer the parent class as well.
+SubClassEditor 
+
+
+**customSubclasses**
+
+Here we start from the parent class. Its label is the title of the module. 
+* Create a list from the direct subclasses
+* If the direct subclass is there (not the proximal, distal, middle) then go on 
+* And create a new index 
+
+
+It gets an object. If the object does not have subclasses, then it does not go further.
+Two type : On that 
+
+__Primary Subclass List 
+* Adds its label to the title
+* Creates a list from the direct subclasses, incorporated itself 
+* If the its subclass has subclass then appends a secondary list of
+
+
+__Secondary Subclass List
+
+* Adds its label to the title 
+* Call 3ary classList of its subclasses
+
+__3ary SubclassList
+
+* Create a list of the subclasses incorpored itself
+
 
 ---
 [![](images/leftArrow.png)](Skeletal Inventory Pages)
