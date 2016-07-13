@@ -13,7 +13,7 @@
 
 
 
-[Skeletal System Config Files](Skeletal Inventory Pages)
+[Skeletal System Config Files](Skeletal System Config Files)
 
 
 
