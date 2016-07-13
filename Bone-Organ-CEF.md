@@ -1,10 +1,10 @@
 In the first case we have get a parent class. For example the _Vertebra_. Then we as for each subClasses and create a list from it. A bone organ editor list.
 
 This is simple and always same. We do not care about existing bone organs. We can add as many as we want.
+This is the assembly of multiple custom entry forms, so we send JSON Object to the server. 
+Let see the different cases : 
 
-
-This is the assembly of multiple custom entry forms, so we send JSON Object to the server 
-
+### Vertebral Column ###
 
 Least but one subclasses
 ```SPARQL
@@ -16,13 +16,12 @@ where {
 } 
 ```
 
-
 ```JS
 dataInit = [{
   object : "pageData.inputClasses",
   operation : {
      type : "query",
-     dataOperation : "query",
+     queryType : "subClass2",
      parameters : [{
          type : sw.gloabal,
          key : "classUri",
@@ -30,21 +29,30 @@ dataInit = [{
      }]
  }
 }, {
-  object : "pageData.inputClasses"
+  object : "pageData.inputClasses.subClasses"
   operation : {
-     type : "sw.merge",
-     on : "uri", 
-     with : "uri",
- }, {
-    
- }
+     type : "query",
+     queryType : "subClass",
+     parameters : [{
+         value : "inputClasses.uri",
+         name : "inputClass",
+     }]
+ }, 
 }]
 ```
 
-This is in the case of vertebral column. In the case of skull we need to apply some magic. Unfortunately the 
-we do not have this nice subclass relation as it is by the vertebral column.
-So we need to select the single bone list by a different way. We need a two times systemic parts query starts
-by the skull. 
+Then we have in the variable _pageData.inputClasses_ everything we need. Then we call the _SingleBoneCustomEntryForm_ 
+object, that is programmed so that it uses _pageData.inputClasses_ variable. 
+
+```JS
+pageData.pageElements = [ {
+	type : sw.customPage,
+	pageLoader : _SingleBoneCustomEntryForm_,
+} ]
+````
+
+
+### Skull ###
 
 And we have as hard coded dataset the symmetric bones of Neurocranium and Viscerocranium.
 
@@ -52,33 +60,58 @@ Here we have a differentDataSet
 
 ```JS
 dataInit = [{
-  object : "pageData.systemicParts",
-  operation : {
-     type : "query",
-     dataOperation : "systemicParts",
-     parameters : [{
-         type : sw.global,
-         key : "classUri",
-         varName : "restrictionClass",
-     }]
- }
+		
+	object : "pageData.skeletalDivision.boneDivisions",
+	operation : {
+		type : "query",
+		queryType : "systemicPartsWithout",
+		parameters : [
+			{
+				value : "skeletalDivision.uri",
+				name : "classUri",
+			}, 
+		]
+	}
+}, {
+		object : "pageData.skeletalDivision.boneDivisions.systemicParts",
+		operation : {
+			type : "query",
+			queryType : "systemicPartsWithout",
+			parameters : [
+				{
+					value : "boneDivisions.uri",
+					name : "classUri",
+				}, 
+			]
+		}
 },{
-   object : "pageData.su
-
-
-}, {
-  object : "pageData.subClasses",
-  operation : {
-     type : sw.field,
-     of : "pageData.symmetricClasses",
-     key : "pageData.systemicParts",
-}, {
-   
-
+		object : "pageData.skeletalDivision.boneDivisions.symmetricBones",
+		operation : {
+			type : "query",
+			queryType : "subClasses",
+			parameters : [
+				{
+					value : {
+						type : sw.field,
+						of : {
+							type : sw.field,
+							of : {
+								type : sw.global,
+								key : "partlySymmetricBones",
+							},
+							key : "boneDivisions.uri",
+						},
+						key : {
+							type : sw.constant,
+							value : "parentRegions",
+						},
+					},
+					name : "classUri",
+				},
+			],
+		}
 }
 }]
-
-
 ```
 
 
