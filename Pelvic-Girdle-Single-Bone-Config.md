@@ -1,6 +1,6 @@
 
 ```JS
-[{
+def = [{
    //Hip bone
    uri : "http://purl.obolibrary.org/obo/FMA_16585"
    dataOperation : "subClass",
