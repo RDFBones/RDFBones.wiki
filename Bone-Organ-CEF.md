@@ -50,18 +50,20 @@ Here we start from the parent class. Its label is the title of the module.
 It gets an object. If the object does not have subclasses, then it does not go further.
 Two type : On that 
 
-__Primary Subclass List 
+_Primary Subclass List_
+
+ 
 * Adds its label to the title
 * Creates a list from the direct subclasses, incorporated itself 
 * If the its subclass has subclass then appends a secondary list of
 
 
-__Secondary Subclass List
+__Secondary Subclass List__
 
 * Adds its label to the title 
 * Call 3ary classList of its subclasses
 
-__3ary SubclassList
+__3ary SubclassList__
 
 * Create a list of the subclasses incorpored itself
 
