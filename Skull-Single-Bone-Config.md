@@ -1,65 +1,14 @@
 
-**InputClass**  : FMA:46565
+**InputClass**  : Skull FMA:46565
 
-And we have as hard coded dataset the symmetric bones of Neurocranium and Viscerocranium.
 
-Here we have a differentDataSet
+We get the same data operation as we got in case of the Skeletal Subdivision page. 
 
-```JS
-dataInit = [{
-		
-	object : "pageData.skeletalDivision.boneDivisions",
-	operation : {
-		type : "query",
-		queryType : "systemicPartsWithout",
-		parameters : [
-			{
-				value : "skeletalDivision.uri",
-				name : "classUri",
-			}, 
-		]
-	}
-}, {
-		object : "pageData.skeletalDivision.boneDivisions.systemicParts",
-		operation : {
-			type : "query",
-			queryType : "systemicPartsWithout",
-			parameters : [
-				{
-					value : "boneDivisions.uri",
-					name : "classUri",
-				}, 
-			]
-		}
-},{
-		object : "pageData.skeletalDivision.boneDivisions.symmetricBones",
-		operation : {
-			type : "query",
-			queryType : "subClasses",
-			parameters : [
-				{
-					value : {
-						type : sw.field,
-						of : {
-							type : sw.field,
-							of : {
-								type : sw.global,
-								key : "partlySymmetricBones",
-							},
-							key : "boneDivisions.uri",
-						},
-						key : {
-							type : sw.constant,
-							value : "parentRegions",
-						},
-					},
-					name : "classUri",
-				},
-			],
-		}
-}
-}]
-```
+
+### Partly Symmetric Single Bone ###
+
+* Create title for each systemic parts
+* Create Single Bone Organ Editor for each systemic Parts -> so that we can add as many as many we want
 
 
 ```JS
