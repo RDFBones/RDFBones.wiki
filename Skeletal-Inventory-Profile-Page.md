@@ -24,7 +24,7 @@ This means we can ask by the sinlgebone query this parameter, and the sort can b
 
 So we have to which are the main classes of the skeletal divisions : 
 
-
+```JS
 var mainBoneOrgans : [
      "http://purl.obolibrary.org/obo/FMA_9914"  : "vertebra",
      "http://purl.obolibrary.org/obo/FMA_46565" : "skull",
@@ -33,7 +33,7 @@ var mainBoneOrgans : [
      "http://purl.obolibrary.org/obo/FMA_7480"  : "thoracic",
      "http://purl.obolibrary.org/obo/FMA_16580" : "pelvicGirdle",
 ]
-
+```
 
 
 
