@@ -3,7 +3,7 @@
 ```JS
 def = [
    { //Vertebra  
-     uri : "http://purl.obolibrary.org/obo/FMA_9914
+     uri : "http://purl.obolibrary.org/obo/FMA_9914",
      dataOperation : "default",
      type : "subClass2", 
   }]
