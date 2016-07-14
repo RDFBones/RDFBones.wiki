@@ -55,9 +55,50 @@ For : _Phalanx of finger (FMA:23914)_, _Phalanx of toe (FMA:24493)_, _Carpal Bon
 
 ### Data Operations ###
 
-**InputClass** : FMA:9914
-
 ```JS
+inputClass = {
+        value : "this.uri",
+        name : "inputClass",
+     }
+```
+
+``` 
+dataOperations.subClass1 = {
+   type : "query",
+   queryType : "subClassWithout",
+   parameters : [inputClass]  
+} 
+```
+```JS
+dataOperations.subClass2 = {
+    type : "query",
+    queryType : "subClassWithout",
+    parameters : [inputClass] 
+    subClasses : dataOperations.subClass1, 
+} 
+```
+```JS
+dataOperations.subClass2 = {
+   type : "query",
+   queryType : "subClassWithout",
+   parameters : [inputClass] 
+   subClasses : {
+        type : "query",
+        queryType : "subClassWithout",
+        parameters : [inputClass] 
+        subClasses : dataOperations.subClass1,    
+]
+```
+
+
+
+
+
+```
+
+
+
+``JS
 dataInit = [{
   object : "pageData.inputClasses",
   operation : {
@@ -69,18 +110,9 @@ dataInit = [{
          value : "inputClass",
      }]
  }
-}, {
-  object : "pageData.inputClasses.subClasses"
-  operation : {
-     type : "query",
-     queryType : "subClass",
-     parameters : [{
-         value : "inputClasses.uri",
-         name : "inputClass",
-     }]
- }, 
-}]
-````
+```
+
+
 
 
 ---
