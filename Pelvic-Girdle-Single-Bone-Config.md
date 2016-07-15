@@ -3,20 +3,20 @@
 def = [{
    //Hip bone
    uri : "http://purl.obolibrary.org/obo/FMA_16585"
-   dataOperation : "subClass",
-   type : "primary",
+   subClasses : "subClass",
+   type : "singleBone",
 }, {
    //Sacral Vertebra
    uri : "http://purl.obolibrary.org/obo/FMA_12526",
-   dataOperation : "subClass2",
+   subClasses2 : "subClass2",
    type : "default",
 }, {
    //Coccyegal Vertebra
    uri : "http://purl.obolibrary.org/obo/FMA_12527",
-   dataOperation : "subClass2",
+   subClasses2 : "subClass2",
    type : "default",
 }]
- 
+
 ```
 
 ---
