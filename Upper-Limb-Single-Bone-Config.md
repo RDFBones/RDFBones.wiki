@@ -23,6 +23,7 @@ uiType : "primary",
 **Metacarpal Bone**
 
 uri : "http://purl.obolibrary.org/obo/FMA_9612",
+uiType : "default",
 
 ![screen shot 2016-07-15 at 14 59 03](https://cloud.githubusercontent.com/assets/7580884/16874941/b2cf2958-4a9c-11e6-9e87-7e975d472aae.png)
 
