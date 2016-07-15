@@ -6,19 +6,19 @@ pageData.elements = [
        { //Femur 
            uri : "http://purl.obolibrary.org/obo/FMA_13321",
            dataOperation : "subClass",
-           type : "primary",
+           uiType : "singleBone",
        }, { //Tibia
            uri : "http://purl.obolibrary.org/obo/FMA_13394",
            dataOperation : "subClass",
-           type : "primary",
+           type : "singleBone",
        }, { //Patella 
            uri : "http://purl.obolibrary.org/obo/FMA_13321",
            dataOperation : "subClass",
-           type : "primary",
+           type : "singleBone",
        }, { //Fibula
            uri : "http://purl.obolibrary.org/obo/FMA_13394",
            dataOperation : "subClass",
-           type : "primary",
+           type : "singleBone",
        }, { //Phalanx of toe (FMA:24493)
            uri : "http://purl.obolibrary.org/obo/FMA_24493",
            dataOperation : "subClass3", 
