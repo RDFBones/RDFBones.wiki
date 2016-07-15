@@ -5,7 +5,8 @@ _SubpageOf_ : singleBoneCef
 
 **Humerus**
 
-
+ui : "http://purl.obolibrary.org/obo/FMA_13303"
+uiType : "singleBone",
 
 **Forearm**
 
