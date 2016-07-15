@@ -16,6 +16,7 @@ uri : "http://purl.obolibrary.org/obo/FMA_23466"
 **Carpal Bone**
 
 uri : "http://purl.obolibrary.org/obo/FMA_23889",
+uiType : "primary",
 
 ![screen shot 2016-07-15 at 14 57 34](https://cloud.githubusercontent.com/assets/7580884/16874905/7c5b10c6-4a9c-11e6-8d85-45da2bd3772b.png)
 
@@ -28,6 +29,7 @@ uri : "http://purl.obolibrary.org/obo/FMA_9612",
 **Phalanx of finger**
 
 uri : "http://purl.obolibrary.org/obo/FMA_23914",
+uiType : "primary",
 
 ![screen shot 2016-07-15 at 15 01 54](https://cloud.githubusercontent.com/assets/7580884/16875009/1e000026-4a9d-11e6-9b4b-5f45fd0a0dd2.png)
 
