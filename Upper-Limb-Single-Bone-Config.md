@@ -10,6 +10,7 @@ _SubpageOf_ : singleBoneCef
 **Forearm**
 
 uri : "http://purl.obolibrary.org/obo/FMA_23466"
+uiType : "constitutional"
 
 ![screen shot 2016-07-15 at 14 54 14](https://cloud.githubusercontent.com/assets/7580884/16874847/04575e36-4a9c-11e6-98b4-f3b3c2335275.png)
 
