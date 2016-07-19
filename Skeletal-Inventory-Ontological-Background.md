@@ -19,7 +19,7 @@ Moreover FMA contains not only the individual bone organs, but the different sub
 
 ### Restrictions ####
 
-This section discusses how FMA stores information on which bone organ belongs to which skeletal division. So if we would like to store not only a bone organ, but a whole skeletal divisions and with the existing bone divisions, the application has to be aware of the anatomical model, in order to create only consistent datasets. For this purpose the ontology contains so-called restrictions. A restriction is set of triples that tells us the way in which we can connect different instances.
+This section discusses how FMA stores information on which bone organ belongs to which skeletal division. So if we would like to store not only a bone organ, but a whole skeletal divisions with it bone bone organ, the application has to be aware of the anatomical model, in order to create only consistent datasets. For this purpose the ontology contains so-called restrictions. A restriction is set of triples that tells us the way in which we can connect different instances.
 
 Let us see an example with the bone organ _Frontal Bone_ (FMA:52734) and the skeletal division _Neurocranium_ (FMA:53672). The FMA expresses the relationship between the bone organs and skeletal divisions with the _obo:systemic_part_of_, and _obo:regional_part_of_ predicates. So the task is to define that _Frontal Bone_ (FMA:52734) can be connected with the _obo:systemic_part_of_ predicate exclusively to instances to the _Neurocranium_ skeletal division. 
 
