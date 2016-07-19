@@ -1,3 +1,6 @@
+### Introduction ###
+
+
 As the human skeleton has a well defined structure, our application has to be aware of it. This document aims to introduce how the relations of the human skeleton is represented in the FMA ontology, and how can an application be built based on this information.
 The goal of the skeletal inventories is to allow the users to create instances of different bone organs or skeletal divisions and add various information about them. This means, above the structure of the human skeleton it is important to know how the bone organs and skeletal division are addressed as dataset. About this issue you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Skeletal-inventories). 
 
@@ -17,7 +20,7 @@ Moreover FMA contains not only the individual bone organs, but the different sub
 
 This section discusses how FMA stores information on which bone organ belongs to which skeletal division. So if we would like to store not only a bone organ, but a whole skeletal divisions and with the existing bone divisions, the application has to be aware of the anatomical model, in order to create only consistent datasets. For this purpose the ontology contains so-called restrictions. A restriction is set of triples that tells us the way in which we can connect different instances.
 
-Let us see an example with the bone organ _Frontal Bone_ (FMA:52734) and the skeletal subdivision _Neurocranium_ (FMA:53672). The FMA expresses the relationship between the bone organs and skeletal divisions with the _obo:systemic_part_of_, and _obo:regional_part_of_ predicates. So the task is to define that _Frontal Bone_ (FMA:52734) can be connected with the _obo:systemic_part_of_ predicate exclusively to instances to the _Neurocranium_ skeletal division. 
+Let us see an example with the bone organ _Frontal Bone_ (FMA:52734) and the skeletal division _Neurocranium_ (FMA:53672). The FMA expresses the relationship between the bone organs and skeletal divisions with the _obo:systemic_part_of_, and _obo:regional_part_of_ predicates. So the task is to define that _Frontal Bone_ (FMA:52734) can be connected with the _obo:systemic_part_of_ predicate exclusively to instances to the _Neurocranium_ skeletal division. 
 
 This is done in the following way : 
 
@@ -48,6 +51,8 @@ Let us see what roughly how the process works. Please disregard for now how the 
 
 [Explanation for the triple graph](RDF Triple Operation Legend)
 
+
+
 **Coherent Skeletal Regions**
 
 In this case the restrictions has to be considered. The main difference that originally a skeletal subdivision is selected, then the user has choose at least one bone organ with the particular completeness state. Therefore the sent data structure contains a list (depicted with blue), from which server generates the appropriate instances : 
@@ -56,6 +61,13 @@ In this case the restrictions has to be considered. The main difference that ori
 
 
 **Skeletal Subdivisions**
+
+To this category the following skeletal divisions belong : 
+
+* Skull
+* Vertebral Column
+* Bony Pelvis
+
 
 This case is really similar to the previous. The only difference that we add an additional skeletal division instance, whose systemic parts will be the selected skeletal divisions, bone organ systemic part. So the data object coming from client contains two lists : 
 
