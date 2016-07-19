@@ -2,7 +2,8 @@
 
 
 As the human skeleton has a well defined structure, our application has to be aware of it. This document aims to introduce how the relations of the human skeleton is represented in the FMA ontology, and how can an application be built based on this information.
-The goal of the skeletal inventories is to allow the users to create instances of different bone organs or skeletal divisions and add various information about them. This means, above the structure of the human skeleton it is important to know how the bone organs and skeletal division are addressed as dataset. About this issue you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Skeletal-inventories). 
+
+The goal of the skeletal inventories is to allow the users to create instances of different bone organs or skeletal divisions and add various information about them. This means, above the structure of the human skeleton it is important to know how the bone organs and skeletal divisions are addressed as dataset. About this issue you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Skeletal-inventories). 
 
 ### FMA Basics ###
 
