@@ -55,6 +55,16 @@ Let us see what roughly how the process works. Please disregard for now how the 
 
 **Coherent Skeletal Regions**
 
+To this category the following skeletal divisions belong : 
+
+* Skeleton of Pectoral Girdle
+* Skeleton of Forearm
+* Set of Carpal Bones
+* Set of Metacarpal Bones
+* Skeleton of Free Lower Limb
+* Set of Tarsal Bones
+* Set of Metatarsal Bones
+
 In this case the restrictions has to be considered. The main difference that originally a skeletal subdivision is selected, then the user has choose at least one bone organ with the particular completeness state. Therefore the sent data structure contains a list (depicted with blue), from which server generates the appropriate instances : 
 
 ![screen shot 2016-07-11 at 16 20 47](https://cloud.githubusercontent.com/assets/7580884/16733839/773b0a40-4783-11e6-84d6-abb731726414.png)
