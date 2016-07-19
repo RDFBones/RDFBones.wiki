@@ -1,12 +1,13 @@
-About the ontological background of the skeletal inventories you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Skeletal-inventories). 
+As the human skeleton has a well defined structure, our application has to be aware of it. This document aims to introduce how the relations of the human skeleton is represented in the FMA ontology, and how can an application be built based on this information.
+The goal of the skeletal inventories is to allow the users to create instances of different bone organs or skeletal divisions and add various information about them. This means, above the structure of the human skeleton it is important to know how the bone organs and skeletal division are addressed as dataset. About this issue you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Skeletal-inventories). 
 
 ### FMA Basics ###
 
-At the beginning I would like to introduce the basic structure of FMA ontology for human skeleton. One of the most important elements of the FMA ontology are the _Bone Organs_. All individual bone can be found as the subclass of the class "Bone Organ" (FMA:5018).
+The most fundamental elements of FMA ontology regarding the human skeleton are the _Bone Organs_. All individual bones can be found as the subclasses of the class "Bone Organ" (FMA:5018).
 
 ![screen shot 2016-07-11 at 15 11 11](https://cloud.githubusercontent.com/assets/7580884/16731695/bfc1952c-4779-11e6-90a1-e0375670fd4d.png)
 
-More detailed description of the anatomical model you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Anatomical model).
+A more detailed description of the anatomical model you can read [here](https://github.com/RDFBones/RDFBones-O/wiki/Anatomical model).
 
 Moreover FMA contains not only the individual bone organs, but the different subdivisions of the skeleton. The subdivisions are stored as well in a subclass tree : 
 
@@ -14,9 +15,9 @@ Moreover FMA contains not only the individual bone organs, but the different sub
 
 ### Restrictions ####
 
-In this section I will discuss how FMA stores which bone organ belongs to which skeletal division. So if we would like to store not only a bone organ, but a whole bone divisions and with the existing bone divisions, the application has to be aware of the anatomical model, in order to create only consistent dataset. For this purpose the ontology contains so-called restrictions. Restriction is set of triples that tells us the way how we can connect different instances.
+This section discusses how FMA stores information on which bone organ belongs to which skeletal division. So if we would like to store not only a bone organ, but a whole skeletal divisions and with the existing bone divisions, the application has to be aware of the anatomical model, in order to create only consistent datasets. For this purpose the ontology contains so-called restrictions. A restriction is set of triples that tells us the way in which we can connect different instances.
 
-Let us see an example with the bone organ _Frontal Bone_ (FMA:52734) and the skeletal subdivision _Neurocranium_ (FMA:53672) . FMA expresses the relationship between the bone organs and bone divisions with the _obo:systemic_part_of_, and _obo:regional_part_of_ predicates. So the task is define the _Frontal Bone_ (FMA:52734) can be connected with the _obo:systemic_part_of_ predicate to only _Neurocranium_ bone division instances. 
+Let us see an example with the bone organ _Frontal Bone_ (FMA:52734) and the skeletal subdivision _Neurocranium_ (FMA:53672). The FMA expresses the relationship between the bone organs and skeletal divisions with the _obo:systemic_part_of_, and _obo:regional_part_of_ predicates. So the task is to define that _Frontal Bone_ (FMA:52734) can be connected with the _obo:systemic_part_of_ predicate exclusively to instances to the _Neurocranium_ skeletal division. 
 
 This is done in the following way : 
 
@@ -27,7 +28,7 @@ FMA:52734    rdfs:subClassOf [
     owl:hasValueFrom   FMA:53672 . ]
 ```
 
-The advantage of the triple based definition is that anatomical model can obtained through SPARQL queries. So ware able to build the web application dynamic, so that the interface elements were generated based on the results of queries on the ontology. In the following section I will discuss how do we add skeletal elements to the skeletal inventories
+The advantage of the triple-based definition is that anatomical model can obtained through SPARQL queries as a dataset. So it is to build the web application dynamically, so that the interface elements were generated based on the results of queries on the ontology. In the following section discusses skeletal elements are added to the skeletal inventories
 
 
 ### Adding skeletal elements to skeletal inventories ###
