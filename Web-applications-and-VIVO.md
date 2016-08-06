@@ -5,7 +5,7 @@ However I do not want to discuss the front-end and back-end separately, because 
 
 ### Data Display ###
 
-In the following article I would like to explain how can we display data on a webpage, trough a simple ontolog.
+In the following article I would like to explain how can we display data on a webpage, trough a simple ontology.
 
 [Web applications - Data Display](Web applications - Data Display)
 
