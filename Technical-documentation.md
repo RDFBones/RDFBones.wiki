@@ -14,5 +14,4 @@ This pages aims to describe the parts of the VIVO web application, which are pre
 * [CSV to RDF Converter](CSV to RDF Converter)
 * [Dynamic List Definition](Dynamic List Definition)
 * [Dynamic Entry Forms](Dynamic Entry Forms)
-* [[Skeletal Inventories | Skeletal-Inventories]]
 * [Skeletal Inventory Software specification](Skeletal Inventory Software specification)
