@@ -3,6 +3,12 @@ The web applications can be divided structurally into two main parts. The first 
 However I do not want to discuss the front-end and back-end separately, because they are dependent, but I would to organise the documentation so the at first the data display, and secondly the data input is discussed.
 
 
+### VIVO Documentation ###
+
+The following section contains the documentation of the VIVO code.
+[![](images/rightArrow.png)](VIVO Documentation Main Page)
+
+
 ### Data Display ###
 
 In the following article I would like to explain how can we display data on a webpage, trough a simple ontology.
