@@ -10,7 +10,6 @@ This pages aims to describe the parts of the VIVO web application, which are pre
 * [Custom List View Configuration](Custom List View Configuration)
 * [New Individual Creation](New Individual Creation)
 * [Custom Entry Forms Role Model](Custom Entry Forms Role Model)
-* [Custom Entry Form Ontology](Custom Entry Form Ontology)
 * [CSV to RDF Converter](CSV to RDF Converter)
 * [Dynamic List Definition](Dynamic List Definition)
 * [Dynamic Entry Forms](Dynamic Entry Forms)
