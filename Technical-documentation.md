@@ -4,7 +4,6 @@ This pages aims to describe the parts of the VIVO web application, which are pre
 * [[Program Startup|Program-Startup]]
 * [Page Structure and FTL files](FTL-files)
 * [Class Hierarchy](Class-Hierarchy)
-* [[Ajax Request|AJAX-Request]]
 * [FileStore Implementation](File Store Implementation)
 * [Add existing instance to an individual](Add existing instance to an individual)
 * [VClass definition](VClass definition)
