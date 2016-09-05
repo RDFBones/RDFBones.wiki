@@ -21,47 +21,8 @@ belong. The functionality of the forms for adding such data can be found on the 
 
 **Adding Skeletal Regions**
 
-Skeletal Divisions of coherent skeletal division : 
-* _Skull_
- * Neurocranium
- * Viscerocranium
-* _Vertebral Column_ 
- * Cervical Vertebral Column
- * Thoracic Vertebral Column
- * Lumber Vertebral Column
-* _Pelvic Girdle_ 
- * Sacrum 
- * Coccyx 
 
-Other skelatal divisions that do not belong to any coherent skeletal division
-
-* Shoulder Girdle
- * Skeleton of pectoral girdle
-    * Skeleton of left pectoral girdle
-    * Skeleton of right pectoral girdle
-* Upper Limb 
- * Skeleton of forearm
-    * Skeleton left forearm
-    * Skeleton right forearm
- * Set of carpal bones
-    * Set of left carpal bones
-    * Set of right carpal bones
- * Set of metacarpal bones
-    * Set of left metacarpal bones
-    * Set of right metacarpal bones
- * Set of phalanges of Hand
-* Lower Limb 
- * Set of Tarsal Bones
-    * Set of left tarsal bones
-    * Set of right tarsal bones
- * Set of metatarsal bones
-    * Set of left metatarsal bones
-    * Set of right metatarsal bones
- * Set of Phalanges of Foot
-* Thorax
- * Rib Cage
-
-The first level of the list are for the tabs (skeletal regions). The next level is the data field appear under the tabs. And the third level, if exists, denotes the possibilities for selecting the skeletal region on the entry forms.
+The difference that we are adding here only one skeletal division, to which the bone organs are directly connected.
 
 [Entry form for skeletal regions](Entry form for skeletal regions)
 
