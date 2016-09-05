@@ -1,3 +1,5 @@
+### Calling the form ###
+
 The entry form explained in this document can be loaded by clicking the following elements: 
 
 _Skull_
@@ -46,6 +48,9 @@ If one is selected, then there is no possibility to add additional bone organs, 
 
 And if the new _Viscerocranium_ were selected with the plus icon, then its bone organs appear just like as by the _Neurocranium_.
 
+### Submission ###
+
+The interface disables the _Save_ button as long as any skeletal division has not been added. As it was already addressed, in the example case, it is not necessary to click on add new _Neurocranium_, just a bone organ of it has to be added and then the new _Neurocranium_ is added to the _Skull_. And of course if no bone organ were selected, then the _Neurocranium_ will not be added to the _Skull_.
 
 ---
 [![](images/leftArrow.png)](Skeletal Inventory User Manual)
