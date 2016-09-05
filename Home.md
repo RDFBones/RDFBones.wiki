@@ -7,9 +7,15 @@ You can find a more detailed description on the [project website](http://www.uni
 # Wiki structure #
 
 
+### User Manual ###
+
+This section addresses the users of the application. It is explained briefly how the application has to be used to browse and create anthropology related RDF data.
+[![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](User Manual)
+
+
 ### Semantic Web Basics ###
 
-The first part introduces the basics of Semantic Web and Resource Description Framework(RDF). I will discuss how can we define data structures, how do we create new data and how can these data be queried. 
+The part introduces the basics of Semantic Web and Resource Description Framework(RDF). I will discuss how can we define data structures, how do we create new data and how can these data be queried. 
 
 [![right-arrow](https://cloud.githubusercontent.com/assets/7580884/15472850/5df9601a-20fd-11e6-913e-2dfc56375d67.png)](Semantic Web Basics)
 
