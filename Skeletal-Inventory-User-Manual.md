@@ -28,19 +28,20 @@ The difference that we are adding here only one skeletal division, to which the 
 
 **Adding Bone Organs**
 
-
+For each tab on the profile page there exists one bone organ adder interface, that allows the addition of the bone organs of the skeletal regions. These tables are always the last entries in the tab container. The usage of the interface is self-explanatory.
 
 ### Sub Profile Pages ###
 
-**Coherent Skeletal Divisions**
+As we have seen there are three levels of skeletal elements to add. For all these three there are different profile pages.
+
+**Coherent Skeletal Division**
 
 The profile page for _Coherent Skeletal Divisions_ has the following layout: 
 
 ![screen shot 2016-09-05 at 17 46 02](https://cloud.githubusercontent.com/assets/7580884/18252819/e7576c54-7390-11e6-816c-b412ac0a7bb7.png)
 
-The first field is link to the skeletal inventory profile, where the division belongs to. The second is for the label, which is editable on page. The third is for the images, which is editable as well on the page. Finally the list contains
-each sub skeletal division, which the skeletal division consists of.
-The links of the data entry of the data table _Systemic Parts_: 
+The first field is link to the skeletal inventory profile page, where the division belongs to. The second field is for the label, which is editable on page. The third field is for the images, which is editable as well on the page. Finally the data table that contains each sub skeletal division, which the skeletal division consists of.
+The links of the data entries of the data table _Systemic Parts_: 
 * Edit Link : Jump to the profile page of the sub skeletal division
 * Delete Link : Delete the whole sub skeletal division with all of its bone organs
 * X - Link : Delete the sub skeletal division just from the skeletal division
