@@ -38,12 +38,11 @@ For example by the _Skeleton of Forearm_ the following list appears at the form:
 
 If i.e the left is selected then the interface offers the bone organs that belongs to the left set: 
 
-![screen shot 2016-09-05 at 18 56 53](https://cloud.githubusercontent.com/assets/7580884/18254101/cf4d566e-739a-11e6-86c8-23ec1cfa2265.png)
-
+![screen shot 2016-09-05 at 18 58 02](https://cloud.githubusercontent.com/assets/7580884/18254299/a6c6fda6-739c-11e6-803e-c1521f62f3fd.png)
 
 But of the general set is selected then there is selector for each bone organ if the left or the right or general has to be selected : 
 
-![screen shot 2016-09-05 at 18 56 53](https://cloud.githubusercontent.com/assets/7580884/18254101/cf4d566e-739a-11e6-86c8-23ec1cfa2265.png)
+![screen shot 2016-09-05 at 19 00 28](https://cloud.githubusercontent.com/assets/7580884/18254309/bcdb8ec2-739c-11e6-9190-98d3bd626554.png)
 
 Adding the bone organ works just like as it was explained in the form for coherent skeletal divisions.
 
@@ -63,7 +62,6 @@ To this group the following skeletal regions belong :
  * Coccyx 
 
 The interface is exactly the same, just at the beginning the sub skeletal division are offered by the list, but the bone organ addition does not change.
-
 
 ---
 [![](images/leftArrow.png)](Skeletal Inventory User Manual)
