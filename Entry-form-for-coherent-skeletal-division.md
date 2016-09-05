@@ -35,13 +35,16 @@ To add a new skeletal division it is necessary to add at least one bone organ of
 ### Adding existing skeletal divisions ###
 
 
-In the case of the Viscerocranium we do not see the bone organs, because a _Viscerocranium_ instance was already added to the skeletal inventory, thus it is possible to add it to the newly created _Skull_. So the user can select if a new (plus button) or and existing (list icon) has to be added. 
+In the case of the Viscerocranium we do not see the bone organs, because a _Viscerocranium_ instance was already added to the skeletal inventory, thus it is possible to add it to the newly created _Skull_. So the user can select if a new (plus button), or an existing (list icon) has to be added. 
 
-After clicking on the list icon the existing _Viscerocranium_ instances are displayed inside the grey box :
+After clicking on the list icon the existing _Viscerocranium_ instances are displayed inside the grey box:
 
 ![screen shot 2016-09-05 at 16 32 10](https://cloud.githubusercontent.com/assets/7580884/18250906/5225fab0-7386-11e6-8fd1-4898a8baadd7.png)
 
 If one is selected, then there is no possibility to add additional bone organs, just afterward on profile pages.
+
+![screen shot 2016-09-05 at 17 22 48](https://cloud.githubusercontent.com/assets/7580884/18252130/6458e560-738d-11e6-9b21-f1b1e67f7cdc.png)
+
 And if the new _Viscerocranium_ were selected with the plus icon then its bone organs appear just like as by the _Neurocranium_.
 
 
