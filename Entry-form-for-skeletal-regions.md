@@ -7,6 +7,9 @@ To this group the following skeletal regions belong :
     * Skeleton of left pectoral girdle
     * Skeleton of right pectoral girdle
 * **Upper Limb** 
+ * Set of phalanges of hand
+    * Set of phalanges of left hand
+    * Set of phalanges of right hand
  * Skeleton of forearm
     * Skeleton left forearm
     * Skeleton right forearm
@@ -17,9 +20,9 @@ To this group the following skeletal regions belong :
     * Set of left metacarpal bones
     * Set of right metacarpal bones
 * **Lower Limb** 
- * Set of phalanx of hand
-    * Set of phalanx of left hand
-    * Set of phalanx of right hand
+ * Set of phalanges of toe
+    * Set of phalanges of left toe
+    * Set of phalanges of right toe
  * Set of Tarsal Bones
     * Set of left tarsal bones
     * Set of right tarsal bones
@@ -48,14 +51,14 @@ Adding the bone organ works just like as it was explained in the form for cohere
 
 To this group the following skeletal regions belong : 
 
-* _Skull_
+* **Skull**
  * Neurocranium
  * Viscerocranium
-* _Vertebral Column_ 
+* **Vertebral Column** 
  * Cervical Vertebral Column
  * Thoracic Vertebral Column
  * Lumber Vertebral Column
-* _Pelvic Girdle_ 
+* **Pelvic Girdle** 
  * Sacrum 
  * Coccyx 
 
