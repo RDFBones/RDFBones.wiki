@@ -1,3 +1,28 @@
+* Shoulder Girdle
+ * Skeleton of pectoral girdle
+* Skeleton of left pectoral girdle
+  * Skeleton of right pectoral girdle
+* Upper Limb 
+ * Skeleton of forearm
+  * Skeleton left forearm
+  * Skeleton right forearm
+ * Set of carpal bones
+  * Set of left carpal bones
+  * Set of right carpal bones
+ * Set of metacarpal bones
+  * Set of left metacarpal bones
+  * Set of right metacarpal bones
+ * Set of phalanges of Hand
+* Lower Limb 
+ * Set of Tarsal Bones
+    * * Set of left tarsal bones
+    * Set of right tarsal bones
+ * Set of metatarsal bones
+  * Set of left metatarsal bones
+  * Set of right metatarsal bones
+ * Set of Phalanges of Foot
+* Thorax
+ * Rib Cage
 ### Main Page ###
 
 The profile page for skeletal inventories contains seven tabs for different skeletal regions in order to make the page more clear. 
@@ -37,7 +62,7 @@ Skeletal Divisions of coherent skeletal division :
 
 Other skelatal divisions that do not belong to any coherent skeletal division
 
-*Shoulder Girdle
+* Shoulder Girdle
  * Skeleton of pectoral girdle
   * Skeleton of left pectoral girdle
   * Skeleton of right pectoral girdle
