@@ -1,37 +1,10 @@
-* Shoulder Girdle
- * Skeleton of pectoral girdle
-* Skeleton of left pectoral girdle
-  * Skeleton of right pectoral girdle
-* Upper Limb 
- * Skeleton of forearm
-  * Skeleton left forearm
-  * Skeleton right forearm
- * Set of carpal bones
-  * Set of left carpal bones
-  * Set of right carpal bones
- * Set of metacarpal bones
-  * Set of left metacarpal bones
-  * Set of right metacarpal bones
- * Set of phalanges of Hand
-* Lower Limb 
- * Set of Tarsal Bones
-    * * Set of left tarsal bones
-    * Set of right tarsal bones
- * Set of metatarsal bones
-  * Set of left metatarsal bones
-  * Set of right metatarsal bones
- * Set of Phalanges of Foot
-* Thorax
- * Rib Cage
 ### Main Page ###
 
 The profile page for skeletal inventories contains seven tabs for different skeletal regions in order to make the page more clear. 
 
 <img src="https://cloud.githubusercontent.com/assets/7580884/18248914/74196bee-737b-11e6-8c91-de7fc82363f5.png" align="center" height="600">
 
-
 ### Entry Forms ###
-
 
 **Adding Coherent Skeletal Divisions**
 
@@ -64,31 +37,31 @@ Other skelatal divisions that do not belong to any coherent skeletal division
 
 * Shoulder Girdle
  * Skeleton of pectoral girdle
-  * Skeleton of left pectoral girdle
-  * Skeleton of right pectoral girdle
+    * Skeleton of left pectoral girdle
+    * Skeleton of right pectoral girdle
 * Upper Limb 
  * Skeleton of forearm
-  * Skeleton left forearm
-  * Skeleton right forearm
+    * Skeleton left forearm
+    * Skeleton right forearm
  * Set of carpal bones
-  * Set of left carpal bones
-  * Set of right carpal bones
+    * Set of left carpal bones
+    * Set of right carpal bones
  * Set of metacarpal bones
-  * Set of left metacarpal bones
-  * Set of right metacarpal bones
+    * Set of left metacarpal bones
+    * Set of right metacarpal bones
  * Set of phalanges of Hand
 * Lower Limb 
  * Set of Tarsal Bones
-  * Set of left tarsal bones
-  * Set of right tarsal bones
+    * Set of left tarsal bones
+    * Set of right tarsal bones
  * Set of metatarsal bones
-  * Set of left metatarsal bones
-  * Set of right metatarsal bones
+    * Set of left metatarsal bones
+    * Set of right metatarsal bones
  * Set of Phalanges of Foot
 * Thorax
  * Rib Cage
 
-The functionality of the forms is really similar to the ones for coherent skeletal divisions. The user have to select from the offered bone organs, in order the create the skeletal division.
+The first level of the list are for the tabs (skeletal regions). The next level is the data field appear under the tabs. And the third level, if exists, denotes the possibilities for selecting the skeletal region on the entry forms.
 
 
 **Adding Bone Organs**
