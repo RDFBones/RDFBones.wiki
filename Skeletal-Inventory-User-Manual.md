@@ -35,14 +35,7 @@ However the tabs do not quite contain the same fields. The following tabs
 have the same structure. They contains three fields as it can be seen in the previous image. The first field's plus button is link the points to the entry forms that let the user add complete Skull, Vertebral Column and Bony Pelvis. I called them skeletal division.
 
 
-
-
-
-
-
-
 The most important elements of the skeletal inventory
-
 
 ### Skeletal Inventory for Dry Bones ###
 
