@@ -63,6 +63,7 @@ Other skelatal divisions that do not belong to any coherent skeletal division
 
 The first level of the list are for the tabs (skeletal regions). The next level is the data field appear under the tabs. And the third level, if exists, denotes the possibilities for selecting the skeletal region on the entry forms.
 
+[Entry form for skeletal regions](Entry form for skeletal regions)
 
 **Adding Bone Organs**
 
