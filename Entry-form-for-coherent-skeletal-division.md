@@ -30,3 +30,7 @@ Let assume we have added the only one selectable Viscerocranium and added an Occ
 ![screen shot 2016-09-05 at 16 37 56](https://cloud.githubusercontent.com/assets/7580884/18251083/543a5944-7387-11e6-8d36-2d200e39cd8d.png)
 
 Then the save button is already enabled, thus it is possible submit the form.
+
+
+---
+[![](images/leftArrow.png)](Skeletal Inventory User Manual)
