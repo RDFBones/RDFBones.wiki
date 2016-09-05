@@ -1,6 +1,6 @@
 ### Calling the form ###
 
-The entry form explained in this document can be loaded by clicking the following elements: 
+The entry form type explained in this document can be loaded by clicking the following elements: 
 
 _Skull_
 
@@ -21,20 +21,19 @@ _Bony Pelvis_
 
 ### Form Layout ###
 
-The functionality of this entry form type will be illustrated on the _Skull_. The other two types are working exactly the same way. The following image illustrates the entry form for adding _Skull_.
+The functionality of this entry form type will be illustrated on the _Skull_. The other two types are working exactly the same way. The following image illustrates the entry form for adding new _Skull_.
 
 ![screen shot 2016-09-05 at 16 25 19](https://cloud.githubusercontent.com/assets/7580884/18250751/5d11117c-7385-11e6-959b-a20d57e69615.png)
 
-There are two sublists, the _Neurocranium_ and the _Viscerocranium_, because these are the two sub skeletal divisions of _Skull_. The difference between the two is that there is no existing _Neurocranium_ added to the skeletal inventory therefore its bone organs are listed directly. By the _Viscerocranium_ the list icon next to the add icon, denotes that there is at least one _Viscerocranium_ instance added to the skeletal inventory, thus is possible to assign to our new _Skull_ an existing _Viscerocranium_.
+There are two sublists, the _Neurocranium_ and the _Viscerocranium_, because these are the two sub skeletal divisions of _Skull_. The difference between the two is that there is no existing _Neurocranium_ added to the skeletal inventory, therefore its bone organs are listed directly. By the _Viscerocranium_ the list icon next to the add icon, denotes that there is at least one _Viscerocranium_ instance added to the skeletal inventory, thus is possible to assign to our new _Skull_ an existing _Viscerocranium_ instance.
 
 ### Adding new skeletal divisions ###
 
 To add a new skeletal division it is necessary to add at least one bone organ of it. To add a bone organ the user has to click on the plus button next to the different bone organ types. The following image shows the interface that after clicking on the _Occipital Bone_. A small sub form appears that let the user to select if the bone is complete or partly present. 
 
-Moreover it is shown as well, that there are such bone organs (_Parietal Bone_) from which there exist left and right. By them a list is offered to select which has to be added. (the general _Parietal Bone_ is for the case when the user does not if the bone is left or right)
-
 ![screen shot 2016-09-05 at 16 58 56](https://cloud.githubusercontent.com/assets/7580884/18251575/15241bd4-738a-11e6-9cfa-ce85e7681ed1.png)
 
+Moreover it is shown as well, that there are such bone organs (_Parietal Bone_) from which there exist left and right. By them a list is offered to select which has to be added. (the general _Parietal Bone_ is for the case when the user does not know if the bone is left or right)
 
 ### Adding existing skeletal divisions ###
 
