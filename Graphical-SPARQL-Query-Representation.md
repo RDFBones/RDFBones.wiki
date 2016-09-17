@@ -13,25 +13,24 @@ Moreover it is often necessary to query the restrictions on certain properties a
 
 ```SPARQL 
 ?classA          rdfs:subClassOf        ?restriction .
-?restriction     owl:onProperty         :someProperty .
+?restriction     owl:onProperty         :someProperty1 .
 ?restriction     owl:allValuesFrom      ?classB 
 ```
 For this case when the type of the restriction is _owl:allValuesFrom_, then the following notation is used. 
 
-![screen shot 2016-09-17 at 19 13 23](https://cloud.githubusercontent.com/assets/7580884/18609783/d6e28e48-7d0a-11e6-8518-043f5b2aa029.png)
+![screen shot 2016-09-17 at 19 37 21](https://cloud.githubusercontent.com/assets/7580884/18609922/3356d866-7d0e-11e6-89f4-58895e7da207.png)
 
 And by the case of _owl:someValuesFrom_ : 
 
 ```SPARQL 
 ?classA           rdfs:subClassOf        ?restriction .
-?restriction      owl:onProperty         :someProperty .
+?restriction      owl:onProperty         :someProperty2 .
 ?restriction      owl:someValuesFrom     ?classB 
 ```
 
 the graphical notation is the following : 
 
-![screen shot 2016-09-17 at 19 15 05](https://cloud.githubusercontent.com/assets/7580884/18609804/0fbf5408-7d0b-11e6-8aa7-a6b6b7c8d1a2.png)
-
+![screen shot 2016-09-17 at 19 37 30](https://cloud.githubusercontent.com/assets/7580884/18609923/3371a6fa-7d0e-11e6-93b5-2d0396cabd51.png)
 
 
 
