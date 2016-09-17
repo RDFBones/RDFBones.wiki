@@ -1,6 +1,5 @@
 
-
-[![](images/rightArrow.png)](Creating New Investigations)
+[Creating New Investigations](Creating New Investigations)
 
 
 
