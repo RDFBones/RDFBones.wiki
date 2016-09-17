@@ -17,3 +17,4 @@ Legends
 
 * [[Flow Charts Legend | Flow-Chart-Legend]]
 * [[SPARQL Query Representation | Graphical SPARQL Query Representation]]
+* [[RDF Data Input Graphs | RDF Data Input Graphs]]
