@@ -9,7 +9,7 @@ According to the first document, by the creation of new investigations the follo
 ![screen shot 2016-09-17 at 19 47 45](https://cloud.githubusercontent.com/assets/7580884/18609982/aa7949a0-7d0f-11e6-8da4-db1b56c787e8.png)
 
 
-**Figure - Triple set to create by new study design ** [interpretation](https://github.com/RDFBones/RDFBones/wiki/RDF-Data-Input-Graphs)
+**Figure:** - Triple set to create by new study design (cf. [interpretation of the graph elements)](https://github.com/RDFBones/RDFBones/wiki/RDF-Data-Input-Graphs)).
 
 The image shows SPARQL queries for the evaluation of the variables. 
 
