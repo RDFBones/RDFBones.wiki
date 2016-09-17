@@ -5,7 +5,7 @@ This document is written based on the following two documents
 
 According to the first document, by the creation of new investigations the following triples has to be created.
 
-![screen shot 2016-09-17 at 14 25 54](https://cloud.githubusercontent.com/assets/7580884/18608179/b413693c-7ce2-11e6-86d5-a7da194f15bf.png)
+![screen shot 2016-09-17 at 17 00 06](https://cloud.githubusercontent.com/assets/7580884/18609032/3da43d42-7cf8-11e6-91c9-875f99af305f.png)
 
 where,
 
