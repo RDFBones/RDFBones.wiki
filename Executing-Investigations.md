@@ -21,7 +21,15 @@ Therefore the next step on the study design execution page is to selection of th
 
 ![screen shot 2016-09-17 at 17 54 11](https://cloud.githubusercontent.com/assets/7580884/18609327/c27878ec-7cff-11e6-8ddc-a1c142a9eae9.png)
 
-As well the last three is disable, since they need the output data of the previous step.
+As well the last three are disabled, since they need the output data of the previous step. The user then selects the specimen collection process, which page has to show the bone segments of those skeletal inventories that fulfil the material requirement. The ontology for the specimen collection process can be seen on the following image: 
+
+![rdfbones-o_specimencollection](https://cloud.githubusercontent.com/assets/7580884/18609592/c8f3fa2e-7d05-11e6-96bb-823f6508591a.png)
+
+To determine what are the skeletal inventories that can be displayed the software has to perform the following query: 
+
+![screen shot 2016-09-17 at 18 34 04](https://cloud.githubusercontent.com/assets/7580884/18609575/7df26344-7d05-11e6-9411-b13f186dba8a.png)
+
+
 
 
 
