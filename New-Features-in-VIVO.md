@@ -38,6 +38,11 @@ The documentation is divided into two parts. The first part is the technical doc
 
 [![](images/rightArrow.png)](Skeletal Inventory Specification)
  
+
+### Investigations ###
+
+[![](images/rightArrow.png]](Investigations)
+
 ---
 
 [![](images/leftArrow.png)](Home)
