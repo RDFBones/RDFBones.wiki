@@ -9,10 +9,25 @@ According to the first document, by the creation of new investigations the follo
 
 where,
 
+![screen shot 2016-09-17 at 14 12 41](https://cloud.githubusercontent.com/assets/7580884/18608127/e7f06d2e-7ce0-11e6-9326-7b174ba945ba.png)
 
 
 The expression _to evalute_ in this case means, that their value is dependent from an input parameter coming with the form submission. This dependency has to expressed with a SPARQL query. The following image shows the queries in a graph form
-for the four classe
+for the four classes.
+
+![screen shot 2016-09-17 at 14 14 53](https://cloud.githubusercontent.com/assets/7580884/18608138/260bb442-7ce1-11e6-9b4f-e689f1982736.png)
+
+where the red arrow here reflects not simply the triple established by two classes with a predicate, but a restriction between them on the predicate. So query for the variable ?studyDesignType, look as follows expressed with SPARQL 
+
+````
+SELECT ?studyDesignType
+WHERE {
+   ?studyDesignType   rdfs:subClassOf    obo:OBI_0000471 .
+   ?studyDesignType   rdfs:subClassOf    ?restriction  .
+   ?studyDesignType   owl:onProperty     
+}
+
+
 
 
 
