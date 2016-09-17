@@ -38,7 +38,7 @@ Again the last menu elements are disabled, since their operations require output
 
 To determine the skeletal inventories, from which the bone segments can be selected as specimen, the software has to perform the following query: 
 
-![screen shot 2016-09-17 at 18 34 04](https://cloud.githubusercontent.com/assets/7580884/18609575/7df26344-7d05-11e6-9411-b13f186dba8a.png)
+![screen shot 2016-09-17 at 20 53 35](https://cloud.githubusercontent.com/assets/7580884/18610300/d2b6bab6-7d18-11e6-8a63-6542b3c7c2c2.png)
 
 **Figure:** - SPARQL Query for the admissible skeletal inventories.
 
