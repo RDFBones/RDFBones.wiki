@@ -1,11 +1,10 @@
-This page is the continuation of the page [[Execution Investigations I | Executing Investigations]]. It were finished by the interface of for selecting the bone segments as output for specimen collection processes. This page continuos the discussion with data operations regarding the selection.
-
+This page is the continuation of the page [[Execution Investigations I | Executing Investigations]]. It were finished by the point, where the interface for selecting the bone segments as output for specimen collection processes were dicussed. This page continuos with data operations regarding the selection.
 
 ### Specimen selection process 
 
 > The criteria for the inclusion or exclusion of material in a specimen collection process are defined as specimen collection objectives (class obo:OBI_0001896) which are part of the study design.
 
-Since it is not discussed in detail how these specimen collection objectives are defined, and how do they have to be considered by the researcher, I assume that the user just selects some of the bone segments.
+Since it was not discussed in detail how these specimen collection objectives are defined, and how do they have to be considered by the researcher, I assume that the user just selects some of the bone segments.
 
 ![screen shot 2016-09-17 at 21 27 53](https://cloud.githubusercontent.com/assets/7580884/18610474/9c9666f2-7d1d-11e6-9f6b-737ee32025c6.png)
 
