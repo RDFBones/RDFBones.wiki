@@ -1,7 +1,7 @@
 ### Nodes ###
 A SPARQL query consists of a set of triples. Each triple consist a subject, predicate and object. Each three types could be either constant or variable. The nodes can represent either class, object or a literal. Moreover what is important by web applications that most of the queries contain such variables that are coming with the HTTP request and its value has to be substituted into the query. So the for the representation of the nodes the following elements are used:
 
-![screen shot 2016-09-17 at 19 02 53](https://cloud.githubusercontent.com/assets/7580884/18609716/5d7e6082-7d09-11e6-9e7c-c909784977be.png)
+![screen shot 2016-09-17 at 19 35 58](https://cloud.githubusercontent.com/assets/7580884/18609909/fcc8c368-7d0d-11e6-9a8a-727cca2356b3.png)
 
 ### Predicates
 
