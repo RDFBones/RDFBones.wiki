@@ -23,7 +23,7 @@ Due to these issues I suppose that it is necessary to create the following copie
 
 **Figure:** - Copy instances as specimen (cf. [[RDF Data Input Graphs | RDF Data Input Graphs]])
 
-Sine it is desired to perform some modifications on some other page, then data of the bone segment has to available through the Specimen instance. Moreover the necessity of triple with the _copyOf_ predicate the connects the new specimen to the original bone segment can be discussed.
+Since it is desired to perform some modifications on the specimen on some other page, then data of the bone segment has to available through the Specimen instance as well. Moreover the necessity of triple with the _copyOf_ predicate the connects the new specimen to the original bone segment can be discussed.
 
 
 ---
