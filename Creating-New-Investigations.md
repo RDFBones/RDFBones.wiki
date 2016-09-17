@@ -17,7 +17,7 @@ for the four classes.
 
 ![screen shot 2016-09-17 at 14 14 53](https://cloud.githubusercontent.com/assets/7580884/18608138/260bb442-7ce1-11e6-9b4f-e689f1982736.png)
 
-where the red arrow here reflects not simply the triple established by two classes with a predicate, but a restriction between them on the predicate. So query for the variable ?studyDesignType, look as follows expressed with SPARQL 
+where the red arrow here reflects not simply a triple established by two classes with a predicate, but a restriction between them on the predicate. So for example the query for the variable ?studyDesignExecutionType expressed with SPARQL, look as follows.
 
 ````
 SELECT ?studyDesignExecutionType
@@ -28,25 +28,6 @@ WHERE {
    ?restriction                owl:allValueFrom   ?studyDesignType .
 }
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-![screen shot 2016-09-17 at 14 01 52](https://cloud.githubusercontent.com/assets/7580884/18608091/b7ac9f3a-7cdf-11e6-9aa5-45f70cf9abb9.png)
-
-
-
-
-
-
 
 
 ----
