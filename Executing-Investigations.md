@@ -1,71 +1,27 @@
 According to the document [Investigations](https://github.com/RDFBones/RDFBones-O/wiki/Investigations) the execution an investigation consists of the following four main elements :
 
-In this document the elements from RDFBones-O wiki is summarised, and at the particular places the questions
-are raised.
+![rdfbones-o_investigations_generalstructure](https://cloud.githubusercontent.com/assets/7580884/18609173/c3a360fa-7cfb-11e6-9ed4-10ccf275d9ba.png)
+
+From which at creation of the new study design were instatiated : 
+
+![screen shot 2016-09-17 at 17 28 00](https://cloud.githubusercontent.com/assets/7580884/18609191/3046f7ee-7cfc-11e6-8c94-e78f6ee0c42e.png)
 
 
-* [Planning](https://github.com/RDFBones/RDFBones-O/wiki/Investigation-planning)
+After the creation of the necessary instances the following page should appear, that let the research perform to execute the investigation. 
 
-First subprocess of the investigations.The output of the planning process is the study design. 
-But the study design is automatically created by the creation of the investigation.
-
-Is there any realization of the Plan? How does it contribute to the output.
-
-> This plan is the basis for the execution of the investigation (obo:OBI_0000471 'Study design execution')
+![screen shot 2016-09-17 at 17 41 13](https://cloud.githubusercontent.com/assets/7580884/18609249/f611e406-7cfd-11e6-9cb7-61b7f338e9c5.png)
 
 
-Testable hypothesis 
+The last two elements are depicted with grey to illustrate that these options are not enable until the study design execution were not performed. The following image show a simplified illustration of the workflow within the study design execution :  
 
-> An information content entity that expresses an assertion that is intended to be tested.
-
-In the [investigation implementation](https://github.com/RDFBones/RDFBones-O/wiki/Implementing-investigation-types) 
-the testable hypothesis is only an instance which points to the bone Frontal Bone. This is obviously not sufficient
-definition of any hypothesis. Now the question is how would it a concrete hypothesis definition look like in the extension?
+![screen shot 2016-09-17 at 17 49 23](https://cloud.githubusercontent.com/assets/7580884/18609301/17ef8dde-7cff-11e6-9e86-fad68eb21c14.png)
 
 
+Therefore the next step on the study design execution page is to selection of the subprocesses.
 
+![screen shot 2016-09-17 at 17 54 11](https://cloud.githubusercontent.com/assets/7580884/18609327/c27878ec-7cff-11e6-8ddc-a1c142a9eae9.png)
 
-> The output of an investigation's planning process is a study design
-
-The following section is based on the [Study Design] (https://github.com/RDFBones/RDFBones-O/wiki/Study-designs) document.
-
-> Study designs contain all specifications relating to a specific type of investigation: which materials it is to be performed on. 
-
-* Protocol
-* Investigation Assay Specification
-* Specimen Collection Objective
-* Data Transformation Objective
-* ...
-
-Again the question how exactly they are defined. Otherwise it is not possible to write any application.
-
-In the image of the end of the document I see some classes, which are connected to the Study Design, I assume with restrictions this still not defines how the software should work.
-
-
-* [Study Design] (https://github.com/RDFBones/RDFBones-O/wiki/Study-designs)
-* Drawing Conclusion on Data
-* Documenting
-
-
-
-
-
-[Specimen Collection](https://github.com/RDFBones/RDFBones-O/wiki/Specimen-collection)
-
-Query to get skeletal inventories.
-
-
-
-To the Study Design we have a plan. And the create new study design execution 
-will be connected to it. 
-
-Is it anywhere d
-
-
-Specimen as output -> copy proposal 
-
-
-Assay 
+As well the last three is disable, since they need the output data of the previous step.
 
 
 
