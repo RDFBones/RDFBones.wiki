@@ -5,31 +5,19 @@ This document is written based on the following two documents
 
 According to the first document, by the creation of new investigations the following triples has to be created.
 
-![screen shot 2016-09-17 at 17 23 53](https://cloud.githubusercontent.com/assets/7580884/18609163/8b4c21ec-7cfb-11e6-8792-37c3454d1f6d.png)
 
-where,
-
-![screen shot 2016-09-17 at 14 26 46](https://cloud.githubusercontent.com/assets/7580884/18608184/ca291b72-7ce2-11e6-8e7e-17031e342555.png)
+![screen shot 2016-09-17 at 19 47 45](https://cloud.githubusercontent.com/assets/7580884/18609982/aa7949a0-7d0f-11e6-8da4-db1b56c787e8.png)
 
 
-The expression _to evalute_ in this case means, that their value is dependent from an input parameter coming with the form submission. This dependency has to expressed with a SPARQL query. The following image shows the queries in a graph form.
+**Figure - Triple set to create by new study design ** [interpretation](https://github.com/RDFBones/RDFBones/wiki/RDF-Data-Input-Graphs)
 
-![screen shot 2016-09-17 at 17 07 34](https://cloud.githubusercontent.com/assets/7580884/18609079/457e3ff8-7cf9-11e6-9fa2-47eb33274be5.png)
+The image shows SPARQL queries for the evaluation of the variables. 
 
 
-where the red arrow here reflects a restriction between the classes them on the predicate. So for example the query for the variable ?studyDesignExecutionType expressed with SPARQL, look as follows.
+![screen shot 2016-09-17 at 19 58 42](https://cloud.githubusercontent.com/assets/7580884/18610028/2a0031a6-7d11-11e6-8968-fe665321cdef.png)
 
-````
-SELECT ?studyDesignExecutionType
-WHERE {
-   ?studyDesignExecutionType   rdfs:subClassOf    obo:OBI_0000471 .
-   ?studyDesignExecutionType   rdfs:subClassOf    ?restriction  .
-   ?restriction                owl:onProperty     obo:BFO_0000050 .
-   ?restriction                owl:allValueFrom   ?studyDesignType .
-}
-```
 
-Furthermore we have to note that the after the evaluation of the variable ?planningType, it will act as an input by the last two evaluation. This is the reason why it is coloured with red on the second two images.
+Furthermore we have to note that the after the evaluation of the variable ?planningType, it will act as an input by the last two evaluation. This is the reason why it is coloured with red on the second two graphs.
 
 ----
 [![](images/leftArrow.png)](Investigation Specification)
