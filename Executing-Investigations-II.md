@@ -18,7 +18,8 @@ Since it was not discussed in detail how these specimen collection objectives ar
 
 Due to these issues I suppose that it is necessary to create the following copies from the instances. 
 
-![screen shot 2016-09-17 at 21 19 28](https://cloud.githubusercontent.com/assets/7580884/18610427/786609fa-7d1c-11e6-92aa-83527ac869a6.png)
+![screen shot 2016-09-17 at 21 34 21](https://cloud.githubusercontent.com/assets/7580884/18610509/883d0a02-7d1e-11e6-8464-a0c2552d6ca2.png)
+
 
 **Figure:** - Copy instances as specimen (cf. [[RDF Data Input Graphs | RDF Data Input Graphs]])
 
