@@ -15,7 +15,7 @@ where,
 The expression _to evalute_ in this case means, that their value is dependent from an input parameter coming with the form submission. This dependency has to expressed with a SPARQL query. The following image shows the queries in a graph form
 for the four classes.
 
-![screen shot 2016-09-17 at 14 27 18](https://cloud.githubusercontent.com/assets/7580884/18608187/e1383960-7ce2-11e6-8f87-43dc35be74ee.png)
+![screen shot 2016-09-17 at 17 07 34](https://cloud.githubusercontent.com/assets/7580884/18609079/457e3ff8-7cf9-11e6-9fa2-47eb33274be5.png)
 
 
 where the red arrow here reflects not simply a triple established by two classes with a predicate, but a restriction between them on the predicate. So for example the query for the variable ?studyDesignExecutionType expressed with SPARQL, look as follows.
