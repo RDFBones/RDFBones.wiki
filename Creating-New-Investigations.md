@@ -15,7 +15,7 @@ The image shows SPARQL queries for the evaluation of the variables.
 
 ![screen shot 2016-09-17 at 19 58 42](https://cloud.githubusercontent.com/assets/7580884/18610028/2a0031a6-7d11-11e6-8968-fe665321cdef.png)
 
-**Figure:** - Evaluation rules for the variable (cf. [[SPARQL query graphical representation |(RDF-Data-Input-Graphs]]).
+**Figure:** - Evaluation rules for the variables (cf. [[SPARQL query graphical representation |Graphical SPARQL Query Representation]]).
 
 Furthermore we have to note that the after the evaluation of the variable ?planningType, it will act as an input by the last two evaluation. This is the reason why it is coloured with red on the second two graphs.
 
