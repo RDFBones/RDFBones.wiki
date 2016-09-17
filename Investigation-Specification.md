@@ -1,5 +1,6 @@
 
 [Creating New Investigations](Creating New Investigations)
+
 [Executing Investigations](Executing Investigations)
 
 
