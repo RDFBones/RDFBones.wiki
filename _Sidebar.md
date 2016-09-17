@@ -16,4 +16,4 @@
 Legends
 
 * [[Flow Charts Legend | Flow-Chart-Legend]]
-* [[RDF Triple Operation Legend | RDF Triple Operation Legend]]
+* [[SPARQL Query Representation | Graphical SPARQL Query Representation]
