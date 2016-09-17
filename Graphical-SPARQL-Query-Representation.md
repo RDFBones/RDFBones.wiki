@@ -33,5 +33,20 @@ the graphical notation is the following :
 ![screen shot 2016-09-17 at 19 37 30](https://cloud.githubusercontent.com/assets/7580884/18609923/3371a6fa-7d0e-11e6-93b5-2d0396cabd51.png)
 
 
+### Example
 
+_Graphical respresentation_
 
+![screen shot 2016-09-17 at 20 02 10](https://cloud.githubusercontent.com/assets/7580884/18610047/a6bd7dca-7d11-11e6-9102-747fbeacf352.png)
+
+_SPARQL_
+ 
+````
+SELECT ?studyDesignExecutionType
+WHERE {
+   ?studyDesignExecutionType   rdfs:subClassOf    obo:OBI_0000471 .
+   ?studyDesignExecutionType   rdfs:subClassOf    ?restriction  .
+   ?restriction                owl:onProperty     obo:BFO_0000050 .
+   ?restriction                owl:allValueFrom   ?studyType .
+}
+```
