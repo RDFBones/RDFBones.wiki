@@ -7,7 +7,7 @@ This page is the continuation of the page [[Execution Investigations I | Executi
 
 Since it is not discussed in detail how these specimen collection objectives are defined, and how do they have to be considered by the researcher, I assume that the user just selects some of the bone segments.
 
-![screen shot 2016-09-17 at 21 13 32](https://cloud.githubusercontent.com/assets/7580884/18610397/b4812c9a-7d1b-11e6-918a-c484c373ebda.png)
+![screen shot 2016-09-17 at 21 27 53](https://cloud.githubusercontent.com/assets/7580884/18610474/9c9666f2-7d1d-11e6-9f6b-737ee32025c6.png)
 
 **Figure:** - Selecting Bone Segments as Specimen
 
@@ -17,12 +17,13 @@ Since it is not discussed in detail how these specimen collection objectives are
 
 > 2. The specimen collection process might produce a series of specimen from the same material entity, to the effect that the overall number of objects increases (e.g. preparation of a series of thin sections from the same skeletal element).
 
-
 Due to these issues I suppose that it is necessary to create the following copies from the instances. 
 
 ![screen shot 2016-09-17 at 21 19 28](https://cloud.githubusercontent.com/assets/7580884/18610427/786609fa-7d1c-11e6-92aa-83527ac869a6.png)
 
-Because if we want to perform some modifications on some other page, then data of the bone segment has to available through the Specimen instance. Moreover the necessity of triple with the _copyOf_ predicate the connects the new specimen with the bone segment can be discussed.
+**Figure:** - Copy instances as specimen (cf. [[RDF Data Input Graphs | RDF Data Input Graphs]])
+
+Sine it is desired to perform some modifications on some other page, then data of the bone segment has to available through the Specimen instance. Moreover the necessity of triple with the _copyOf_ predicate the connects the new specimen to the original bone segment can be discussed.
 
 
 ---
