@@ -12,13 +12,12 @@ where,
 ![screen shot 2016-09-17 at 14 26 46](https://cloud.githubusercontent.com/assets/7580884/18608184/ca291b72-7ce2-11e6-8e7e-17031e342555.png)
 
 
-The expression _to evalute_ in this case means, that their value is dependent from an input parameter coming with the form submission. This dependency has to expressed with a SPARQL query. The following image shows the queries in a graph form
-for the four classes.
+The expression _to evalute_ in this case means, that their value is dependent from an input parameter coming with the form submission. This dependency has to expressed with a SPARQL query. The following image shows the queries in a graph form.
 
 ![screen shot 2016-09-17 at 17 07 34](https://cloud.githubusercontent.com/assets/7580884/18609079/457e3ff8-7cf9-11e6-9fa2-47eb33274be5.png)
 
 
-where the red arrow here reflects not simply a triple established by two classes with a predicate, but a restriction between them on the predicate. So for example the query for the variable ?studyDesignExecutionType expressed with SPARQL, look as follows.
+where the red arrow here reflects a restriction between the classes them on the predicate. So for example the query for the variable ?studyDesignExecutionType expressed with SPARQL, look as follows.
 
 ````
 SELECT ?studyDesignExecutionType
@@ -30,7 +29,7 @@ WHERE {
 }
 ```
 
-Furthermore we have to note that the after the evaluation of the variable ?planningType, it will act as an input by the last two evaluation. This is the reason why it is coloured with red.
+Furthermore we have to note that the after the evaluation of the variable ?planningType, it will act as an input by the last two evaluation. This is the reason why it is coloured with red in at the second two images.
 
 ----
 [![](images/leftArrow.png)](Investigation Specification)
