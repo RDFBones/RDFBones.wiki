@@ -14,7 +14,7 @@ Moreover it is often necessary to query the restrictions on certain properties a
 ```SPARQL 
 ?classA          rdfs:subClassOf        ?restriction .
 ?restriction     owl:onProperty         :someProperty1 .
-?restriction     owl:allValuesFrom      ?classB 
+?restriction     owl:allValuesFrom      ?classB .
 ```
 For this case when the type of the restriction is _owl:allValuesFrom_, then the following notation is used. 
 
@@ -25,7 +25,7 @@ And by the case of _owl:someValuesFrom_ :
 ```SPARQL 
 ?classA           rdfs:subClassOf        ?restriction .
 ?restriction      owl:onProperty         :someProperty2 .
-?restriction      owl:someValuesFrom     ?classB 
+?restriction      owl:someValuesFrom     ?classB .
 ```
 
 the graphical notation is the following : 
