@@ -16,4 +16,4 @@
 Legends
 
 * [[Flow Charts Legend | Flow-Chart-Legend]]
-* [[SPARQL Query Representation | Graphical SPARQL Query Representation]
+* [[SPARQL Query Representation | Graphical SPARQL Query Representation]]
