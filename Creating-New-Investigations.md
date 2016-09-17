@@ -20,12 +20,14 @@ for the four classes.
 where the red arrow here reflects not simply the triple established by two classes with a predicate, but a restriction between them on the predicate. So query for the variable ?studyDesignType, look as follows expressed with SPARQL 
 
 ````
-SELECT ?studyDesignType
+SELECT ?studyDesignExecutionType
 WHERE {
-   ?studyDesignType   rdfs:subClassOf    obo:OBI_0000471 .
-   ?studyDesignType   rdfs:subClassOf    ?restriction  .
-   ?studyDesignType   owl:onProperty     
+   ?studyDesignExecutionType   rdfs:subClassOf    obo:OBI_0000471 .
+   ?studyDesignExecutionType   rdfs:subClassOf    ?restriction  .
+   ?restriction                owl:onProperty     obo:BFO_0000050 .
+   ?restriction                owl:allValueFrom   ?studyDesignType .
 }
+```
 
 
 
