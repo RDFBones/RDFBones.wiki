@@ -9,7 +9,7 @@ For the representation of the predicates there is no special notation. If they a
 
 ### Restrictions
 
-However it is often necessary to query the restrictions on certain properties as well. A restriction in OWL consists of triples and expressed by the following way :
+However it is often necessary to query the restrictions on certain properties as well. A restriction in OWL consists of three triples and expressed by the following way :
 
 ```SPARQL 
 ?classA          rdfs:subClassOf        ?restriction .
@@ -20,7 +20,7 @@ For this case when the type of the restriction is _owl:allValuesFrom_, then the 
 
 ![screen shot 2016-09-17 at 19 37 21](https://cloud.githubusercontent.com/assets/7580884/18609922/3356d866-7d0e-11e6-89f4-58895e7da207.png)
 
-And by the case of _owl:someValuesFrom_ : 
+And in the case of _owl:someValuesFrom_ : 
 
 ```SPARQL 
 ?classA           rdfs:subClassOf        ?restriction .
@@ -32,10 +32,9 @@ the graphical notation is the following :
 
 ![screen shot 2016-09-17 at 19 37 30](https://cloud.githubusercontent.com/assets/7580884/18609923/3371a6fa-7d0e-11e6-93b5-2d0396cabd51.png)
 
-
 ### Example
 
-_Graphical respresentation_
+_Graphical representation_
 
 ![screen shot 2016-09-17 at 20 02 10](https://cloud.githubusercontent.com/assets/7580884/18610047/a6bd7dca-7d11-11e6-9102-747fbeacf352.png)
 
