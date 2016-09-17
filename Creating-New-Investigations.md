@@ -29,7 +29,7 @@ WHERE {
 }
 ```
 
-Furthermore we have to note that the after the evaluation of the variable ?planningType, it will act as an input by the last two evaluation. This is the reason why it is coloured with red in at the second two images.
+Furthermore we have to note that the after the evaluation of the variable ?planningType, it will act as an input by the last two evaluation. This is the reason why it is coloured with red on the second two images.
 
 ----
 [![](images/leftArrow.png)](Investigation Specification)
