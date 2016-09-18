@@ -6,7 +6,7 @@ On the menu elements of VIVO there is tab with the name _Skeletal Inventories_. 
 
 **Figure:** Menu Page for Skeletal Inventories
 
-The page offers list where the type of the skeletal inventories can be selected, which has to be added. Initially the following three types of skeletal inventories can be added:
+The page offers list where the type of the skeletal inventories can be selected, which has to be added. Furthermore a list which displays the existing skeletal inventories. Initially the following three types of skeletal inventories can be added:
 
 ![screen shot 2016-09-18 at 22 21 54](https://cloud.githubusercontent.com/assets/7580884/18618806/52485e44-7dee-11e6-8146-b883e6b2dea4.png)
 
@@ -14,7 +14,32 @@ The page offers list where the type of the skeletal inventories can be selected,
 
 It is important to note that _Primary SkeletalInventory_ is identical to the _Primary Skeletal Inventory for fresh bone material_.
 
-### Primary Skeletal Inventory for fresh bone ###
+### Primary Skeletal Inventory for fresh bone material ###
+
+
+The profile page for _Primary Skeletal Inventory for fresh bone material_ show the added bones in seven tabs: 
+
+![screen shot 2016-09-18 at 22 57 26](https://cloud.githubusercontent.com/assets/7580884/18619068/56b0ca16-7df3-11e6-9fbf-abf7369be388.png)
+
+The following pages explain the usage of the different skeletal regions : 
+
+* [Skull | Skull Primary Skeletal Inventory Interface ]]
+* [Shoulder Girdle | Shoulder Girdle Primary Skeletal Inventory Interface ]]
+* [Upper Limb | Upper Limb Primary Skeletal Inventory Interface ]]
+* [Vertebral Column | Vertebral Column Primary Skeletal Inventory Interface ]]
+* [Thorax | Vertebral Column Primary Skeletal Inventory Interface ]]
+* [Pelvic Girdle | Pelvic Girdle Primary Skeletal Inventory Interface ]]
+* [Lower Limb | Lower Limb Primary Skeletal Inventory Interface ]]
+
+
+Each individual bone of human skeleton is represented as subclass of the class _Bone Organ_ of the [FMA || https://github.com/RDFBones/RDFBones-O/wiki/Anatomical-model]] ontology. Moreover each bone organ belong as 
+well to one ore more skeletal subdivision. In the case the user knows that certain added bone organs belong to one
+specific individual then it is possible to create instances of these skeletal subdivisions and add to them their bone
+organs. Furthermore there are some case where the skeletal division are actually the part of other skeletal division.
+
+
+
+
 
 
 ### Main Page ###
