@@ -2,7 +2,7 @@ The Skull, just like [[Vertebral Column | Vertebral Column Primary Skeletal Inve
 
 ### Content of skull tab ###
 
-![screen shot 2016-09-18 at 23 31 54](https://cloud.githubusercontent.com/assets/7580884/18619257/1ea614f0-7df8-11e6-99a4-48c20f39d68e.png)
+![screen shot 2016-09-19 at 00 31 54](https://cloud.githubusercontent.com/assets/7580884/18619580/7f28400c-7e00-11e6-8c03-e9ef2c1c8110.png)
 
 **Figure:** Three fields of skull tab
 
