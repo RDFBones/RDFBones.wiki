@@ -36,12 +36,16 @@ After the selection, the bone organs of the selected subdivision appear, just li
 
 **Figure:** Adding skeletal divisions
 
-Important that here it is allowed to add only one from each bone. So after the selection the bone organ selector field disappears.
+Important that here it is allowed to add only one from each bone. So after the selection the bone organ selector field disappears. 
 
 ![screen shot 2016-09-18 at 23 44 38](https://cloud.githubusercontent.com/assets/7580884/18619333/e297eef0-7df9-11e6-954a-558c00400776.png)
 **Figure:** Added _Occipital Bone_
 
 Moreover the list icon next to the _Frontal Bone_ indicates that there are existing _Frontal Bones_ added to the skeletal inventory, thus it is possible to choose if an existing or newly is added.
+
+After the submission, the application creates automatically an instance about the skeletal subdivision and 
+connects the added bone organs to it.
+
 
 ### Adding Coherent Skeletal Division
 
