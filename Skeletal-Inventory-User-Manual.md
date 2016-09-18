@@ -1,5 +1,20 @@
 ### Menu Page ###
 
+On the menu elements of VIVO there is tab with the name _Skeletal Inventories_. Clicking on the link redirects us to the following page: 
+
+![screen shot 2016-09-18 at 22 16 45](https://cloud.githubusercontent.com/assets/7580884/18618777/c6b226da-7ded-11e6-9ea0-5d7dce5f1ff6.png)
+
+**Figure:** Menu Page for Skeletal Inventories
+
+The page offers list where the type of the skeletal inventories can be selected, which has to be added. Initially the following three types of skeletal inventories can be added:
+
+![screen shot 2016-09-18 at 22 21 54](https://cloud.githubusercontent.com/assets/7580884/18618806/52485e44-7dee-11e6-8146-b883e6b2dea4.png)
+
+**Figure:** Types of Primary Skeletal Inventories
+
+It is important to note that _Primary SkeletalInventory_ is identical to the _Primary Skeletal Inventory for fresh bone material_.
+
+### Primary Skeletal Inventory for fresh bone ###
 
 
 ### Main Page ###
