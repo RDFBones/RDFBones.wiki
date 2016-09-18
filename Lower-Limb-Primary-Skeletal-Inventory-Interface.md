@@ -12,5 +12,3 @@ The entry forms are as well the same as by the [[ Skull | Skull Primary Skeletal
 
 ----
 [![](images/leftArrow.png)](Skeletal Inventory User Manual)
-----
-[![](images/leftArrow.png)](Skeletal Inventory User Manual)
