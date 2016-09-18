@@ -1,6 +1,6 @@
 ### Menu Page ###
 
-On the menu elements of VIVO there is tab with the name _Skeletal Inventories_. Clicking on the link redirects us to the following page: 
+Between the menu elements the _Skeletal Inventories_ appear. Clicking on the link, VIVO redirects us to the following page: 
 
 ![screen shot 2016-09-18 at 22 16 45](https://cloud.githubusercontent.com/assets/7580884/18618777/c6b226da-7ded-11e6-9ea0-5d7dce5f1ff6.png)
 
