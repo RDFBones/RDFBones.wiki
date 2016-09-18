@@ -4,18 +4,18 @@ The Skull, just like [[Vertebral Column | Vertebral Column Primary Skeletal Inve
 
 ![screen shot 2016-09-19 at 00 31 54](https://cloud.githubusercontent.com/assets/7580884/18619580/7f28400c-7e00-11e6-8c03-e9ef2c1c8110.png)
 
-**Figure:** Three fields of skull tab
+**Figure:** Three fields of the skull tab
 
-It can be seen on the previous image that there are three data field, for the three types of possibilities. The following section explains the function of the corresponding entry forms.
+It can be seen on the previous image that there are three data fields, for the three possibilities. The following section explains the function of the corresponding entry forms.
 
 ### Adding Single Bones ###
 
-If the user clicks on the small plus image next the _Single Bones of Skull_, the following image displays the entry form for adding individual bone organs.
+If the user clicks on the small plus image next the _Single Bones of Skull_ label, the following entry form for can be seen.
 
 ![screen shot 2016-09-18 at 23 34 07](https://cloud.githubusercontent.com/assets/7580884/18619275/6ab3a204-7df8-11e6-80e4-57635f7e7f47.png)
 **Figure:** Single bone entry form for Skull
 
-The image above shows the state when a _Mandible_ is added. The interface then offers a selector element that let the user select if the bone is complete or partly present. We should note there are some bones, such as _Lacrimal Bone_, from which there are left and right one. Thus there is the possibility to add the left, the right or the general one in the case it not decidable if the bone organ is the left or the right is.
+The image above shows the state when a _Mandible_ is added. The interface then offers a selector element that let the user select if the bone is complete or partly present. We should note there are some bones, such as _Lacrimal Bone_, from which there are left and right one. Thus there is the possibility to add the left, the right or the general one in the case if it is not decidable if the bone organ is the left or the right is.
 
 ![screen shot 2016-09-18 at 23 38 14](https://cloud.githubusercontent.com/assets/7580884/18619295/fd3592fe-7df8-11e6-8812-8293feca9837.png)
 **Figure:** Selector for symmetric bones
@@ -28,20 +28,22 @@ The interface offers at the beginning the selection of the skeletal subdivision 
 
 ![screen shot 2016-09-18 at 23 41 00](https://cloud.githubusercontent.com/assets/7580884/18619314/8155a376-7df9-11e6-9e98-c0f838a65d33.png)
 
+**Figure:** Skeletal Subdivision Selector
+
 After the selection, the bone organs of the selected subdivision appear, just like by the single bones.
 
 ![screen shot 2016-09-18 at 23 42 34](https://cloud.githubusercontent.com/assets/7580884/18619322/9b84c326-7df9-11e6-89a0-1a0431e61afd.png)
 
 **Figure:** Adding skeletal divisions
 
-Here it is important to note that here it allowed to add only one from each bone. So after the selection the adder field disappears.
+Important that here it is allowed to add only one from each bone. So after the selection the bone organ selector field disappears.
 
 ![screen shot 2016-09-18 at 23 44 38](https://cloud.githubusercontent.com/assets/7580884/18619333/e297eef0-7df9-11e6-954a-558c00400776.png)
 **Figure:** Added _Occipital Bone_
 
 Moreover the list icon next to the _Frontal Bone_ indicates that there are existing _Frontal Bones_ added to the skeletal inventory, thus they can be selected as well.
 
-**Adding complete skull**
+### Adding complete Skull
 
 The addition of complete _Skull_ have almost the same interface as the previous ones. 
 
@@ -52,7 +54,7 @@ The rule is that if a new skull wanted to be created, then at least a _Viscerocr
 ![screen shot 2016-09-18 at 23 51 20](https://cloud.githubusercontent.com/assets/7580884/18619383/ddfc9c50-7dfa-11e6-8aef-e0ca8ca0026d.png)
 **Figure:** After the clicking on the list icon next _Neurocranium_
 
-or at least one bone organ has to be added to the newly created skeletal division.
+or at least one bone organ has to be added to the newly created skeletal subdivision.
 
 
 ----
