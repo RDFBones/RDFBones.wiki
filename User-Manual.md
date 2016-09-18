@@ -1,9 +1,15 @@
 ### Skeletal Inventories ###
 
-The first more serious newly implemented feature in VIVO is called Skeletal Inventories. In the case of Primary Skeletal Inventories the user can add to the skeletal inventory any bones and skeletal divisions and can set if the selected bone organs are complete or partly present. The challange of the feature was to cover all the human skeleton.
 
+The purpose of [[skeletal inventories | https://github.com/RDFBones/RDFBones-O/wiki/Skeletal-inventories]] is to allow the researcher to gather a set bones that in some sense belong together.
+The web application offers initially the possibility to add primary skeletal inventories, which offers all bones of human skeleton. Moreover through ontology [[extensions | https://github.com/RDFBones/RDFBones-O/wiki/Ontology-Extensions]] it is possible to define custom skeletal inventories that works exactly the same, but with a custom set of bones, bone segments and possible measurement data.
+
+[[User manual for skeletal inventories | Skeletal Inventory User Manual ]]
 
 [![](images/rightArrow1.png)](Skeletal Inventory User Manual)
+
+
+
 
 
 ---
