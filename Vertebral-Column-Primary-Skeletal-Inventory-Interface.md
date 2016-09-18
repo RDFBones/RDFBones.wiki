@@ -6,5 +6,6 @@ The Vertebral Column is divided into the following skeletal subdivisions:
 * Lumbar Vertebral Column
 * Cervical Vertebral Column
 
-
+----
+[![](images/leftArrow.png)](Skeletal Inventory User Manual)
 
