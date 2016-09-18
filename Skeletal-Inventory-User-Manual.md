@@ -31,6 +31,13 @@ The following pages explain the usage of the different skeletal regions:
 * [[Bony Pelvis | Bony Pelvis Primary Skeletal Inventory Interface ]]
 * [[Lower Limb | Lower Limb Primary Skeletal Inventory Interface ]]
 
+### Primary Skeletal Inventory for dry bone material ###
+
+This type of skeletal inventory allows to add the _Bony Parts_ of the bone organs. The page structure is 
+really similar, and based on the previous explanations it can be easily used. The only difference, which just make
+the usage simpler, that in this case only single bones can be added.
+
+
 ### Sub Profile Pages ###
 
 As we have seen there are three levels of skeletal elements to add. For all these three there are different profile pages.
