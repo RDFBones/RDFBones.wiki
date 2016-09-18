@@ -1,3 +1,7 @@
+### Menu Page ###
+
+
+
 ### Main Page ###
 
 The main page for skeletal inventories is similar to the conventional VIVO pages. There are different tabs in order to structure the information to display. The tabs contain just like in VIVO data tables, on whose headers there is a link to jump on the entry form to add data.
