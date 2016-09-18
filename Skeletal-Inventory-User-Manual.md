@@ -23,13 +23,13 @@ The profile page for _Primary Skeletal Inventory for fresh bone material_ show t
 
 The following pages explain the usage of the different skeletal regions : 
 
-* [Skull | Skull Primary Skeletal Inventory Interface ]]
-* [Shoulder Girdle | Shoulder Girdle Primary Skeletal Inventory Interface ]]
-* [Upper Limb | Upper Limb Primary Skeletal Inventory Interface ]]
-* [Vertebral Column | Vertebral Column Primary Skeletal Inventory Interface ]]
-* [Thorax | Vertebral Column Primary Skeletal Inventory Interface ]]
-* [Pelvic Girdle | Pelvic Girdle Primary Skeletal Inventory Interface ]]
-* [Lower Limb | Lower Limb Primary Skeletal Inventory Interface ]]
+* [[Skull | Skull Primary Skeletal Inventory Interface ]]
+* [[Shoulder Girdle | Shoulder Girdle Primary Skeletal Inventory Interface ]]
+* [[Upper Limb | Upper Limb Primary Skeletal Inventory Interface ]]
+* [[Vertebral Column | Vertebral Column Primary Skeletal Inventory Interface ]]
+* [[Thorax | Vertebral Column Primary Skeletal Inventory Interface ]]
+* [[Pelvic Girdle | Pelvic Girdle Primary Skeletal Inventory Interface ]]
+* [[Lower Limb | Lower Limb Primary Skeletal Inventory Interface ]]
 
 
 Each individual bone of human skeleton is represented as subclass of the class _Bone Organ_ of the [FMA || https://github.com/RDFBones/RDFBones-O/wiki/Anatomical-model]] ontology. Moreover each bone organ belong as 
