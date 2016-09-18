@@ -4,7 +4,7 @@
 The purpose of [[skeletal inventories | https://github.com/RDFBones/RDFBones-O/wiki/Skeletal-inventories]] is to allow the researcher to gather a set bones that in some sense belong together.
 The web application offers initially the possibility to add primary skeletal inventories, which offers all bones of the human skeleton. Moreover through ontology [[extensions | https://github.com/RDFBones/RDFBones-O/wiki/Ontology-Extensions]] it is possible to define custom skeletal inventories, whose web interface that works exactly the same way, just with a custom set of bones, bone segments and measurement data.
 
-[![](images/rightArrow1.png)](Skeletal Inventory User Manual)
+dsdds[![](images/rightArrow1.png)](Skeletal Inventory User Manual)
 
 
 
