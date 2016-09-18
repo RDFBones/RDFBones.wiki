@@ -1,4 +1,5 @@
-The _Skull_, just like [[Vertebral Column | Vertebral Column Primary Skeletal Inventory Interface]] and [[Bony Pelvis | Bony Pelvis Primary Skeletal Inventory Interface]], is not a bone organ but a skeletal subdivision. The peculiarity of the _Skull_ and the above mentioned two subdivisions, that they do not consist of bone organs, but from other skeletal subdivisions, and these 'sub' subdivisions consist of bone organs. Thus the skeletal inventory profile page offers three different possibilities, namely to add complete _Skull_, complete subdivisions of _Skull_ (_Neurocranium_ or _Viscerocranium_), or individual bone organs of these 'sub' subdivisions.
+The _Skull_, just like [[Vertebral Column | Vertebral Column Primary Skeletal Inventory Interface]] and [[Bony Pelvis | Bony Pelvis Primary Skeletal Inventory Interface]], is not a bone organ but a skeletal subdivision. The peculiarity of the _Skull_ and the above mentioned two subdivisions, that they do not consist of bone organs, but from other skeletal subdivisions, and these 'sub' subdivisions consist of bone organs. These skeletal divisions are called in the documentation _Coherent Skeletal Divisions_. 
+So skeletal inventory profile page offers three different possibilities, namely to add complete _Skull_, complete subdivisions of _Skull_ (_Neurocranium_ or _Viscerocranium_), or individual bone organs of these 'sub' subdivisions.
 
 ### Content of _Skull_ tab ###
 
@@ -42,9 +43,9 @@ Important that here it is allowed to add only one from each bone. So after the s
 
 Moreover the list icon next to the _Frontal Bone_ indicates that there are existing _Frontal Bones_ added to the skeletal inventory, thus it is possible to choose if an existing or newly is added.
 
-### Adding complete _Skull_
+### Adding Coherent Skeletal Division
 
-The addition of complete _Skull_ have almost the same interface as the previous ones. 
+The addition of  coherent skeletal division have almost the same interface as the previous ones. 
 
 ![screen shot 2016-09-18 at 23 48 53](https://cloud.githubusercontent.com/assets/7580884/18619355/85a75522-7dfa-11e6-819b-04ee4485316c.png)
 
