@@ -16,12 +16,12 @@ It is important to note that _Primary SkeletalInventory_ is identical to the _Pr
 
 ### Primary Skeletal Inventory for fresh bone material ###
 
-
 The profile page for _Primary Skeletal Inventory for fresh bone material_ show the added bones in seven tabs: 
 
-![screen shot 2016-09-18 at 22 57 26](https://cloud.githubusercontent.com/assets/7580884/18619068/56b0ca16-7df3-11e6-9fbf-abf7369be388.png)
+![screen shot 2016-09-19 at 00 14 40](https://cloud.githubusercontent.com/assets/7580884/18619490/27cab8f0-7dfe-11e6-943a-530c3162d66c.png)
+**Figure:** Skeletal Region Tabs
 
-The following pages explain the usage of the different skeletal regions : 
+The following pages explain the usage of the different skeletal regions: 
 
 * [[Skull | Skull Primary Skeletal Inventory Interface ]]
 * [[Shoulder Girdle | Shoulder Girdle Primary Skeletal Inventory Interface ]]
