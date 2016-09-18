@@ -64,44 +64,5 @@ The links of the data entry :
 This page is as well really similar. There is additionally the possibility for adding description to the bone organ. 
 Moreover the completeness can be set on line.
 
-
-
-### Main Page ###
-
-The main page for skeletal inventories is similar to the conventional VIVO pages. There are different tabs in order to structure the information to display. The tabs contain just like in VIVO data tables, on whose headers there is a link to jump on the entry form to add data.
-
-<img src="https://cloud.githubusercontent.com/assets/7580884/18248914/74196bee-737b-11e6-8c91-de7fc82363f5.png" align="center" height="600">
-
-The data of the skeletal inventories are divided into 7 tabs, for the seven main skeletal region of the human skeleton. 
-
-### Entry Forms ###
-
-To see what kind of data is stored to skeletal inventories it is necessary to understand the function of the entry forms. In the following the three types of entry forms are explained.
-
-**Adding Coherent Skeletal Divisions**
-
-In our case the skeletal divisions that contains other skeletal divisions are called coherent skeletal divisions.
-To this group the following skeletal divisions belong: 
-
-* _Skull_
-* _Vertebral Column_
-* _Pelvic Girdle_
-
-The functionality of the forms for adding such data can be found on the following page : 
-
-[Entry form for coherent skeletal divisions](Entry form for coherent skeletal division)
-
-**Adding Skeletal Division**
-
-The difference that we are adding here only one skeletal division, which contains the selected bone organs.
-
-[Entry form for skeletal divisions](Entry form for skeletal regions)
-
-**Adding Bone Organs**
-
-For each tab on the skeletal inventory profile page, there exists one bone organ adder interface, that allows the addition of the bone organs of the skeletal regions. The usage of the interface is self-explanatory.
-
-
-
 ---
 [![](images/leftArrow.png)](User Manual)
