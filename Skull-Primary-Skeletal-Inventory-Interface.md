@@ -55,7 +55,8 @@ The rule is that if a new skull wanted to be created, then at least a _Viscerocr
 or we have to add at least one bone organ to the newly created skeletal division.
 
 
-
+----
+[![](images/leftArrow.png)](Skeletal Inventory User Manual)
 
 
 
