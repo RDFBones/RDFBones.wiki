@@ -27,7 +27,7 @@ The following pages explain the usage of the different skeletal regions:
 * [[Shoulder Girdle | Shoulder Girdle Primary Skeletal Inventory Interface ]]
 * [[Upper Limb | Upper Limb Primary Skeletal Inventory Interface ]]
 * [[Vertebral Column | Vertebral Column Primary Skeletal Inventory Interface ]]
-* [[Thorax | Vertebral Column Primary Skeletal Inventory Interface ]]
+* [[Thorax | Thorax Primary Skeletal Inventory Interface ]]
 * [[Bony Pelvis | Bony Pelvis Primary Skeletal Inventory Interface ]]
 * [[Lower Limb | Lower Limb Primary Skeletal Inventory Interface ]]
 
