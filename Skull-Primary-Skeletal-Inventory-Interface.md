@@ -1,19 +1,18 @@
-The Skull, just like [[Vertebral Column | Vertebral Column Primary Skeletal Inventory Interface]] and [[Bony Pelvis | Bony Pelvis Primary Skeletal Inventory Interface]], is not a bone organ but a skeletal subdivision. The peculiarity of the Skull and the above mentioned two subdivisions, that they do not consist of bone organs, but from other skeletal subdivisions, and these 'sub' subdivisions consist of bone organs. Thus the skeletal inventory profile page offers the three different possibilities, namely to add complete skull, complete subdivisions of skull (_Neurocranium_ or _Viscerocranium_), or individual bone organs of these 'sub' subdivisions.
+The _Skull_, just like [[Vertebral Column | Vertebral Column Primary Skeletal Inventory Interface]] and [[Bony Pelvis | Bony Pelvis Primary Skeletal Inventory Interface]], is not a bone organ but a skeletal subdivision. The peculiarity of the _Skull_ and the above mentioned two subdivisions, that they do not consist of bone organs, but from other skeletal subdivisions, and these 'sub' subdivisions consist of bone organs. Thus the skeletal inventory profile page offers three different possibilities, namely to add complete _Skull_, complete subdivisions of _Skull_ (_Neurocranium_ or _Viscerocranium_), or individual bone organs of these 'sub' subdivisions.
 
-### Content of skull tab ###
+### Content of _Skull_ tab ###
 
 ![screen shot 2016-09-19 at 00 31 54](https://cloud.githubusercontent.com/assets/7580884/18619580/7f28400c-7e00-11e6-8c03-e9ef2c1c8110.png)
 
-**Figure:** Three fields of the skull tab
+**Figure:** Three fields of the _Skull_ tab
 
-It can be seen on the previous image that there are three data fields, for the three possibilities. The following section explains the function of the corresponding entry forms.
+It can be seen on the previous image, there are three data fields for the three possibilities. The following section explains the function of the corresponding entry forms, which can be called from the plus button on the top each field.
 
 ### Adding Single Bones ###
 
-If the user clicks on the small plus image next the _Single Bones of Skull_ label, the following entry form for can be seen.
 
 ![screen shot 2016-09-18 at 23 34 07](https://cloud.githubusercontent.com/assets/7580884/18619275/6ab3a204-7df8-11e6-80e4-57635f7e7f47.png)
-**Figure:** Single bone entry form for Skull
+**Figure:** Single bone entry form for _Skull_
 
 The image above shows the state when a _Mandible_ is added. The interface then offers a selector element that let the user select if the bone is complete or partly present. We should note there are some bones, such as _Lacrimal Bone_, from which there are left and right one. Thus there is the possibility to add the left, the right or the general one in the case if it is not decidable if the bone organ is the left or the right is.
 
@@ -30,7 +29,7 @@ The interface offers at the beginning the selection of the skeletal subdivision 
 
 **Figure:** Skeletal Subdivision Selector
 
-After the selection, the bone organs of the selected subdivision appear, just like by the single bones.
+After the selection, the bone organs of the selected subdivision appear, just like by the single bone entry form.
 
 ![screen shot 2016-09-18 at 23 42 34](https://cloud.githubusercontent.com/assets/7580884/18619322/9b84c326-7df9-11e6-89a0-1a0431e61afd.png)
 
@@ -41,15 +40,15 @@ Important that here it is allowed to add only one from each bone. So after the s
 ![screen shot 2016-09-18 at 23 44 38](https://cloud.githubusercontent.com/assets/7580884/18619333/e297eef0-7df9-11e6-954a-558c00400776.png)
 **Figure:** Added _Occipital Bone_
 
-Moreover the list icon next to the _Frontal Bone_ indicates that there are existing _Frontal Bones_ added to the skeletal inventory, thus they can be selected as well.
+Moreover the list icon next to the _Frontal Bone_ indicates that there are existing _Frontal Bones_ added to the skeletal inventory, thus it is possible to choose if an existing or newly is added.
 
-### Adding complete Skull
+### Adding complete _Skull_
 
 The addition of complete _Skull_ have almost the same interface as the previous ones. 
 
 ![screen shot 2016-09-18 at 23 48 53](https://cloud.githubusercontent.com/assets/7580884/18619355/85a75522-7dfa-11e6-819b-04ee4485316c.png)
 
-The rule is that if a new skull wanted to be created, then at least a _Viscerocranium_ or _Neurocranium_ has to be added as well. And to add any of these, either an existing have to selected (by the _Neurocranium_ it is possible) 
+The rule is, if a new _Skull_ wanted to be created, then at least a _Viscerocranium_ or a _Neurocranium_ has to be added as well. And to add any of these, either an existing one has to be selected (which is by the _Neurocranium_ possible) 
 
 ![screen shot 2016-09-18 at 23 51 20](https://cloud.githubusercontent.com/assets/7580884/18619383/ddfc9c50-7dfa-11e6-8aef-e0ca8ca0026d.png)
 **Figure:** After the clicking on the list icon next _Neurocranium_
