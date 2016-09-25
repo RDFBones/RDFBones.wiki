@@ -1,4 +1,4 @@
-The web applications can be divided structurally into two main parts. The first is the **front-end**, which incorporates the webpages that allows the user to browse, add and edit data. The second part is the back-end, which is basically the server code that processes requests, perform the necessary data operations, queries and assembles the response page. 
+The web applications can be divided structurally into two main parts. The first is the **front-end**, which incorporates the webpages that allows the user to browse, add and edit data. The second part is the **back-end**, which is basically the server code that processes requests, perform the necessary data operations, queries and assembles the response page. 
 
 However I do not want to discuss the front-end and back-end separately, because they are dependent, but I would to organise the documentation so the at first the data display, and secondly the data input is discussed.
 
