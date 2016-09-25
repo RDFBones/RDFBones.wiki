@@ -1,4 +1,4 @@
-[![](images/leftArrow.png)](VIVO Documentation Main Page)
+###Under Construction###
 
 
 In the case of RDF Store based web applications the data scheme (ontology) is defined in triples as well as the data. This means in contrast with the relational databases the extension of the data scheme can be done just like adding new data. Moreover it is possible to query the data scheme we can browse the ontology as well.
