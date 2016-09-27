@@ -12,8 +12,7 @@ The _Upper Limb_ tab contains the following skeletal subdivisions:
 
 ### Adding skeletal subdivisions###
 
-From each of the above mentioned four skeletal subdivisions, there exist left and right sets.
-
+Each above mentioned skeletal divisions contains a particular set of bone organs. From each of these, there are left and right set :
 * Skeleton of forearm
  * Skeleton of left forearm
  * Skeleton of right forearm
@@ -27,6 +26,13 @@ From each of the above mentioned four skeletal subdivisions, there exist left an
  * Set of phalanges of left hand
  * Set of phalanges of right hand
 
+The user is offered to all the three possibilities : 
+
+![screen shot 2016-09-28 at 01 23 03](https://cloud.githubusercontent.com/assets/7580884/18895865/3fb754ac-851d-11e6-8372-b04ddd439d0b.png)
+
+**Figure** : Selecting the skeletal division
+
+The last option, the _Skeleton of forearm_ contains all the bone organs of the _Skeleton of left forearm_ and _Skeleton of right forearm_ as well. After the selection the bone organs are listed and they can be added. The added bone organs then are associated with the instance of the selected skeletal division instance.
 
 ### Adding Single Bones ###
 
