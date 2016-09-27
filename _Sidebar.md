@@ -1,6 +1,5 @@
 [[Home | Home]]
 
-[[User guide | User-documentation]]
 
 [[Technical documentation | Technical-documentation]] 
 * [[Program Startup|Program-Startup]]
