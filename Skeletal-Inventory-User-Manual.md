@@ -6,7 +6,7 @@ Between the menu elements the _Skeletal Inventories_ appear. Clicking on the lin
 
 **Figure:** Menu Page for Skeletal Inventories
 
-The page offers list, where the type of the new skeletal inventory can be selected. Furthermore there is a list that displays the existing skeletal inventories. Initially the following three types of skeletal inventories can be added:
+The page offers list box, where the type of the new skeletal inventory can be selected. Furthermore there is a list that displays the existing skeletal inventories. Initially the following three types of skeletal inventories can be added:
 
 ![screen shot 2016-09-27 at 21 33 43](https://cloud.githubusercontent.com/assets/7580884/18888826/48a86a92-84fa-11e6-89dc-be6babd38b36.png)
 
@@ -68,7 +68,7 @@ The links of the data entry :
 
 ![screen shot 2016-09-05 at 18 08 38](https://cloud.githubusercontent.com/assets/7580884/18253296/cb4a7102-7393-11e6-9c08-b8ebe6093976.png)
 
-This page is has at the beginning the same elements. Moreover there is additionally the possibility for adding description to the bone organ, and setting its completeness state.
+This page type contains as well the link to the skeletal inventory, label field, and the field to add images. Moreover there is the possibility to add description and to set its completeness state.
 
 ---
 [![](images/leftArrow.png)](User Manual)
