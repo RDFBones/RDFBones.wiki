@@ -6,7 +6,7 @@ Between the menu elements the _Skeletal Inventories_ appear. Clicking on the lin
 
 **Figure:** Menu Page for Skeletal Inventories
 
-The page offers list box, where the type of the new skeletal inventory can be selected. Furthermore there is a list that displays the existing skeletal inventories. Initially the following three types of skeletal inventories can be added:
+The page offers list box, where the type of the new skeletal inventory can be selected. :more, there is a list that displays the existing skeletal inventories. Initially the following three types of skeletal inventories can be added:
 
 ![screen shot 2016-09-27 at 21 33 43](https://cloud.githubusercontent.com/assets/7580884/18888826/48a86a92-84fa-11e6-89dc-be6babd38b36.png)
 
@@ -16,7 +16,7 @@ It is important to note that _Primary SkeletalInventory_ is identical to the _Pr
 
 ### Primary Skeletal Inventory for fresh bone material ###
 
-The profile page for _Primary Skeletal Inventory for fresh bone material_ organise the bones in seven tabs: 
+The profile page for _Primary Skeletal Inventory for fresh bone material_ organises the bones in seven tabs: 
 
 ![screen shot 2016-09-19 at 00 14 40](https://cloud.githubusercontent.com/assets/7580884/18619490/27cab8f0-7dfe-11e6-943a-530c3162d66c.png)
 **Figure:** Skeletal Region Tabs
