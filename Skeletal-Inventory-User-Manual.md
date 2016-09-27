@@ -6,7 +6,8 @@ Between the menu elements the _Skeletal Inventories_ appear. Clicking on the lin
 
 **Figure:** Menu Page for Skeletal Inventories
 
-The page offers list box, where the type of the new skeletal inventory can be selected. :more, there is a list that displays the existing skeletal inventories. Initially the following three types of skeletal inventories can be added:
+
+The page offers a list, where the type of the new skeletal inventory can be selected. Furthermore, there is a list that displays the existing skeletal inventories. Initially the following three types of skeletal inventories can be added:
 
 ![screen shot 2016-09-27 at 21 33 43](https://cloud.githubusercontent.com/assets/7580884/18888826/48a86a92-84fa-11e6-89dc-be6babd38b36.png)
 
@@ -33,12 +34,13 @@ The following pages explain the usage of the page of the different skeletal regi
 
 ### Primary Skeletal Inventory for dry bone material ###
 
-This type of skeletal inventory allows the user to add the _Bony Parts_ of the bone organs. The page structure is 
-really similar to the page of the primary skeletal inventory for fresh bones, and based on the previous explanations it can be easily used. The only difference, which just makes the usage simpler, that in this case only single bones can be added.
+
+This type of skeletal inventory allows the user to add the _Bony Parts_ of the bone organs. The page structure is really similar, and based on the previous explanations it can be easily used. The only difference, which just makes the usage simpler, that in this case only single bones can be added.
+
 
 ### Sub Profile Pages ###
 
-As we have seen there are three levels of skeletal elements to add. For all these three types, there are different profile pages, which can be called from the skeletal inventory profile pages, by clicking on the edit button of the entries.
+There are three levels of skeletal elements to add. For all these three types, there are different profile pages, which can be called from the skeletal inventory profile pages, by clicking on the edit button of the entries.
 
 **Coherent Skeletal Division**
 
@@ -46,29 +48,29 @@ The profile page for _Coherent Skeletal Divisions_ has the following layout:
 
 ![screen shot 2016-09-05 at 17 46 02](https://cloud.githubusercontent.com/assets/7580884/18252819/e7576c54-7390-11e6-816c-b412ac0a7bb7.png)
 
-The first field is link to the skeletal inventory profile page, where the division belongs to. The second field is for the label, which is editable on page. The third field lets the user add images without loading new type of pages. Finally there is the data table that contains each sub skeletal subdivisions.
+The first field contains a link to the skeletal inventory profile page that the division belongs to. The second field is for the label, which is editable on page. The third field is for the images, which is editable as well on the page. Finally, there is a data table that contains skeletal subdivisions which the skeletal division consists of.
 
-The links of the data entries of the data table _Systemic Parts_: 
-* Edit Link : Jump to the profile page of the sub skeletal division
-* Delete Link : Delete the whole sub skeletal division with all of its bone organs
-* X - Link : Delete the sub skeletal subdivision just from the coherent skeletal division
+The following types of links appear in the data table _Systemic Parts_: 
+* Edit Link : Jump to the profile page of the skeletal subdivision
+* Delete Link : Delete the whole skeletal subdivision, with all of its bone organs
+* X - Link : Disassociate the skeletal subdivision from the coherent skeletal division, without deleting it
 
 **Skeletal Subdivision**
 
 ![screen shot 2016-09-05 at 18 04 19](https://cloud.githubusercontent.com/assets/7580884/18253215/3c023912-7393-11e6-934e-6d677d7227b6.png)
 
-This page has exactly the same structure like the previous, the only difference that the data table lists the bone organs. 
+This page has exactly the same structure as the previous, the only difference is that the data table lists the bone organs. 
 
 The links of the data entry : 
 * Edit Link : Jump to the profile page of the bone organ
 * Delete Link : Delete the bone organ
-* X - Link : Delete the bone organ just from the skeletal subdivision
+* X - Link : Disassociate the bone organ from the skeletal subdivision, without deleting it
 
 **Bone Organ**
 
 ![screen shot 2016-09-05 at 18 08 38](https://cloud.githubusercontent.com/assets/7580884/18253296/cb4a7102-7393-11e6-9c08-b8ebe6093976.png)
 
-This page type contains as well the link to the skeletal inventory, label field, and the field to add images. Moreover there is the possibility to add description and to set its completeness state.
+This page is, again, the same. In addition, it contains options for adding description to the bone organ and setting the completeness value.
 
 ---
 [![](images/leftArrow.png)](User Manual)
