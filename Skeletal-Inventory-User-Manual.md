@@ -34,9 +34,7 @@ The following pages explain the usage of the page of the different skeletal regi
 ### Primary Skeletal Inventory for dry bone material ###
 
 This type of skeletal inventory allows the user to add the _Bony Parts_ of the bone organs. The page structure is 
-really similar, and based on the previous explanations it can be easily used. The only difference, which just makes
-the usage simpler, that in this case only single bones can be added.
-
+really similar to page of the primary skeletal inventory for fresh bones, and based on the previous explanations it can be easily used. The only difference, which just makes the usage simpler, that in this case only single bones can be added.
 
 ### Sub Profile Pages ###
 
