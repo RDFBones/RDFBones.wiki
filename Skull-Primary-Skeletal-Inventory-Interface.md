@@ -19,10 +19,10 @@ It can be seen on the previous image that there are three data fields for the th
 ![screen shot 2016-09-18 at 23 34 07](https://cloud.githubusercontent.com/assets/7580884/18619275/6ab3a204-7df8-11e6-80e4-57635f7e7f47.png)
 **Figure:** Single bone entry form for _Skull_
 
-The image above shows the state when a _Mandible_ is added. The interface then offers a selector element that lets the user select if the bone is complete or partly present. We should note that there are some bones, such as the _Lacrimal Bone_, for which there are left and right variants. Thus, there is the possibility to add the left, the right or the general one in the case if it is not decidable if the bone organ is the left or the right one.
+The image above shows the state of the webpage when a _Mandible_ is added. The interface then offers a selector element that lets the user select if the bone is complete or partly present. We should note that there are some bones, such as the _Lacrimal Bone_, for which there are left and right variants. Thus, there is the possibility to add the left, the right or the neutral (neither left, nor right) one in the case if it is not decidable if the bone organ is the left or the right one.
 
 ![screen shot 2016-09-18 at 23 38 14](https://cloud.githubusercontent.com/assets/7580884/18619295/fd3592fe-7df8-11e6-8812-8293feca9837.png)
-**Figure:** Selector for symmetric bones
+**Figure:** Selector for paired bones
 
 Moreover in the case a bone organ was added, the selector field does not disappear, thus it is possible to add arbitrary many bones from the same type.
 
@@ -38,9 +38,9 @@ After the selection, the bone organs of the selected subdivision appear, just li
 
 ![screen shot 2016-09-18 at 23 42 34](https://cloud.githubusercontent.com/assets/7580884/18619322/9b84c326-7df9-11e6-89a0-1a0431e61afd.png)
 
-**Figure:** Adding skeletal divisions
+**Figure:** Adding bone organs of the selected skeletal division
 
-It is important to note that here it is allowed to add just one instance of each bone. So after the selection, the bone organ selector field disappears. 
+It is important to note that here it is allowed to add just one instance of each bone. So after the selection, the bone organ selector field disappears. However in the case of paired bones, the interface allows to add both the left bones.
 
 ![screen shot 2016-09-18 at 23 44 38](https://cloud.githubusercontent.com/assets/7580884/18619333/e297eef0-7df9-11e6-954a-558c00400776.png)
 **Figure:** Added _Occipital Bone_
@@ -48,7 +48,6 @@ It is important to note that here it is allowed to add just one instance of each
 Moreover, the list icon next to the _Frontal Bone_ indicates that there are existing _Frontal Bones_ added to the skeletal inventory, thus it is possible to choose if an existing bone is to be selected or a new entry to be added.
 
 After the submission, the application automatically creates an instance representing the skeletal subdivision and connects the added bone organs to it.
-
 
 ### Adding Coherent Skeletal Division
 
