@@ -1,4 +1,4 @@
-The Vertebral Column tab looks the same, and their entry forms are working exactly the same way as the by [[Skull | Skull Primary Skeletal Inventory Interface]].
+The Vertebral Column tab looks the same, and its entry forms are working exactly the same way, as the one for the [[Skull | Skull Primary Skeletal Inventory Interface]].
 
 The Vertebral Column is divided into the following skeletal subdivisions: 
 
