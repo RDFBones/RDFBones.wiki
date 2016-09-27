@@ -15,17 +15,17 @@ The _Upper Limb_ tab contains the following skeletal subdivisions:
 From each of the above mentioned four skeletal subdivisions, there exist left and right sets.
 
 * Skeleton of forearm
-* * Skeleton of left forearm
-* * Skeleton of right forearm
+ * Skeleton of left forearm
+ * Skeleton of right forearm
 * Set of carpal Bones
-* * Set of left carpal bones
-* * Set of right carpal bones
+ * Set of left carpal bones
+ * Set of right carpal bones
 * Set of metacarpal bones
-* * Set of left metacarpal bones
-* * Set of right metacarpal bones
+ * Set of left metacarpal bones
+ * Set of right metacarpal bones
 * Set of phalanges of hand
-* * Set of phalanges of left hand
-* * Set of phalanges of right hand
+ * Set of phalanges of left hand
+ * Set of phalanges of right hand
 
 
 ### Adding Single Bones ###
