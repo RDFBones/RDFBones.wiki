@@ -46,7 +46,7 @@ The profile page for _Coherent Skeletal Divisions_ has the following layout:
 
 ![screen shot 2016-09-05 at 17 46 02](https://cloud.githubusercontent.com/assets/7580884/18252819/e7576c54-7390-11e6-816c-b412ac0a7bb7.png)
 
-The first field is link to the skeletal inventory profile page, where the division belongs to. The second field is for the label, which is editable on page. The third field is for the images, which is editable as well on the page. Finally the data table that contains each sub skeletal subdivisions, which the skeletal division consists of.
+The first field is link to the skeletal inventory profile page, where the division belongs to. The second field is for the label, which is editable on page. The third field lets the user add images without loading new type of pages. Finally there is the data table that contains each sub skeletal subdivisions.
 
 The links of the data entries of the data table _Systemic Parts_: 
 * Edit Link : Jump to the profile page of the sub skeletal division
