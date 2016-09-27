@@ -1,4 +1,9 @@
-The _Skull_, just like the [[Vertebral Column | Vertebral Column Primary Skeletal Inventory Interface]] and the [[Bony Pelvis | Bony Pelvis Primary Skeletal Inventory Interface]], is not a bone organ but a skeletal subdivision. The peculiarity of the _Skull_ and the above mentioned two subdivisions is, that they do not consist of bone organs, but of other skeletal subdivisions, and these 'sub' subdivisions consist of bone organs. These skeletal divisions are called in the documentation coherent skeletal divisions. So the skeletal inventory profile page offers three different possibilities, namely to add a complete _Skull_, complete subdivisions of _Skull_ (_Neurocranium_ or _Viscerocranium_), or individual bone organs of these 'sub' subdivisions.
+The _Skull_, just like the [[Vertebral Column | Vertebral Column Primary Skeletal Inventory Interface]] and the [[Bony Pelvis | Bony Pelvis Primary Skeletal Inventory Interface]], is not a bone organ but a skeletal subdivision. The peculiarity of the _Skull_ and the above mentioned two subdivisions is, that they do not consist of bone organs, but of other skeletal subdivisions, and these 'sub' subdivisions consist of bone organs. These skeletal divisions are called in the documentation coherent skeletal divisions. 
+So the skeletal inventory profile page offers the following three different possibilities: 
+
+1. Adding single bones, which let the user add any bone organ, without associating it to any skeletal subdivision.
+2. Adding skeletal subdivisions, where the page offers the bone organs of the skeletal division to select. Here the selected ones are associated with the automatically created skeletal subdivision instance. 
+3. Adding coherent skeletal divisions, where the page offers the skeletal 'sub' subdivisions of the coherent skeletal division. In order to select a 'sub' subdivision, it is necessary to select its bone organs, just like in the previous case. Then the added 'sub' subdivisions are associated with the automatically created coherent skeletal division instance. 
 
 ### Content of _Skull_ tab ###
 
