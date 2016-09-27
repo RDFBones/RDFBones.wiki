@@ -8,7 +8,7 @@ Between the menu elements the _Skeletal Inventories_ appear. Clicking on the lin
 
 The page offers list, where the type of the new skeletal inventory can be selected. Furthermore there is a list that displays the existing skeletal inventories. Initially the following three types of skeletal inventories can be added:
 
-![screen shot 2016-09-18 at 22 21 54](https://cloud.githubusercontent.com/assets/7580884/18618806/52485e44-7dee-11e6-8146-b883e6b2dea4.png)
+![screen shot 2016-09-27 at 21 33 43](https://cloud.githubusercontent.com/assets/7580884/18888826/48a86a92-84fa-11e6-89dc-be6babd38b36.png)
 
 **Figure:** Types of Primary Skeletal Inventories
 
