@@ -68,7 +68,7 @@ The links of the data entry :
 
 ![screen shot 2016-09-05 at 18 08 38](https://cloud.githubusercontent.com/assets/7580884/18253296/cb4a7102-7393-11e6-9c08-b8ebe6093976.png)
 
-This page is has at the beginning the same elements. Moreover there is and additional the possibility for adding description to the bone organ, and setting the completeness value.
+This page is has at the beginning the same elements. Moreover there is an additional the possibility for adding description to the bone organ, and setting the completeness value.
 
 ---
 [![](images/leftArrow.png)](User Manual)
