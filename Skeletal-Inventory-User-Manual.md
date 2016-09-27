@@ -34,7 +34,7 @@ The following pages explain the usage of the page of the different skeletal regi
 ### Primary Skeletal Inventory for dry bone material ###
 
 This type of skeletal inventory allows the user to add the _Bony Parts_ of the bone organs. The page structure is 
-really similar to page of the primary skeletal inventory for fresh bones, and based on the previous explanations it can be easily used. The only difference, which just makes the usage simpler, that in this case only single bones can be added.
+really similar to the page of the primary skeletal inventory for fresh bones, and based on the previous explanations it can be easily used. The only difference, which just makes the usage simpler, that in this case only single bones can be added.
 
 ### Sub Profile Pages ###
 
@@ -68,7 +68,7 @@ The links of the data entry :
 
 ![screen shot 2016-09-05 at 18 08 38](https://cloud.githubusercontent.com/assets/7580884/18253296/cb4a7102-7393-11e6-9c08-b8ebe6093976.png)
 
-This page is again the same. Moreover there is additionally the possibility for adding description to the bone organ, and setting the completeness value.
+This page is has at the beginning the same elements. Moreover there is and additional the possibility for adding description to the bone organ, and setting the completeness value.
 
 ---
 [![](images/leftArrow.png)](User Manual)
