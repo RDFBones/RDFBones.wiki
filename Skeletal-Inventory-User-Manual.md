@@ -7,7 +7,7 @@ Between the menu elements the _Skeletal Inventories_ appear. Clicking on the lin
 **Figure:** Menu Page for Skeletal Inventories
 
 
-The page offers a list, where the type of the new skeletal inventory can be selected. Furthermore, there is a list that displays the existing skeletal inventories. Initially the following three types of skeletal inventories can be added:
+The page offers list box, where the type of the new skeletal inventory can be selected. Furthermore, there is a list that displays the existing skeletal inventories. Initially the following three types of skeletal inventories can be added:
 
 ![screen shot 2016-09-27 at 21 33 43](https://cloud.githubusercontent.com/assets/7580884/18888826/48a86a92-84fa-11e6-89dc-be6babd38b36.png)
 
@@ -48,7 +48,7 @@ The profile page for _Coherent Skeletal Divisions_ has the following layout:
 
 ![screen shot 2016-09-05 at 17 46 02](https://cloud.githubusercontent.com/assets/7580884/18252819/e7576c54-7390-11e6-816c-b412ac0a7bb7.png)
 
-The first field contains a link to the skeletal inventory profile page that the division belongs to. The second field is for the label, which is editable on page. The third field is for the images, which is editable as well on the page. Finally, there is a data table that contains skeletal subdivisions which the skeletal division consists of.
+The first field is link to the skeletal inventory profile page, where the division belongs to. The second field is for the label, which is editable on page. The third field lets the user add images without loading new pages. Finally there is the data table that contains each sub skeletal subdivisions.
 
 The following types of links appear in the data table _Systemic Parts_: 
 * Edit Link : Jump to the profile page of the skeletal subdivision
@@ -70,7 +70,8 @@ The links of the data entry :
 
 ![screen shot 2016-09-05 at 18 08 38](https://cloud.githubusercontent.com/assets/7580884/18253296/cb4a7102-7393-11e6-9c08-b8ebe6093976.png)
 
-This page is, again, the same. In addition, it contains options for adding description to the bone organ and setting the completeness value.
+This page type contains as well the link to the skeletal inventory, label field, and the field to add images. Moreover there is the possibility to add description and to set its completeness state.
+
 
 ---
 [![](images/leftArrow.png)](User Manual)
