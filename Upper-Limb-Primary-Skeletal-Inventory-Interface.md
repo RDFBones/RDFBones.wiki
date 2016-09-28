@@ -12,7 +12,8 @@ The _Upper Limb_ tab contains the following skeletal subdivisions:
 
 ### Adding skeletal subdivisions###
 
-Each above mentioned skeletal divisions contains a particular set of bone organs. From each of these, there are left and right set :
+Each above mentioned skeletal divisions consist of a particular set of bone organs. However each skeletal division can be divided into left and right set.
+
 * Skeleton of forearm
  * Skeleton of left forearm
  * Skeleton of right forearm
@@ -26,13 +27,25 @@ Each above mentioned skeletal divisions contains a particular set of bone organs
  * Set of phalanges of left hand
  * Set of phalanges of right hand
 
-The user is offered to all the three possibilities : 
+On the entry at beginning the user is offered to all the three possibilities : 
 
 ![screen shot 2016-09-28 at 01 23 03](https://cloud.githubusercontent.com/assets/7580884/18895865/3fb754ac-851d-11e6-8372-b04ddd439d0b.png)
 
 **Figure** : Selecting the skeletal division
 
-The last option, the _Skeleton of forearm_ contains all the bone organs of the _Skeleton of left forearm_ and _Skeleton of right forearm_ as well. After the selection the bone organs are listed and they can be added. The added bone organs then are associated with the instance of the selected skeletal division instance.
+If the left or right set is selected, only their bone organs are offered.
+
+![screen shot 2016-09-28 at 01 23 18](https://cloud.githubusercontent.com/assets/7580884/18895959/e68ea1cc-851d-11e6-9941-23915f8f4c86.png)
+
+**Figure** : Bone organs of skeleton of right forearm
+
+But if the _Skeleton of forearm_ is selected, then it is possible to select both the left, right and neutral bone organs by means of the selector field.
+
+![screen shot 2016-09-28 at 01 58 54](https://cloud.githubusercontent.com/assets/7580884/18896091/26165bc2-851f-11e6-92d4-11e301dc95ae.png)
+
+**Figure** : Bone organs of Skeleton of forearm 
+
+Finally added bone organs then are associated with the instance of the selected skeletal division instance. The goal is that the user can store that the added bone organs are coming from the same individual.
 
 ### Adding Single Bones ###
 
