@@ -1,7 +1,7 @@
 In this article the following definition is discussed: 
 
 ![screen shot 2016-09-29 at 17 13 15](https://cloud.githubusercontent.com/assets/7580884/18959911/11dd189a-8668-11e6-98ed-40c9e0c67376.png)
-**Figure_** Data input process definition for planning
+**Figure:** Data input process definition for planning
 
 
 Adding new data to an individual in VIVO consists of the following steps:
@@ -9,9 +9,9 @@ Adding new data to an individual in VIVO consists of the following steps:
 1. Calling the custom entry form (client)
 2. Processing the request and sending out the entry form (server)
 3. Filling out the form and submitting (client)
-4. Processing the submission, creating the data and redirect to a profile page (server)
+4. Processing the submission, creating the data and redirecting to a profile page (server)
 
-In the figure at the beginning the nodes of the graph has different colours and form, which have the following meaning:
+In the figure at the beginning the nodes of the graph have different colours and form, which have the following meaning:
 
 Form
 * Ellipse - Class
