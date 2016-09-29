@@ -5,6 +5,7 @@
 
 [Executing Investigations II](Executing Investigations II)
 
+[Investigation Workflow VIVO](Investigation Workflow VIVO)
 
 ---
 
