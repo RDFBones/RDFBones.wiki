@@ -20,7 +20,7 @@ After comes the selection of the inputs for the specimen collection process by s
 ![screen shot 2016-09-29 at 17 36 44](https://cloud.githubusercontent.com/assets/7580884/18960827/508a4f92-866b-11e6-98fa-4b4a10e857c5.png)
 **Figure:** Specimen Collection Process Input and Output Selection 
 
-Since the descriptor graph for the skeletal inventory selection is more complex detailed description is provided: 
+Since the descriptor graph for the skeletal inventory selection is more complex, a detailed description is provided: 
 
 [Specimen Collection Process Input Selection](Specimen Collection Process Input Selection)
 
