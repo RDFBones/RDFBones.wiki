@@ -11,7 +11,7 @@ Adding new data to an individual in VIVO consists of the following steps:
 3. Filling out the form and submitting (client)
 4. Processing the submission, creating the data and redirecting to a profile page (server)
 
-In the figure at the beginning the nodes of the graph have different colours and form, which have the following meaning:
+The nodes of the descriptor graph have different colours and form, which have the following meaning:
 
 Form
 * Ellipse - Class
