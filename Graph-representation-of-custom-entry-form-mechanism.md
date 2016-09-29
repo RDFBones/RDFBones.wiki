@@ -13,19 +13,20 @@ Adding new data to an individual in VIVO consists of the following steps:
 
 The nodes of the descriptor graph have different colours and form, which have the following meaning:
 
-Form
+**Form**
+
 * Ellipse - Class
 * Square - Instance
 
-Colour
+**Colour**
 
 * Light red - Input instance (the instance to the new data has to be added)
 * Light yellow - New instance (the server has to generate a new URI)
-* Red - Element that appear on the interface as selection
+* Red - Element that appear on the interface as selector
 
-Moreover the graph itself defines a set of constraints. If there is a path between an input variable (light red) and a variable on the interface (red), then by the entry form loading (2.step) the server has to evaluate it as a SPARQL query so that the entry form can display the appropriate values.
+Moreover the graph itself defines a set of constraints. If there is a path between an input variable (light red) and a variable on the interface (red), then by the entry form loading (2.step) the server has to evaluate it as a SPARQL query. The result of the query will be displayed on the entry form on the corresponding elements.
 
-The following images shows the whole process of data input : 
+The following images shows the process of data input mechanism : 
 
 ![screen shot 2016-09-29 at 17 26 20](https://cloud.githubusercontent.com/assets/7580884/18960394/dd6c4732-8669-11e6-9769-4546f96a2c1f.png)
 
