@@ -24,4 +24,8 @@ Since the first graph on the previous image is more complex the previous ones, a
 
 [Specimen Collection Process Input Selection](Specimen Collection Process Input Selection)
 
+Finally comes the addition of assay to the specimen:
 
+![screen shot 2016-09-29 at 18 08 46](https://cloud.githubusercontent.com/assets/7580884/18962112/c79180a2-866f-11e6-9a0b-c3d087b968c9.png)
+
+**Figure** Adding assay to specimen
