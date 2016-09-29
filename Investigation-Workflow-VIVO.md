@@ -11,3 +11,13 @@ The following page provides a detailed description of how the graphs of the cust
 
 [Graph representation of custom entry form mechanism](Graph representation of custom entry form mechanism) 
 
+The following images show the addition of plan and specimen collection process(es).
+
+![screen shot 2016-09-29 at 17 32 20](https://cloud.githubusercontent.com/assets/7580884/18960636/b783334a-866a-11e6-8ef2-a510ec7d4732.png)
+
+After comes the selection of the inputs for the specimen collection process based on skeletal inventory.
+
+![screen shot 2016-09-29 at 17 36 44](https://cloud.githubusercontent.com/assets/7580884/18960827/508a4f92-866b-11e6-98fa-4b4a10e857c5.png)
+
+
+
