@@ -1,0 +1,1 @@
+The aim of the document is to explain roughly how the data input works based on ontology extension. The document incorporates information about the scheme of the extensions that works properly with the interface. 
