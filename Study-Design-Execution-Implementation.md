@@ -67,8 +67,7 @@ This object has as well the same structure as the form and the data model. The d
 The type of the ?studyDesignExecution will be queried based on the ?subjectUri field of the input data.
 
 
-
-![screen shot 2017-02-18 at 23 51 11](https://cloud.githubusercontent.com/assets/7580884/23097482/3bb81c04-f635-11e6-88cf-1048d9699abc.png)
+![screen shot 2017-02-18 at 23 53 38](https://cloud.githubusercontent.com/assets/7580884/23097493/863ec886-f635-11e6-88bf-7b0752c09f85.png)
 
 **Figure 9** - The generated dataset
 
