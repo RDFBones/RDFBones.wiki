@@ -1,15 +1,16 @@
-The aim of the document is to explain roughly how the data input works based on ontology extension. The document incorporates information about the scheme of the extensions that works properly with the interface. 
+The aim of the document is to explain how the data input works based on ontology extensions.
+
+## Data model ##
 
 ![screen shot 2017-02-18 at 14 49 18](https://cloud.githubusercontent.com/assets/7580884/23093651/843b88ea-f5e9-11e6-85a1-ca03d620b6eb.png)
 
-**Figure 1** - Ontology for study execution 
+**Figure 1** - Scheme of ontology for study design execution 
 
-The data input works with the creation of the instance of the investigation class. In VIVO there is faux property for the property **OBO:BFO_00000051** "has part", with the name study design execution.
+The data input starts with the creation of an instance of the _Investigation_ class. In VIVO there is faux property for the property **OBO:BFO_00000051** "has part", with the name study design execution.
 
 ![screen shot 2017-02-18 at 14 59 35](https://cloud.githubusercontent.com/assets/7580884/23093708/e88f922c-f5ea-11e6-871e-d5efa1c49588.png)
 
 **Figure 2** - Profile page of investigation in VIVO
-
 
 To the faux property _study design execution_ creates the dataset defined in **Figure 1**. The custom entry form is advanced in a sense that it allows to add multiple assays, and multiple measurement datums and bone segments at once. 
 The following image illustrates the scheme of the dataset in a bit more detail. 
@@ -18,32 +19,43 @@ The following image illustrates the scheme of the dataset in a bit more detail.
 
 **Figure 3** - Data scheme of the form 
 
-The predicates are left out for the sake of simplicity, but from **Figure 1** and the variable names it is clear which arrow standa for which property. The triple surrounded with grey rectangle is the main triple (or graph). The variable _?subjectUri_ will the URI of the investigation, and the _?studyDesignExecution_ will be a new instance with the type defined by extension. 
+The predicates are omitted for the sake of simplicity, but from **Figure 1** and the variable names it is clear which arrow stands for which property. The single arrow means that this triple appear only ones in the resulting dataset, and the double line arrow in turn means, that it can appear multiple times. So to the study design execution multiple assays, and to one assay multiple measurement datums and bone segments can be assigned, while to one assay only specimen collection process and specimen belong.
 
-The predicate which connects the node ?studyDesignExecution with ?assay has a double line (called multitriple), because it indicates the in the final dataset, to the study design execution can belong to multiple assays. The single arrow denotes, that i.e to one assay belongs, only one specimen, and to one specimen only one specimen collection process. Also the most important message of **Figure 3**  that that the scheme of the custom entry form data is divided into sub graphs that are connected through multitriples. This results a tree data structure where the root is always a graph with the variable _?subjectUri_.
+The triple surrounded with grey rectangle is the main triple (or graph). The variable _?subjectUri_ will be the URI of the investigation, from whose profile page entry form has been called and the _?studyDesignExecution_ will be a new instance of the class defined in the extension. Thus this main graph do not appear on the interface at all.
 
-The following image aims to capture the content of **Figure 1** and **Figure 3**, and adding additional information regarding the data entry form. 
+The following image aims to capture the content of **Figure 1** and **Figure 3**, and adding additional information regarding the data entry form.
 
-![screen shot 2017-02-18 at 19 21 51](https://cloud.githubusercontent.com/assets/7580884/23095755/877e5b74-f60f-11e6-8ea2-8688f986a660.png)
+![screen shot 2017-02-18 at 20 48 10](https://cloud.githubusercontent.com/assets/7580884/23096380/a7678e0e-f61b-11e6-8f1c-a551e2cb79c7.png)
 
-**Figure 4** - Complete data model
+**Figure 4** - Complete data model 
 
-The variable _?subject_ is though an input, but it does not appear on the interface, because it has a constant value, namely the URI of instance from whose profile the entry form has been called. Since the form hierarchy has to follow the
-data structure, the first node appears on the interface is the _?assayType_. The assay types can be evaluated from the following query, where the input is the _?subjectUri_ and the output is the ?assayType.
+The image expresses as well that instances ?boneSegment and ?categoricalLabel are existing instances, since they are not the types of any class that are either on the interface or has to be evaluated.
 
-![screen shot 2017-02-18 at 19 49 17](https://cloud.githubusercontent.com/assets/7580884/23095950/6428fd24-f613-11e6-8b9f-ac4ea7d85fe3.png)
+## Form layout and functionality ##
 
-**Figure 5** - Query for assay types
-
-From the assay then the types of bone segments and measurement datums are dependent. Moreover from the measurement datum the categorical labels.
-
-The following image show the custom entry form layout: 
+To create this dataset the layout of the form is the following:
 
 ![screen shot 2017-02-18 at 11 45 52](https://cloud.githubusercontent.com/assets/7580884/23092638/d26df008-f5cf-11e6-8c77-27de4d6a817f.png)
+**Figure 5** - Form layout
 
+The data entry starts with the selection of the assay type. Then a subform appears which let the user select the bone segment and add the measurement datums.
+
+The first task of the form is to offer the assay that are defined in the extension for the subject investigation. To achieve this, the following query has to be performed.
+
+![screen shot 2017-02-18 at 20 54 17](https://cloud.githubusercontent.com/assets/7580884/23096419/6f2fd630-f61c-11e6-8cf2-4175e86e1d3b.png)
+
+**Figure 6** Getting assay types from ?subjectUri
+
+Further task of the form is to let the user select only the bone segments and measurement datums that are defined for the particular assay in the extension. These dependencies are defined in the following image:
+
+![screen shot 2017-02-18 at 20 55 46](https://cloud.githubusercontent.com/assets/7580884/23096438/a4328b5c-f61c-11e6-8c33-39d6c093ad53.png)
+
+**Figure 7** - Further dependencies on the form
 
 The form creates the following JSON object.
 
 ![screen shot 2017-02-18 at 15 41 24](https://cloud.githubusercontent.com/assets/7580884/23093988/07b490b6-f5f1-11e6-8bf9-94922e678b00.png)
 
-**Figure 4** - JSON object generated by the form filling
+**Figure 8** - JSON object generated by the form filling
+
+## Conclusion ##
