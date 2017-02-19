@@ -14,6 +14,8 @@ Where the dotted red arrows denote restrictions. The following image illustrates
 
 The predicate labels are omitted for the sake of simplicity, but from **Figure 1** and the variable names it is clear which arrow stands for which property. The single arrow means that this triple appears only ones in the resulting dataset, and the double line arrow in turn means, that it can appear multiple times. So since the predicate between the _?subjectUri_ (which will be investigation instance) and _?studyDesignExecution_ is a single arrow, only one study design execution instance will be created. To the study design execution in turn can be multiple assays defined, while to one assay multiple measurement datums and bone segments, and only one specimen collection process and specimen can belong.
 
+**This is the pattern that the investigation has to follow, so that the data input works with the current implementation**.
+
 The triple surrounded with grey rectangle is the main triple (or graph). The variable _?subjectUri_ will be the URI of the investigation, from whose profile page entry form has been called. The _?studyDesignExecution_ will be a new instance, and
 its type can be retrieved from the extension. Thus the main graph do not appear on the interface at all.
 
@@ -74,7 +76,7 @@ As this object arrives to the server, it starts substitute the values into graph
 
 ![screen shot 2017-02-19 at 13 14 56](https://cloud.githubusercontent.com/assets/7580884/23102841/e9f9e7b8-f6b0-11e6-8ef4-63db503e8f9d.png)
 
-**Figure 9** - The generated dataset
+**Figure 10** - The generated dataset
 
 Where the rectangles with _#_ denotes the new instances, and blue ellipses in turn the classes whose URI were evaluated through SPARQL queries.
 
