@@ -48,7 +48,7 @@ Important task of the form is to provide options of the selector fields based on
 
 The image shows the queries for the 4 dependencies:
 
-![screen shot 2017-02-18 at 22 47 00](https://cloud.githubusercontent.com/assets/7580884/23097118/389a3a1a-f62c-11e6-893e-af510ae3ad4b.png)
+![screen shot 2017-02-19 at 14 26 38](https://cloud.githubusercontent.com/assets/7580884/23103072/4d292a2a-f6b5-11e6-89b9-7552a71de00a.png)
 
 **Figure 6** - Form data dependencies
 
