@@ -39,7 +39,7 @@ The data entry form is advanced in a sense that it allows to add multiple assays
 
 The data entry starts with the selection of the assay type. After click the _Add_ button, a subform appears which let the user select the bone segment and add the measurement datums. The bone segments can be selected on pop up window, while for the measurement datums there is same type of subform adder like by the assay. The difference that the subform for the measurement datum contains only one selector for the categorical label.
 
-Important task of the form is to provide options of the selector fields based on the ontology extensions. The following four data dependency has to be considered by the form: 
+Important task of the form is to provide options of the selector fields based on the ontology extensions. The following four data dependencies has to be considered by the form: 
 
 1. Assay types from the investigation URI 
 2. From the selected assay the bone segments
