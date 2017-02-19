@@ -6,15 +6,13 @@ The following image shows the structure of extension for study design execution.
 
 **Figure 1** - Scheme of ontology for study design execution 
 
-Where the dotted red arrows denote restrictions.
-
-The data entry form is advanced in a sense that it allows to add multiple assays, and multiple measurement datums and bone segments at once. The following image illustrates the scheme of the dataset in a bit more detail addressing the cardinalities of data.
+Where the dotted red arrows denote restrictions. The following image illustrates the scheme of the dataset in a bit more detail addressing the cardinalities as well.
 
 ![screen shot 2017-02-18 at 11 30 06](https://cloud.githubusercontent.com/assets/7580884/23092530/a91c90c6-f5cd-11e6-8fd5-19e165c07e1f.png)
 
 **Figure 3** - Data model
 
-The predicate labels are omitted for the sake of simplicity, but from **Figure 1** and the variable names it is clear which arrow stands for which property. The single arrow means that this triple appears only ones in the resulting dataset, and the double line arrow in turn means, that it can appear multiple times. So since the predicate between the ?subjectUri (which will be investigation) only one ?studyDesignExecution will be created. To the ?studyDesignExecution in turn can be multiple assays defined, while to one assay multiple measurement datums and bone segments, and only one specimen collection process and specimen can belong.
+The predicate labels are omitted for the sake of simplicity, but from **Figure 1** and the variable names it is clear which arrow stands for which property. The single arrow means that this triple appears only ones in the resulting dataset, and the double line arrow in turn means, that it can appear multiple times. So since the predicate between the _?subjectUri_ (which will be investigation instance) and _?studyDesignExecution_ is a single arrow, only one study design execution instance will be created. To the study design execution in turn can be multiple assays defined, while to one assay multiple measurement datums and bone segments, and only one specimen collection process and specimen can belong.
 
 The triple surrounded with grey rectangle is the main triple (or graph). The variable _?subjectUri_ will be the URI of the investigation, from whose profile page entry form has been called. The _?studyDesignExecution_ will be a new instance, and
 its type can be retrieved from the extension. Thus the main graph do not appear on the interface at all.
@@ -29,21 +27,21 @@ Where the ellipses are classes and the rectangles are instances.
 
 ## Form layout and functionality ##
 
-The data input starts with the creation of an instance of the _Investigation_ class. In VIVO faux property has been created for the property **OBO:BFO_00000051** "has part", with the name _study design execution_.
+The data input starts with the creation of an instance of the _Investigation_ class. In VIVO a faux property has been created for the property **OBO:BFO_00000051** "has part", with the name _study design execution_.
 
 ![screen shot 2017-02-18 at 14 59 35](https://cloud.githubusercontent.com/assets/7580884/23093708/e88f922c-f5ea-11e6-871e-d5efa1c49588.png)
 
 **Figure 4** - Profile page of investigation in VIVO
 
-The custom entry form assigned to the faux property has the following layout:
+The data entry form is advanced in a sense that it allows to add multiple assays, measurement datums and bone segments at once.
 
 ![screen shot 2017-02-18 at 11 45 52](https://cloud.githubusercontent.com/assets/7580884/23092638/d26df008-f5cf-11e6-8c77-27de4d6a817f.png)
 
-**Figure 5** - Form layout
+**Figure 5** - Form layout (left: main form, right: instance selector pop up window)
 
-The data entry starts with the selection of the assay type. After click the _Add_ button, a subform appears which let the user select the bone segment and add the measurement datums. The bone segments can be selecting on pop up window, while for the measurement datums there is same type of subform adder like by the assay. The difference that the subform for the measurement datum contains only a selector of the categorical label.
+The data entry starts with the selection of the assay type. After click the _Add_ button, a subform appears which let the user select the bone segment and add the measurement datums. The bone segments can be selected on pop up window, while for the measurement datums there is same type of subform adder like by the assay. The difference that the subform for the measurement datum contains only one selector for the categorical label.
 
-Important task of the form is to provide options of the selector fields based on the ontology extensions. The following four data dependency has to be considered on the form: 
+Important task of the form is to provide options of the selector fields based on the ontology extensions. The following four data dependency has to be considered by the form: 
 
 1. Assay types from the investigation URI 
 2. From the selected assay the bone segments
@@ -66,8 +64,7 @@ During the data input process that JavaScript running on the browser generates a
 
 **Figure 8** - Structure of the JSON object on the form
 
-Each object stores the data by keys. The main object contains two keys, the _subjectUri_ and the _hasPart_. The _subjectUri_ is a string, while the __has_part__ denotes a list (blue box). This list contains the objects representing the different assays. The object for an assay contains its type, and further lists for the bone segments and the measurement datums. Important to not that the data generated on the form follows the same scheme as the graph structure on **Figure 4**.
-
+Each object stores the data by keys. The main object contains two keys, the _subjectUri_ and the _hasPart_. The _subjectUri_ is a string for storing URI for example, while the __has_part__ denotes a list (blue box). This list contains the objects representing the different assays. The object for an assay contains its type, and further lists for the bone segments and the measurement datums. Important to not that the data generated on the form follows the same scheme as the graph structure on **Figure 4**.
 
 The following image show the JSON object generated by form on **Figure 5**
 
@@ -77,7 +74,7 @@ The following image show the JSON object generated by form on **Figure 5**
 
 As this object arrives to the server starts substitute values into graph model by starting with main graph. Above the variable substitution there are mainly two tasks by the data generation. First is to get unused URIs for the new instances, and evaluate the URIs of the classes that do not appear on the interface.  
 
-![screen shot 2017-02-18 at 23 53 38](https://cloud.githubusercontent.com/assets/7580884/23097493/863ec886-f635-11e6-88bf-7b0752c09f85.png)
+![screen shot 2017-02-19 at 13 14 56](https://cloud.githubusercontent.com/assets/7580884/23102841/e9f9e7b8-f6b0-11e6-8ef4-63db503e8f9d.png)
 
 **Figure 9** - The generated dataset
 
