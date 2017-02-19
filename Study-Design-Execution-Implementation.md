@@ -8,31 +8,28 @@ The following image shows the structure of extension for study design execution.
 
 Where the dotted red arrows denote restrictions.
 
-
-
-To the faux property _study design execution_ creates the dataset defined in **Figure 1**. The custom entry form is advanced in a sense that it allows to add multiple assays, and multiple measurement datums and bone segments at once. 
-The following image illustrates the scheme of the dataset in a bit more detail. 
+The data entry form is advanced in a sense that it allows to add multiple assays, and multiple measurement datums and bone segments at once. The following image illustrates the scheme of the dataset in a bit more detail addressing the cardinalities of data.
 
 ![screen shot 2017-02-18 at 11 30 06](https://cloud.githubusercontent.com/assets/7580884/23092530/a91c90c6-f5cd-11e6-8fd5-19e165c07e1f.png)
 
 **Figure 3** - Data model
 
-The predicate labels are omitted for the sake of simplicity, but from **Figure 1** and the variable names it is clear which arrow stands for which property. The single arrow means that this triple appear only ones in the resulting dataset, and the double line arrow in turn means, that it can appear multiple times. So to the study design execution multiple assays, and to one assay multiple measurement datums and bone segments can be assigned, while to one assay only specimen collection process and specimen belong.
+The predicate labels are omitted for the sake of simplicity, but from **Figure 1** and the variable names it is clear which arrow stands for which property. The single arrow means that this triple appears only ones in the resulting dataset, and the double line arrow in turn means, that it can appear multiple times. So since the predicate between the ?subjectUri (which will be investigation) only one ?studyDesignExecution will be created. To the ?studyDesignExecution in turn can be multiple assays defined, while to one assay multiple measurement datums and bone segments, and only one specimen collection process and specimen can belong.
 
 The triple surrounded with grey rectangle is the main triple (or graph). The variable _?subjectUri_ will be the URI of the investigation, from whose profile page entry form has been called. The _?studyDesignExecution_ will be a new instance, and
 its type can be retrieved from the extension. Thus the main graph do not appear on the interface at all.
 
-The following image aims to capture the content of **Figure 1** and **Figure 3**, and adding additional information regarding the data entry form.
+The following image aims to capture the content of **Figure 1** and **Figure 2**, and adding additional information regarding the data entry form.
 
 ![screen shot 2017-02-18 at 20 48 10](https://cloud.githubusercontent.com/assets/7580884/23096380/a7678e0e-f61b-11e6-8f1c-a551e2cb79c7.png)
 
 **Figure 3** - Complete data model
 
-The image expresses as well that instances ?boneSegment and ?categoricalLabel are existing instances, since they are not the types of any class that are either on the interface or has to be evaluated.
+Where the ellipses are classes and the rectangles are instances. 
 
 ## Form layout and functionality ##
 
-The data input starts with the creation of an instance of the _Investigation_ class. In VIVO there is faux property for the property **OBO:BFO_00000051** "has part", with the name study design execution.
+The data input starts with the creation of an instance of the _Investigation_ class. In VIVO faux property has been created for the property **OBO:BFO_00000051** "has part", with the name __study design execution__.
 
 ![screen shot 2017-02-18 at 14 59 35](https://cloud.githubusercontent.com/assets/7580884/23093708/e88f922c-f5ea-11e6-871e-d5efa1c49588.png)
 
@@ -57,7 +54,9 @@ Anther really important issue that the selector fields on the form are filled da
 
 ![screen shot 2017-02-18 at 22 47 00](https://cloud.githubusercontent.com/assets/7580884/23097118/389a3a1a-f62c-11e6-893e-af510ae3ad4b.png)
 
-Figure 6 - Data dependencies
+**Figure 6** - Data dependencies
+
+where the strong black contours denote the input variable.
 
 ## Saving Data ##
 
