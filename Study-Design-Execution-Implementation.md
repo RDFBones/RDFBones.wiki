@@ -29,39 +29,38 @@ Where the ellipses are classes and the rectangles are instances.
 
 ## Form layout and functionality ##
 
-The data input starts with the creation of an instance of the _Investigation_ class. In VIVO faux property has been created for the property **OBO:BFO_00000051** "has part", with the name __study design execution__.
+The data input starts with the creation of an instance of the _Investigation_ class. In VIVO faux property has been created for the property **OBO:BFO_00000051** "has part", with the name _study design execution_.
 
 ![screen shot 2017-02-18 at 14 59 35](https://cloud.githubusercontent.com/assets/7580884/23093708/e88f922c-f5ea-11e6-871e-d5efa1c49588.png)
 
 **Figure 4** - Profile page of investigation in VIVO
 
-The custom entry form assigned to the faux property hast the following layout:
+The custom entry form assigned to the faux property has the following layout:
 
 ![screen shot 2017-02-18 at 11 45 52](https://cloud.githubusercontent.com/assets/7580884/23092638/d26df008-f5cf-11e6-8c77-27de4d6a817f.png)
 
 **Figure 5** - Form layout
 
-The data entry starts with the selection of the assay type. After click the _Add_ button, a subform appears which let the user select the bone segment and add the measurement datums. The bone segments can be selecting on pop up window. Moreover the form can handle if multiple measurement datums are defined for an assay in the extension, by offering the same type of subform adder like by the assay. The difference that the subform for the measurement datum contains only a selector for the categorical label.
+The data entry starts with the selection of the assay type. After click the _Add_ button, a subform appears which let the user select the bone segment and add the measurement datums. The bone segments can be selecting on pop up window, while for the measurement datums there is same type of subform adder like by the assay. The difference that the subform for the measurement datum contains only a selector of the categorical label.
 
-Anther really important issue that the selector fields on the form are filled data coming from particular queries. The data model on **Figure 4** dependencies between 
+Important task of the form is to provide options of the selector fields based on the ontology extensions. The following four data dependency has to be considered on the form: 
 
-* From the investigation (?subjectUri) the assays (?assayType)
+1. Assay types from the investigation URI 
+2. From the selected assay the bone segments
+3. From the selected assay the measurement datums
+4. From the selected measurement datum the categorical labels.
 
-* From the selected assay the bone segements (?boneSegment)
-* From the selected assay the measurement datum
-
-* From the selected measurement datum the categorical labels.
+The image shows the queries for the 4 dependencies:
 
 ![screen shot 2017-02-18 at 22 47 00](https://cloud.githubusercontent.com/assets/7580884/23097118/389a3a1a-f62c-11e6-893e-af510ae3ad4b.png)
 
-**Figure 6** - Data dependencies
+**Figure 6** - Form data dependencies
 
 where the strong black contours denote the input variable.
 
 ## Saving Data ##
 
 During the data input process that JavaScript running on the browser generates a data object that has the same structure as the form.
-
 
 ![screen shot 2017-02-19 at 13 14 56](https://cloud.githubusercontent.com/assets/7580884/23102212/8436dcb6-f6a5-11e6-85a5-3aee29ae9ed4.png)
 
