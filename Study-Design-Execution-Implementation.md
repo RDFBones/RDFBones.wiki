@@ -10,7 +10,7 @@ Where the dotted red arrows denote restrictions. The following image illustrates
 
 ![screen shot 2017-02-18 at 11 30 06](https://cloud.githubusercontent.com/assets/7580884/23092530/a91c90c6-f5cd-11e6-8fd5-19e165c07e1f.png)
 
-**Figure 3** - Data model
+**Figure 2** - Data model
 
 The predicate labels are omitted for the sake of simplicity, but from **Figure 1** and the variable names it is clear which arrow stands for which property. The single arrow means that this triple appears only ones in the resulting dataset, and the double line arrow in turn means, that it can appear multiple times. So since the predicate between the _?subjectUri_ (which will be investigation instance) and _?studyDesignExecution_ is a single arrow, only one study design execution instance will be created by the form. To the study design execution in turn can be multiple assays defined, while to one assay multiple measurement datums and bone segments, and only one specimen collection process and specimen can belong.
 
