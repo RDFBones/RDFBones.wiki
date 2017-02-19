@@ -23,8 +23,6 @@ The following image aims to capture the content of **Figure 1** and **Figure 2**
 
 **Figure 3** - Complete data model
 
-Where the ellipses are classes and the rectangles are instances. 
-
 ## Form layout and functionality ##
 
 The data input starts with the creation of an instance of the _Investigation_ class. In VIVO a faux property has been created for the property **OBO:BFO_00000051** "has part", with the name _study design execution_.
