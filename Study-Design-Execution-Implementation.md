@@ -1,12 +1,13 @@
 ## Data model ##
 
-The following image shows the structure of extension for study design execution.
+For the initial implementation of a research workflow, we use a standardized and simplified approach. Herby, all investigations (or more precise the study design execution) follows the pattern outlined in the figure ([Fig 1](Figure 1)) below:
+
 
 ![screen shot 2017-02-18 at 14 49 18](https://cloud.githubusercontent.com/assets/7580884/23093651/843b88ea-f5e9-11e6-85a1-ca03d620b6eb.png)
 
-**Figure 1** - Scheme of ontology for study design execution 
+**Figure 1** - Scheme of ontology for study design execution. The dotted red arrows denote restrictions. 
 
-Where the dotted red arrows denote restrictions. The following image illustrates the scheme of the dataset in a bit more detail addressing the cardinalities as well.
+The following image illustrates the scheme of the dataset in a bit more detail addressing the cardinalities as well.
 
 ![screen shot 2017-02-18 at 11 30 06](https://cloud.githubusercontent.com/assets/7580884/23092530/a91c90c6-f5cd-11e6-8fd5-19e165c07e1f.png)
 
