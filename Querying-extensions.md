@@ -144,6 +144,7 @@ For bone segment as input for specimen collection process either _owl:allValuesF
             </owl:Restriction>
         </rdfs:subClassOf>
 </owl:Class>
+```
 
 But for example by the _FrontalAndParietalEminences_ there are multiple bone segment types can be selected, thus _owl:someValuesFrom_ is used.
 
