@@ -1,8 +1,8 @@
 The definition of restriction in OWL works through blank nodes.
 
-N3
+N3:
 ```N3
-@prefix eq : <http://example.org> .
+@prefix eq : <http://example.org/> .
 
 eq:FootballPlayer rdfs:subClassOf [
     rdf:type                   owl:Restriction .
@@ -11,23 +11,31 @@ eq:FootballPlayer rdfs:subClassOf [
 ]  
 
 ````
-OWL
+OWL:
 ```OWL
-
+ <owl:Class rdf:about="http://example.org/FootballPlayer>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://example.org/playsIn"/>
+                <owl:onClass rdf:resource="http://example.org/FootballTeam"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+</owl:Class>
 ```
 
-Also the query that asks in which type of type team can football player play:
+Thus the query that asks in which type of type team can football player play:
 
 ```SPARQL
-prefix eq : <http://example.org> 
+prefix eq : <http://example.org/> 
 PREFIX owl: <http://www.w3.org/2002/07/owl#> 
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
 
 SELECT ?teamType 
 WHERE {
-    eq:FootballPlayer rdfs:subClassOf   ?restriction .
+    ?playerType rdfs:subClassOf   ?restriction .
     ?restriction      owl:onProperty    eq:playsIn .
     ?restriction      owl:onClass       ?teamType .
+    FILTER ( ?playerType = eq:FootballPlayer ) .
 }
 ```
 
@@ -38,10 +46,10 @@ SELECT ?playerType
 WHERE {
     ?playerType       rdfs:subClassOf   ?restriction .
     ?restriction      owl:onProperty    eq:playsIn .
-    ?restriction      owl:onClass       eq:FootballTeam .
+    ?restriction      owl:onClass       ?teamType .
+    FILTER ( ?teamType = eq:FootballTeam ) .
 }
 ```
-
 
 The task in the case of study design execution profile is to find the bone segments that are defined as inputs for the specimen collection process. As we agreed to each assay belongs only one specimen and specimen collection, which relationship is expressed through restrictions on the properties _has specified input_ and _has specified output_.
 
