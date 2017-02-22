@@ -43,7 +43,7 @@ WHERE {
 }
 ```
 
-**2. owl:allValuesFrom **
+**2. owl:allValuesFrom**
 
 The following restriction expresses that a football team can have only football players. 
 ```
@@ -57,26 +57,28 @@ eq:FootballTeam rdfs:subClassOf [
 ```
 The queries are the same.
 
-3. qualified cardinality restrictions
+**3. qualified cardinality restrictions**
 
-The following restriction expresses that a football team can must have exactly 11 football players. 
+The following restriction expresses that a football team must have exactly 11 football players. 
 
+N3:
 ```N3
 @prefix eq : <http://example.org/> .
-eq:FootballPlayer rdfs:subClassOf [
+eq:FootballTeam rdfs:subClassOf [
     rdf:type                   owl:Restriction .
-    owl:onProperty             eq:playsIn .
-    owl:qualifiedCardinality    11^^xsd:nonNegativeInteger.
-    owl:onClass                eq:FootballTeam .
+    owl:onProperty             eq:hasPlayer .
+    owl:qualifiedCardinality   11^^xsd:nonNegativeInteger.
+    owl:onClass                eq:FootballPlayer .
 ]
 ````
+OWL:
 ```OWL
- <owl:Class rdf:about="http://example.org/FootballPlayer>
+ <owl:Class rdf:about="http://example.org/FootballTeam>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/playsIn"/>
+                <owl:onProperty rdf:resource="http://example.org/hasPlayer"/>
                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">11</owl:qualifiedCardinality>
-                <owl:onClass rdf:resource="http://example.org/FootballTeam"/>
+                <owl:onClass rdf:resource="http://example.org/FootballPlayer"/>
             </owl:Restriction>
         </rdfs:subClassOf>
 </owl:Class>
@@ -102,9 +104,9 @@ WHERE {
 
 ### Study Design Execution ###
 
-The task in the case of study design execution profile is to find the bone segments that are defined as inputs for the specimen collection process. As we agreed to each assay belongs only one specimen and specimen collection process. In the FrSexEst extensions the following restrictions are defined for the assay ExternalOccipitalProtuberance.
+The task in the case of study design execution profile is to find the bone segments that are defined as inputs for the specimen collection process. As we agreed to each assay belongs only one specimen and specimen collection process. In the FrSexEst extensions the following restrictions are defined for the assays.
 
-The specimen is assigned to the assay with qualified cardinality restriction : 
+The specimen is assigned to the assay _ExternalOccipitalProtuberance_ with qualified cardinality restriction: 
 
 ```XML
  <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#Assay.ExternalOccipitalProtuberance">
@@ -118,8 +120,7 @@ The specimen is assigned to the assay with qualified cardinality restriction :
 </owl:Class>
 ```
 
-And the bone segment types and the specimen types are assigned to the specimen collection process with owl:allValuesFrom 
-or with owl:someValuesFrom (this is the case when a spec. coll. proc. can have multiple type of bone segments as input.
+And the specimen types are assigned to the specimen collection process with owl:allValuesFrom restriction. For bone segment definition as input for specimen collection process either owl:allValuesFrom or owl:someValuesFrom restriction is used. The latter is for the cases when the spec. coll. proc. can have multiple type of bone segments as input.
 
 ```XML
 <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#SpecimenCollectionProcess.ExternalOccipitalProtuberance">
