@@ -16,7 +16,7 @@ eq:FootballTeam rdfs:subClassOf [
 ]
 ```
 
-A query that asks which type of type player can play in a football team:
+A query that asks which type of player can play in a football team:
 
 ```SPARQL
 prefix eq : <http://example.org/> 
