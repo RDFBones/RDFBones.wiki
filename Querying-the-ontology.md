@@ -46,7 +46,7 @@ WHERE {
 The task in the case of study design execution profile is to find the bone segments that are defined as inputs for the specimen collection process. As we agreed to each assay belongs only one specimen and specimen collection, which relationship is expressed through restrictions on the properties _has specified input_ and _has specified output_.
 
 
-``XML
+```XML
  <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#Assay.ExternalOccipitalProtuberance">
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -56,4 +56,52 @@ The task in the case of study design execution profile is to find the bone segme
             </owl:Restriction>
         </rdfs:subClassOf>
 </owl:Class>
+```
+
+```XML
+<owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#SpecimenCollectionProcess.ExternalOccipitalProtuberance">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0000659"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000293"/>
+                <owl:allValuesFrom rdf:resource="http://w3id.org/rdfbones/core#EntireBonyPartOfOccipitalBone"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000299"/>
+                <owl:allValuesFrom rdf:resource="http://w3id.org/rdfbones/extensions/FrSexEst#Specimen.ExternalOccipitalProtuberance"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+````
+
+So to ask the bone organ instances that can be assigned to an assays needs a query that addresses three restrictions
+(_R0_assayType, R0_specimenCollectionProcessType, R1_specimenCollectionProcessType_).
+
+```SPARQL
+SELECT DISTINCT  ?boneSegment 
+WHERE { 
+	?boneSegment	rdf:type	?boneSegmentType.
+	?specimenCollectionProcessType rdfs:subClassOf ?R0_specimenCollectionProcessType.
+	?R0_specimenCollectionProcessType owl:onProperty obo:OBI_0000293.
+	?R0_specimenCollectionProcessType ?restrictionType0 ?boneSegmentType.
+	FILTER ( ?restrictionType0 = owl:allValuesFrom || ?restrictionType0 = owl:someValuesFrom) .
+	?specimenCollectionProcessType	rdfs:subClassOf	obo:OBI_0000659.
+	?specimenCollectionProcessType rdfs:subClassOf ?R1_specimenCollectionProcessType.
+	?R1_specimenCollectionProcessType owl:onProperty obo:OBI_0000299.
+	?R1_specimenCollectionProcessType owl:allValuesFrom ?specimenType.
+	?specimenCollectionProcessType	rdfs:subClassOf	obo:OBI_0000659.
+	?assayType rdfs:subClassOf ?R0_assayType.
+	?R0_assayType owl:onProperty obo:OBI_0000293.
+	?R0_assayType owl:onClass ?specimenType.
+	FILTER ( ?assayType = <http://w3id.org/rdfbones/extensions/FrSexEst#Assay.MandibleAsAWhole> ) . 
+ }
+````
+
+The whole structure visualised: 
+
+![screen shot 2017-02-22 at 14 53 34](https://cloud.githubusercontent.com/assets/7580884/23214364/b98818b0-f90e-11e6-966a-03a3c50c9504.png)
+
+
 
