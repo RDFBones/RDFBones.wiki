@@ -120,17 +120,10 @@ The specimen is assigned to the assay _ExternalOccipitalProtuberance_ with quali
 </owl:Class>
 ```
 
-And the specimen types are assigned to the specimen collection process with owl:allValuesFrom restriction. For bone segment definition as input for specimen collection process either owl:allValuesFrom or owl:someValuesFrom restriction is used. The latter is for the cases when the spec. coll. proc. can have multiple type of bone segments as input.
+And the specimen types are assigned to the specimen collection process with owl:allValuesFrom restriction. 
 
 ```XML
 <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#SpecimenCollectionProcess.ExternalOccipitalProtuberance">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0000659"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000293"/>
-                <owl:allValuesFrom rdf:resource="http://w3id.org/rdfbones/core#EntireBonyPartOfOccipitalBone"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000299"/>
@@ -138,7 +131,39 @@ And the specimen types are assigned to the specimen collection process with owl:
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
-````
+```
+
+For bone segment definition as input for specimen collection process either owl:allValuesFrom or owl:someValuesFrom restriction is used. An example with _owl:allValuesFrom_:
+
+```XML
+<owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#SpecimenCollectionProcess.ExternalOccipitalProtuberance">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000293"/>
+                <owl:allValuesFrom rdf:resource="http://w3id.org/rdfbones/core#EntireBonyPartOfOccipitalBone"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+</owl:Class>
+
+But for example by the _FrontalAndParietalEminences_ there are multiple bone segment types can be selected, thus _owl:someValuesFrom_ is used.
+
+```OWL
+ <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#SpecimenCollectionProcess.FrontalAndParietalEminences">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000293"/>
+                <owl:someValuesFrom rdf:resource="http://w3id.org/rdfbones/core#EntireBonyPartOfFrontalBone"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000293"/>
+                <owl:someValuesFrom rdf:resource="http://w3id.org/rdfbones/core#EntireBonyPartOfParietalBone"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+</owl:Class>
+```
+
 
 So the query the retrieves the bone organ instances that can be assigned to an assay needs three restriction variables.
 (_R0_assayType, R0_specimenCollectionProcessType, R1_specimenCollectionProcessType_).
