@@ -1,0 +1,59 @@
+The definition of restriction in OWL works through blank nodes.
+
+N3
+```N3
+@prefix eq : <http://example.org> .
+
+eq:FootballPlayer rdfs:subClassOf [
+    rdf:type                   owl:Restriction .
+    owl:onProperty             eq:playsIn .
+    owl:onClass                eq:FootballTeam .
+]  
+
+````
+OWL
+```OWL
+
+```
+
+Also the query that asks in which type of type team can football player play:
+
+```SPARQL
+prefix eq : <http://example.org> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+
+SELECT ?teamType 
+WHERE {
+    eq:FootballPlayer rdfs:subClassOf   ?restriction .
+    ?restriction      owl:onProperty    eq:playsIn .
+    ?restriction      owl:onClass       ?teamType .
+}
+```
+
+Or the other way around getting which type of player can play in a football team:
+
+```SPARQL
+SELECT ?playerType 
+WHERE {
+    ?playerType       rdfs:subClassOf   ?restriction .
+    ?restriction      owl:onProperty    eq:playsIn .
+    ?restriction      owl:onClass       eq:FootballTeam .
+}
+```
+
+
+The task in the case of study design execution profile is to find the bone segments that are defined as inputs for the specimen collection process. As we agreed to each assay belongs only one specimen and specimen collection, which relationship is expressed through restrictions on the properties _has specified input_ and _has specified output_.
+
+
+``XML
+ <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#Assay.ExternalOccipitalProtuberance">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000293"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://w3id.org/rdfbones/extensions/FrSexEst#Specimen.ExternalOccipitalProtuberance"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+</owl:Class>
+
