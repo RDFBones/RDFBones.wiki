@@ -1,6 +1,6 @@
 ##Introduction##
 
-In our extensions there different type of restriction are appear. The restrictions are defined through blank nodes.
+In our extensions there different types of restriction appear. The restrictions are defined through blank nodes.
 
 **1. owl:someValuesFrom**
 
