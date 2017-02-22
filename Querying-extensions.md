@@ -165,7 +165,8 @@ WHERE {
 
 The whole structure illustrated: 
 
-![screen shot 2017-02-22 at 15 32 26](https://cloud.githubusercontent.com/assets/7580884/23215862/298e38d8-f914-11e6-8d4c-af4cb6f1252c.png)
+![screen shot 2017-02-22 at 15 42 07](https://cloud.githubusercontent.com/assets/7580884/23216260/b5495a78-f915-11e6-9125-4ea33cd1ae14.png)
+
 
 
 
