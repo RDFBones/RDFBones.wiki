@@ -104,7 +104,7 @@ WHERE {
 
 ### Study Design Execution ###
 
-The task in the case of study design execution profile is to find the bone segments that are defined as inputs for the specimen collection process. As we agreed to each assay belongs only one specimen and specimen collection process. In the FrSexEst extensions the following restrictions are defined for the assays.
+The task in the case of study design execution profile is to find the bone segments that are defined as inputs for the specimen collection process. As we agreed to each assay belongs only one specimen and specimen collection process. 
 
 The specimen is assigned to the assay _ExternalOccipitalProtuberance_ with qualified cardinality restriction: 
 
@@ -120,7 +120,7 @@ The specimen is assigned to the assay _ExternalOccipitalProtuberance_ with quali
 </owl:Class>
 ```
 
-And the specimen types are assigned to the specimen collection process with owl:allValuesFrom restriction. 
+And the specimen types are assigned to the specimen collection process with _owl:allValuesFrom_ restriction. 
 
 ```XML
 <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#SpecimenCollectionProcess.ExternalOccipitalProtuberance">
@@ -133,7 +133,7 @@ And the specimen types are assigned to the specimen collection process with owl:
     </owl:Class>
 ```
 
-For bone segment definition as input for specimen collection process either owl:allValuesFrom or owl:someValuesFrom restriction is used. An example with _owl:allValuesFrom_:
+For bone segment as input for specimen collection process either _owl:allValuesFrom_ or _owl:someValuesFrom_ restriction is used. An example with _owl:allValuesFrom_:
 
 ```XML
 <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#SpecimenCollectionProcess.ExternalOccipitalProtuberance">
@@ -163,7 +163,6 @@ But for example by the _FrontalAndParietalEminences_ there are multiple bone seg
         </rdfs:subClassOf>
 </owl:Class>
 ```
-
 
 So the query the retrieves the bone organ instances that can be assigned to an assay needs three restriction variables.
 (_R0_assayType, R0_specimenCollectionProcessType, R1_specimenCollectionProcessType_).
