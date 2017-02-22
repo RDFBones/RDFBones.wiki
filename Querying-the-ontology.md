@@ -32,7 +32,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 SELECT ?teamType 
 WHERE {
-    ?playerType rdfs:subClassOf   ?restriction .
+    ?playerType       rdfs:subClassOf   ?restriction .
     ?restriction      owl:onProperty    eq:playsIn .
     ?restriction      owl:onClass       ?teamType .
     FILTER ( ?playerType = eq:FootballPlayer ) .
@@ -51,8 +51,7 @@ WHERE {
 }
 ```
 
-The task in the case of study design execution profile is to find the bone segments that are defined as inputs for the specimen collection process. As we agreed to each assay belongs only one specimen and specimen collection, which relationship is expressed through restrictions on the properties _has specified input_ and _has specified output_.
-
+The task in the case of study design execution profile is to find the bone segments that are defined as inputs for the specimen collection process. As we agreed to each assay belongs only one specimen and specimen collection process. In the FrSexEst extensions the following restrictions are defined for the assay ExternalOccipitalProtuberance.
 
 ```XML
  <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#Assay.ExternalOccipitalProtuberance">
@@ -84,7 +83,7 @@ The task in the case of study design execution profile is to find the bone segme
     </owl:Class>
 ````
 
-So to ask the bone organ instances that can be assigned to an assays needs a query that addresses three restrictions
+So the query the retrieves the bone organ instances that can be assigned to an assay needs three restriction variables.
 (_R0_assayType, R0_specimenCollectionProcessType, R1_specimenCollectionProcessType_).
 
 ```SPARQL
