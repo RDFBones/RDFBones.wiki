@@ -1,57 +1,110 @@
-The definition of restriction in OWL works through blank nodes.
+##Introduction##
 
-N3:
+In our extensions there different type of restriction are appear. The restrictions are defined through blank nodes.
+
+**1. owl:someValuesFrom**
+
+The following restriction expresses that a football team has to have at least one football player. 
+
 ```N3
 @prefix eq : <http://example.org/> .
 
-eq:FootballPlayer rdfs:subClassOf [
+eq:FootballTeam rdfs:subClassOf [
     rdf:type                   owl:Restriction .
-    owl:onProperty             eq:playsIn .
-    owl:onClass                eq:FootballTeam .
-]  
-
-````
-OWL:
-```OWL
- <owl:Class rdf:about="http://example.org/FootballPlayer>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/playsIn"/>
-                <owl:onClass rdf:resource="http://example.org/FootballTeam"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-</owl:Class>
+    owl:onProperty             eq:hasPlayer .
+    owl:someValuesFrom         eq:FootballPlayer .
+]
 ```
 
-Thus the query that asks in which type of type team can football player play:
+A query that asks in which type of type team can football player play:
 
 ```SPARQL
 prefix eq : <http://example.org/> 
 PREFIX owl: <http://www.w3.org/2002/07/owl#> 
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
 
+SELECT ?playerType 
+WHERE {
+    ?teamType         rdfs:subClassOf          ?restriction .
+    ?restriction      owl:onProperty           eq:hasPlayer .
+    ?restriction      owl:someValuesFrom       ?playerType .
+    FILTER ( ?teamType = eq:FootballTeam ) .
+}
+```
+Or the other way around getting in which type of type team can football player play:
+
+```SPARQL
 SELECT ?teamType 
 WHERE {
-    ?playerType       rdfs:subClassOf   ?restriction .
-    ?restriction      owl:onProperty    eq:playsIn .
-    ?restriction      owl:onClass       ?teamType .
+    ?teamType         rdfs:subClassOf          ?restriction .
+    ?restriction      owl:onProperty           eq:hasPlayer .
+    ?restriction      owl:someValuesFrom       ?playerType .
     FILTER ( ?playerType = eq:FootballPlayer ) .
 }
 ```
 
-Or the other way around getting which type of player can play in a football team:
+**2. owl:allValuesFrom **
+
+The following restriction expresses that a football team can have only football players. 
+```
+@prefix eq : <http://example.org/> .
+
+eq:FootballTeam rdfs:subClassOf [
+    rdf:type                   owl:Restriction .
+    owl:onProperty             eq:hasPlayer .
+    owl:allValuesFrom          eq:FootballPlayer .
+]
+```
+The queries are the same.
+
+3. qualified cardinality restrictions
+
+The following restriction expresses that a football team can must have exactly 11 football players. 
+
+```N3
+@prefix eq : <http://example.org/> .
+eq:FootballPlayer rdfs:subClassOf [
+    rdf:type                   owl:Restriction .
+    owl:onProperty             eq:playsIn .
+    owl:qualifiedCardinality    11^^xsd:nonNegativeInteger.
+    owl:onClass                eq:FootballTeam .
+]
+````
+```OWL
+ <owl:Class rdf:about="http://example.org/FootballPlayer>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://example.org/playsIn"/>
+               <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">11</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://example.org/FootballTeam"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+</owl:Class>
+```
+
+Thus the query that asks how many and which players can play in a football team.
 
 ```SPARQL
-SELECT ?playerType 
+prefix eq : <http://example.org/> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+
+SELECT ?playerType ?cardinality 
 WHERE {
-    ?playerType       rdfs:subClassOf   ?restriction .
-    ?restriction      owl:onProperty    eq:playsIn .
-    ?restriction      owl:onClass       ?teamType .
+    ?teamType         rdfs:subClassOf           ?restriction .
+    ?restriction      owl:onProperty            eq:hasPlayer .
+    ?restriction      owl:qualifiedCardinality  ?cardinality .
+    ?restriction      owl:onClass               ?playerType .
     FILTER ( ?teamType = eq:FootballTeam ) .
 }
 ```
 
+
+### Study Design Execution ###
+
 The task in the case of study design execution profile is to find the bone segments that are defined as inputs for the specimen collection process. As we agreed to each assay belongs only one specimen and specimen collection process. In the FrSexEst extensions the following restrictions are defined for the assay ExternalOccipitalProtuberance.
+
+The specimen is assigned to the assay with qualified cardinality restriction : 
 
 ```XML
  <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#Assay.ExternalOccipitalProtuberance">
@@ -64,6 +117,9 @@ The task in the case of study design execution profile is to find the bone segme
         </rdfs:subClassOf>
 </owl:Class>
 ```
+
+And the bone segment types and the specimen types are assigned to the specimen collection process with owl:allValuesFrom 
+or with owl:someValuesFrom (this is the case when a spec. coll. proc. can have multiple type of bone segments as input.
 
 ```XML
 <owl:Class rdf:about="http://w3id.org/rdfbones/extensions/FrSexEst#SpecimenCollectionProcess.ExternalOccipitalProtuberance">
@@ -106,9 +162,11 @@ WHERE {
  }
 ````
 
-The whole structure visualised: 
+The whole structure illustrated: 
 
-![screen shot 2017-02-22 at 14 53 34](https://cloud.githubusercontent.com/assets/7580884/23214364/b98818b0-f90e-11e6-966a-03a3c50c9504.png)
+![screen shot 2017-02-22 at 15 32 26](https://cloud.githubusercontent.com/assets/7580884/23215862/298e38d8-f914-11e6-8d4c-af4cb6f1252c.png)
+
+
 
 
 
