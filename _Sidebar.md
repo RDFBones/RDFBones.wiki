@@ -5,10 +5,10 @@
 * [[Program Startup|Program-Startup]]
 * [Page Structure and FTL files](FTL-files)
 * [Class Hierarchy](Class-Hierarchy)
-* [FileStore Implementation](File Store Implementation)
-* [Fileupload predicate](Fileupload predicate)
-* [Final customisation issues](Final customisation issues)
-* [Custom Individual Page](Custom Individual Page)
+* [FileStore Implementation](File-Store-Implementation)
+* [Fileupload predicate](Fileupload-predicate)
+* [Final customisation issues](Final-customisation-issues)
+* [Custom Individual Page](Custom-Individual-Page)
 * [[Skeletal Inventories | Skeletal-Inventories-Workflow]]
 
 Legends
